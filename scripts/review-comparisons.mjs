@@ -22,6 +22,8 @@ export const comparisonGuides = Object.freeze([
   { slug: 'household-document-shredding', marker: 'HOUSEHOLD-DOCUMENT-SHREDDING' },
   { slug: 'library-state-park-passes', marker: 'LIBRARY-STATE-PARK-PASSES' },
   { slug: 'home-energy-tool-lending', marker: 'HOME-ENERGY-TOOL-LENDING' },
+  { slug: 'library-hotspot-lending', marker: 'LIBRARY-HOTSPOT-LENDING' },
+  { slug: 'pet-food-donation-rules', marker: 'PET-FOOD-DONATION-RULES' },
 ]);
 const localizedGuides = Object.freeze([
   { slug: 'milwaukee-articulos-voluminosos', marker: 'MILWAUKEE-BULKY-ES', catalogSlug: 'milwaukee-bulky-items' },

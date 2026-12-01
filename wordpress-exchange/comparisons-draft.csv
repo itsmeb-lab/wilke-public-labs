@@ -4962,3 +4962,520 @@
       <p><a href=""https://itsmeb-lab.github.io/wilke-public-labs/home-energy-tool-lending/comparison.csv"" download>Download the 32 tool and program rows (CSV)</a>.</p>
       <p>Planning a small repair as well? <a href=""https://itsmeb-lab.github.io/wilke-public-labs/tool-library-borrowing/"">Check tool-library card, fee and return policies</a>.</p>
     </section>"
+"library-hotspot-lending","Where can I borrow a library Wi-Fi hotspot?","Compare hotspot eligibility, holds, loan periods and returns at selected U.S. and Canadian libraries. See unavailable cycles and unresolved terms before traveling.","https://itsmeb-lab.github.io/wilke-public-labs/library-hotspot-lending/","2026-12-01","STAGING_DRAFT_ONLY","<div class=""intro"">
+      <p>A borrowed Wi-Fi hotspot can provide temporary internet access, but the card rules, loan period and return instructions depend on the library and the exact kit.</p>
+      <p>This guide compares five named lending routes in Greenfield, York County, Los Angeles and Toronto. It describes published policies, not live stock or guaranteed coverage. Confirm eligibility and availability with the named library.</p>
+    </div>
+    <section class=""comparison"" aria-labelledby=""notes-title"">
+      <h2 id=""notes-title"">Check these limits first</h2>
+      <ul>
+        <li>Availability: these are published lending rules, not live inventory. Toronto&#39;s page reviewed December 1, 2026 reports no units remaining in the current cycle and points to Winter 2027. Check the library before traveling. <a href=""https://tpl.ca/using-the-library/computer-services/wifi-hotspots/"">Source and current instructions</a>.</li>
+        <li>LAPL&#39;s hotspot listing and linked mobile-device agreement differ in scope. Ask staff to confirm the standalone hotspot&#39;s age, loan and return conditions; do not apply computer-bundle or kiosk rules automatically. <a href=""https://www.lapl.org/tech2go"">Source and current instructions</a>.</li>
+        <li>The linked LAPL agreement contains separate computer-bundle conditions. Ask which terms govern the item you plan to borrow. <a href=""https://www.lapl.org/sites/default/files/media/document/2026-07/tech2go-mobile-device-usage-agreement-revised.pdf"">Source and current instructions</a>.</li>
+      </ul>
+    </section>
+    <!-- LIBRARY-HOTSPOT-LENDING:START -->
+    <nav id=""items"" class=""choices"" aria-label=""Choose an item"" tabindex=""-1"">
+      <p>Choose an item</p>
+      <ul role=""list"">
+        <li><a href=""#minor-with-guardian"">Borrow at ages 14–17 with a guardian</a></li>
+        <li><a href=""#hold-hotspot"">Place a hold on a hotspot</a></li>
+        <li><a href=""#keep-six-weeks"">Keep a hotspot for at least six weeks</a></li>
+        <li><a href=""#same-item-renewal"">Renew the current hotspot loan</a></li>
+        <li><a href=""#other-branch"">Return the kit at a different branch</a></li>
+        <li><a href=""#before-checkout"">Before checkout</a></li>
+      </ul>
+    </nav>
+    <p class=""reviewed"">Snapshot reviewed <time datetime=""2026-12-01"">December 1, 2026</time>.</p>
+    <section id=""minor-with-guardian"" class=""comparison"" aria-labelledby=""minor-with-guardian-title"" tabindex=""-1"">
+      <h2 id=""minor-with-guardian-title"">Borrow at ages 14–17 with a guardian</h2>
+      <ul class=""cards"" role=""list"">
+        <li data-operator=""greenfield"" data-fit=""listed"" id=""answer--minor-with-guardian--greenfield"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--minor-with-guardian--greenfield"" aria-label=""Greenfield Public Library Hotspot — Borrow at ages 14–17 with a guardian"">Greenfield Public Library Hotspot</a></h3><p class=""area"">Greenfield, Wisconsin</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>The borrower can be 14 or older. A parent or legal guardian must co-sign for a borrower under 18.</p>
+          <p class=""source""><a href=""https://www.greenfieldlibrary.org/content/Wi-Fi%20Hotspot%20Policy%20and%20User%20Agreement%203.pdf"">Greenfield library hotspot borrowing agreement</a></p>
+        </li>
+        <li data-operator=""york-county"" data-fit=""excluded"" id=""answer--minor-with-guardian--york-county"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--minor-with-guardian--york-county"" aria-label=""York County Library Mobile Hotspots — Borrow at ages 14–17 with a guardian"">York County Library Mobile Hotspots</a></h3><p class=""area"">York County, South Carolina</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>The borrower must be at least 18.</p>
+          <p class=""source""><a href=""https://www.yclibrary.org/hotspots"">York County Library hotspot policy</a></p>
+        </li>
+        <li data-operator=""la-standalone"" data-fit=""ask"" id=""answer--minor-with-guardian--la-standalone"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--minor-with-guardian--la-standalone"" aria-label=""Los Angeles Public Library Tech2go hotspot — Borrow at ages 14–17 with a guardian"">Los Angeles Public Library Tech2go hotspot</a></h3><p class=""area"">Los Angeles, California</p>
+          <p><span class=""fit ask"">Ask first</span></p>
+          <p>Teen eligibility is unclear across the overview and linked agreement. Confirm this specific hotspot with library staff.</p>
+          <p class=""source""><a href=""https://www.lapl.org/tech2go"">LA Public Library Tech2go item-specific terms</a></p>
+        </li>
+        <li data-operator=""la-computer-bundle"" data-fit=""excluded"" id=""answer--minor-with-guardian--la-computer-bundle"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--minor-with-guardian--la-computer-bundle"" aria-label=""Los Angeles Public Library Tech2go computer bundle — Borrow at ages 14–17 with a guardian"">Los Angeles Public Library Tech2go computer bundle</a></h3><p class=""area"">Los Angeles, California</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>The agreement excludes computer bundles from its teen-borrowing exception.</p>
+          <p class=""source""><a href=""https://www.lapl.org/sites/default/files/media/document/2026-07/tech2go-mobile-device-usage-agreement-revised.pdf"">LAPL linked mobile-device agreement: scope and item-specific exceptions</a></p>
+        </li>
+        <li data-operator=""toronto"" data-fit=""listed"" id=""answer--minor-with-guardian--toronto"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--minor-with-guardian--toronto"" aria-label=""Toronto Public Library Wi-Fi Hotspots — Borrow at ages 14–17 with a guardian"">Toronto Public Library Wi-Fi Hotspots</a></h3><p class=""area"">Toronto, Ontario</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>The program permits all ages who meet its eligibility rules. Units were all checked out at the review date.</p>
+          <p class=""source""><a href=""https://tpl.ca/using-the-library/computer-services/wifi-hotspots/"">Toronto Wi-Fi Hotspot program eligibility and lending-cycle notice</a></p>
+        </li>
+      </ul>
+      <p class=""return""><a href=""#items"">Choose another item</a></p>
+    </section>
+    <section id=""hold-hotspot"" class=""comparison"" aria-labelledby=""hold-hotspot-title"" tabindex=""-1"">
+      <h2 id=""hold-hotspot-title"">Place a hold on a hotspot</h2>
+      <ul class=""cards"" role=""list"">
+        <li data-operator=""greenfield"" data-fit=""excluded"" id=""answer--hold-hotspot--greenfield"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--hold-hotspot--greenfield"" aria-label=""Greenfield Public Library Hotspot — Place a hold on a hotspot"">Greenfield Public Library Hotspot</a></h3><p class=""area"">Greenfield, Wisconsin</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>The agreement excludes holds.</p>
+          <p class=""source""><a href=""https://www.greenfieldlibrary.org/content/Wi-Fi%20Hotspot%20Policy%20and%20User%20Agreement%203.pdf"">Greenfield library hotspot borrowing agreement</a></p>
+        </li>
+        <li data-operator=""york-county"" data-fit=""listed"" id=""answer--hold-hotspot--york-county"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--hold-hotspot--york-county"" aria-label=""York County Library Mobile Hotspots — Place a hold on a hotspot"">York County Library Mobile Hotspots</a></h3><p class=""area"">York County, South Carolina</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>The library accepts holds and expires an uncollected hold after seven days.</p>
+          <p class=""source""><a href=""https://www.yclibrary.org/hotspots"">York County Library hotspot policy</a></p>
+        </li>
+        <li data-operator=""la-standalone"" data-fit=""unknown"" id=""answer--hold-hotspot--la-standalone"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--hold-hotspot--la-standalone"" aria-label=""Los Angeles Public Library Tech2go hotspot — Place a hold on a hotspot"">Los Angeles Public Library Tech2go hotspot</a></h3><p class=""area"">Los Angeles, California</p>
+          <p><span class=""fit unknown"">Unconfirmed</span></p>
+          <p>The checked rules leave this item unclear. Confirm with the organizer.</p>
+          <p class=""source""><a href=""https://www.lapl.org/tech2go"">Check with Los Angeles Public Library Tech2go hotspot</a></p>
+        </li>
+        <li data-operator=""la-computer-bundle"" data-fit=""ask"" id=""answer--hold-hotspot--la-computer-bundle"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--hold-hotspot--la-computer-bundle"" aria-label=""Los Angeles Public Library Tech2go computer bundle — Place a hold on a hotspot"">Los Angeles Public Library Tech2go computer bundle</a></h3><p class=""area"">Los Angeles, California</p>
+          <p><span class=""fit ask"">Ask first</span></p>
+          <p>Bundle reservations are described as first come, first served. Ask staff about the request method and current stock.</p>
+          <p class=""source""><a href=""https://www.lapl.org/sites/default/files/media/document/2026-07/tech2go-mobile-device-usage-agreement-revised.pdf"">LAPL linked mobile-device agreement: scope and item-specific exceptions</a></p>
+        </li>
+        <li data-operator=""toronto"" data-fit=""excluded"" id=""answer--hold-hotspot--toronto"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--hold-hotspot--toronto"" aria-label=""Toronto Public Library Wi-Fi Hotspots — Place a hold on a hotspot"">Toronto Public Library Wi-Fi Hotspots</a></h3><p class=""area"">Toronto, Ontario</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>After all units are distributed, there is no waiting list or hold process. Check the next lending-cycle notice.</p>
+          <p class=""source""><a href=""https://tpl.ca/using-the-library/computer-services/wifi-hotspots/"">Toronto Wi-Fi Hotspot program eligibility and lending-cycle notice</a></p>
+        </li>
+      </ul>
+      <p class=""return""><a href=""#items"">Choose another item</a></p>
+    </section>
+    <section id=""keep-six-weeks"" class=""comparison"" aria-labelledby=""keep-six-weeks-title"" tabindex=""-1"">
+      <h2 id=""keep-six-weeks-title"">Keep a hotspot for at least six weeks</h2>
+      <ul class=""cards"" role=""list"">
+        <li data-operator=""greenfield"" data-fit=""excluded"" id=""answer--keep-six-weeks--greenfield"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--keep-six-weeks--greenfield"" aria-label=""Greenfield Public Library Hotspot — Keep a hotspot for at least six weeks"">Greenfield Public Library Hotspot</a></h3><p class=""area"">Greenfield, Wisconsin</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>The loan is seven days.</p>
+          <p class=""source""><a href=""https://www.greenfieldlibrary.org/content/Wi-Fi%20Hotspot%20Policy%20and%20User%20Agreement%203.pdf"">Greenfield library hotspot borrowing agreement</a></p>
+        </li>
+        <li data-operator=""york-county"" data-fit=""excluded"" id=""answer--keep-six-weeks--york-county"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--keep-six-weeks--york-county"" aria-label=""York County Library Mobile Hotspots — Keep a hotspot for at least six weeks"">York County Library Mobile Hotspots</a></h3><p class=""area"">York County, South Carolina</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>The loan lasts two weeks, with one device per address.</p>
+          <p class=""source""><a href=""https://www.yclibrary.org/hotspots"">York County Library hotspot policy</a></p>
+        </li>
+        <li data-operator=""la-standalone"" data-fit=""ask"" id=""answer--keep-six-weeks--la-standalone"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--keep-six-weeks--la-standalone"" aria-label=""Los Angeles Public Library Tech2go hotspot — Keep a hotspot for at least six weeks"">Los Angeles Public Library Tech2go hotspot</a></h3><p class=""area"">Los Angeles, California</p>
+          <p><span class=""fit ask"">Ask first</span></p>
+          <p>The item page lists six weeks; the linked agreement has different general take-home terms. Confirm this hotspot’s due date.</p>
+          <p class=""source""><a href=""https://www.lapl.org/tech2go"">LA Public Library Tech2go item-specific terms</a></p>
+        </li>
+        <li data-operator=""la-computer-bundle"" data-fit=""listed"" id=""answer--keep-six-weeks--la-computer-bundle"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--keep-six-weeks--la-computer-bundle"" aria-label=""Los Angeles Public Library Tech2go computer bundle — Keep a hotspot for at least six weeks"">Los Angeles Public Library Tech2go computer bundle</a></h3><p class=""area"">Los Angeles, California</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>The bundle’s published loan limit is six months. Confirm the assigned due date at checkout.</p>
+          <p class=""source""><a href=""https://www.lapl.org/tech2go"">LA Public Library Tech2go bundle terms</a></p>
+        </li>
+        <li data-operator=""toronto"" data-fit=""listed"" id=""answer--keep-six-weeks--toronto"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--keep-six-weeks--toronto"" aria-label=""Toronto Public Library Wi-Fi Hotspots — Keep a hotspot for at least six weeks"">Toronto Public Library Wi-Fi Hotspots</a></h3><p class=""area"">Toronto, Ontario</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>The program allows up to six months. Its page reviewed December 1 reports all units checked out; the next cycle is Winter 2027. Confirm the assigned due date.</p>
+          <p class=""source""><a href=""https://tpl.ca/using-the-library/computer-services/wifi-hotspots/"">Toronto Wi-Fi Hotspot program eligibility and lending-cycle notice</a></p>
+        </li>
+      </ul>
+      <p class=""return""><a href=""#items"">Choose another item</a></p>
+    </section>
+    <section id=""same-item-renewal"" class=""comparison"" aria-labelledby=""same-item-renewal-title"" tabindex=""-1"">
+      <h2 id=""same-item-renewal-title"">Renew the current hotspot loan</h2>
+      <ul class=""cards"" role=""list"">
+        <li data-operator=""greenfield"" data-fit=""excluded"" id=""answer--same-item-renewal--greenfield"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--same-item-renewal--greenfield"" aria-label=""Greenfield Public Library Hotspot — Renew the current hotspot loan"">Greenfield Public Library Hotspot</a></h3><p class=""area"">Greenfield, Wisconsin</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>The library does not offer renewals or a grace period.</p>
+          <p class=""source""><a href=""https://www.greenfieldlibrary.org/content/Wi-Fi%20Hotspot%20Policy%20and%20User%20Agreement%203.pdf"">Greenfield library hotspot borrowing agreement</a></p>
+        </li>
+        <li data-operator=""york-county"" data-fit=""unknown"" id=""answer--same-item-renewal--york-county"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--same-item-renewal--york-county"" aria-label=""York County Library Mobile Hotspots — Renew the current hotspot loan"">York County Library Mobile Hotspots</a></h3><p class=""area"">York County, South Carolina</p>
+          <p><span class=""fit unknown"">Unconfirmed</span></p>
+          <p>The checked rules leave this item unclear. Confirm with the organizer.</p>
+          <p class=""source""><a href=""https://www.yclibrary.org/hotspots"">Check with York County Library Mobile Hotspots</a></p>
+        </li>
+        <li data-operator=""la-standalone"" data-fit=""unknown"" id=""answer--same-item-renewal--la-standalone"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--same-item-renewal--la-standalone"" aria-label=""Los Angeles Public Library Tech2go hotspot — Renew the current hotspot loan"">Los Angeles Public Library Tech2go hotspot</a></h3><p class=""area"">Los Angeles, California</p>
+          <p><span class=""fit unknown"">Unconfirmed</span></p>
+          <p>The checked rules leave this item unclear. Confirm with the organizer.</p>
+          <p class=""source""><a href=""https://www.lapl.org/tech2go"">Check with Los Angeles Public Library Tech2go hotspot</a></p>
+        </li>
+        <li data-operator=""la-computer-bundle"" data-fit=""excluded"" id=""answer--same-item-renewal--la-computer-bundle"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--same-item-renewal--la-computer-bundle"" aria-label=""Los Angeles Public Library Tech2go computer bundle — Renew the current hotspot loan"">Los Angeles Public Library Tech2go computer bundle</a></h3><p class=""area"">Los Angeles, California</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>The bundle-specific agreement does not allow renewal.</p>
+          <p class=""source""><a href=""https://www.lapl.org/sites/default/files/media/document/2026-07/tech2go-mobile-device-usage-agreement-revised.pdf"">LAPL linked mobile-device agreement: scope and item-specific exceptions</a></p>
+        </li>
+        <li data-operator=""toronto"" data-fit=""excluded"" id=""answer--same-item-renewal--toronto"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--same-item-renewal--toronto"" aria-label=""Toronto Public Library Wi-Fi Hotspots — Renew the current hotspot loan"">Toronto Public Library Wi-Fi Hotspots</a></h3><p class=""area"">Toronto, Ontario</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>The hotspot borrowing table allows no renewals.</p>
+          <p class=""source""><a href=""https://tpl.ca/help/borrowing-materials/"">Toronto Public Library borrowing periods and return exceptions</a></p>
+        </li>
+      </ul>
+      <p class=""return""><a href=""#items"">Choose another item</a></p>
+    </section>
+    <section id=""other-branch"" class=""comparison"" aria-labelledby=""other-branch-title"" tabindex=""-1"">
+      <h2 id=""other-branch-title"">Return the kit at a different branch</h2>
+      <ul class=""cards"" role=""list"">
+        <li data-operator=""greenfield"" data-fit=""excluded"" id=""answer--other-branch--greenfield"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--other-branch--greenfield"" aria-label=""Greenfield Public Library Hotspot — Return the kit at a different branch"">Greenfield Public Library Hotspot</a></h3><p class=""area"">Greenfield, Wisconsin</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>Return every kit part to the Greenfield circulation desk during opening hours, not another library or a book drop.</p>
+          <p class=""source""><a href=""https://www.greenfieldlibrary.org/content/Wi-Fi%20Hotspot%20Policy%20and%20User%20Agreement%203.pdf"">Greenfield library hotspot borrowing agreement</a></p>
+        </li>
+        <li data-operator=""york-county"" data-fit=""excluded"" id=""answer--other-branch--york-county"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--other-branch--york-county"" aria-label=""York County Library Mobile Hotspots — Return the kit at a different branch"">York County Library Mobile Hotspots</a></h3><p class=""area"">York County, South Carolina</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>Return the full package to the service desk in the branch that lent it. Book drops are excluded.</p>
+          <p class=""source""><a href=""https://www.yclibrary.org/hotspots"">York County Library hotspot policy</a></p>
+        </li>
+        <li data-operator=""la-standalone"" data-fit=""ask"" id=""answer--other-branch--la-standalone"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--other-branch--la-standalone"" aria-label=""Los Angeles Public Library Tech2go hotspot — Return the kit at a different branch"">Los Angeles Public Library Tech2go hotspot</a></h3><p class=""area"">Los Angeles, California</p>
+          <p><span class=""fit ask"">Ask first</span></p>
+          <p>The agreement directs mobile devices back to their lending branch. Confirm hotspot-specific return instructions before using another branch.</p>
+          <p class=""source""><a href=""https://www.lapl.org/sites/default/files/media/document/2026-07/tech2go-mobile-device-usage-agreement-revised.pdf"">LAPL linked mobile-device agreement: scope and item-specific exceptions</a></p>
+        </li>
+        <li data-operator=""la-computer-bundle"" data-fit=""excluded"" id=""answer--other-branch--la-computer-bundle"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--other-branch--la-computer-bundle"" aria-label=""Los Angeles Public Library Tech2go computer bundle — Return the kit at a different branch"">Los Angeles Public Library Tech2go computer bundle</a></h3><p class=""area"">Los Angeles, California</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>Return the device and accessories to the circulation desk at the lending branch.</p>
+          <p class=""source""><a href=""https://www.lapl.org/sites/default/files/media/document/2026-07/tech2go-mobile-device-usage-agreement-revised.pdf"">LAPL linked mobile-device agreement: scope and item-specific exceptions</a></p>
+        </li>
+        <li data-operator=""toronto"" data-fit=""excluded"" id=""answer--other-branch--toronto"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--other-branch--toronto"" aria-label=""Toronto Public Library Wi-Fi Hotspots — Return the kit at a different branch"">Toronto Public Library Wi-Fi Hotspots</a></h3><p class=""area"">Toronto, Ontario</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>Hotspots must go back to the original lending branch.</p>
+          <p class=""source""><a href=""https://tpl.ca/help/borrowing-materials/"">Toronto Public Library borrowing periods and return exceptions</a></p>
+        </li>
+      </ul>
+      <p class=""return""><a href=""#items"">Choose another item</a></p>
+    </section>
+    <section id=""before-checkout"" class=""prep"" aria-labelledby=""before-checkout-title"" tabindex=""-1"">
+      <h2 id=""before-checkout-title"">Before checkout</h2>
+      <p>Confirm the exact kit, eligibility, service coverage, availability and due date with the lending library.</p>
+      <ul class=""cards"" role=""list"">
+        <li>
+          <h3>Greenfield Public Library Hotspot</h3><p class=""area"">Greenfield, Wisconsin</p>
+          <dl>
+            <dt>Eligible card</dt><dd>Bring an updated Milwaukee County Federated Library System card; the agreement requires fines below $10.01. Devices are first come, first served. <span class=""source""><a href=""https://www.greenfieldlibrary.org/content/Wi-Fi%20Hotspot%20Policy%20and%20User%20Agreement%203.pdf"">Greenfield library hotspot borrowing agreement</a></span></dd>
+            <dt>Household limit</dt><dd>One kit per household, followed by a seven-day wait after returning it. Confirm a unit is available before travelling. <span class=""source""><a href=""https://www.greenfieldlibrary.org/content/Wi-Fi%20Hotspot%20Policy%20and%20User%20Agreement%203.pdf"">Greenfield library hotspot borrowing agreement</a></span></dd>
+            <dt>Service area</dt><dd>The policy limits internet use to the United States. Signal and current inventory are not verified by this guide. <span class=""source""><a href=""https://www.greenfieldlibrary.org/content/Wi-Fi%20Hotspot%20Policy%20and%20User%20Agreement%203.pdf"">Greenfield library hotspot borrowing agreement</a></span></dd>
+          </dl>
+          <p><a href=""https://www.greenfieldlibrary.org/content/Wi-Fi%20Hotspot%20Policy%20and%20User%20Agreement%203.pdf"">Greenfield library hotspot borrowing agreement</a></p>
+        </li>
+        <li>
+          <h3>York County Library Mobile Hotspots</h3><p class=""area"">York County, South Carolina</p>
+          <dl>
+            <dt>What to bring</dt><dd>Borrowers need a YCL card in good standing, no more than $10 in fines, and a signed hotspot agreement. <span class=""source""><a href=""https://www.yclibrary.org/hotspots"">York County Library hotspot policy</a></span></dd>
+            <dt>Coverage and use</dt><dd>The library warns of weaker T-Mobile coverage in western York County. Filtering applies; streaming and gaming are not recommended. <span class=""source""><a href=""https://www.yclibrary.org/hotspots"">York County Library hotspot policy</a></span></dd>
+            <dt>Inventory and due date</dt><dd>Availability is not guaranteed. The published policy disables overdue devices within 24 hours of the due date. <span class=""source""><a href=""https://www.yclibrary.org/hotspots"">York County Library hotspot policy</a></span></dd>
+          </dl>
+          <p><a href=""https://www.yclibrary.org/hotspots"">York County Library hotspot policy</a></p>
+        </li>
+        <li>
+          <h3>Los Angeles Public Library Tech2go hotspot</h3><p class=""area"">Los Angeles, California</p>
+          <dl>
+            <dt>Choose the correct item</dt><dd>Use the Mobile Hotspots listing, not the Chromebook bundle. Check the linked catalogue for availability. <span class=""source""><a href=""https://www.lapl.org/tech2go"">LA Public Library Tech2go item-specific terms</a></span></dd>
+            <dt>Eligibility needs confirmation</dt><dd>The overview describes adult borrowers. The linked agreement permits teens for some devices; confirm whether that exception covers standalone hotspots. <span class=""source""><a href=""https://www.lapl.org/sites/default/files/media/document/2026-07/tech2go-mobile-device-usage-agreement-revised.pdf"">LAPL linked mobile-device agreement: scope and item-specific exceptions</a> · <a href=""https://www.lapl.org/tech2go"">LA Public Library Tech2go item-specific terms</a></span></dd>
+            <dt>Check the actual loan terms</dt><dd>The item page advertises six weeks. The linked agreement gives different general take-home terms; ask which terms govern this hotspot. <span class=""source""><a href=""https://www.lapl.org/tech2go"">LA Public Library Tech2go item-specific terms</a> · <a href=""https://www.lapl.org/sites/default/files/media/document/2026-07/tech2go-mobile-device-usage-agreement-revised.pdf"">LAPL linked mobile-device agreement: scope and item-specific exceptions</a></span></dd>
+          </dl>
+          <p><a href=""https://www.lapl.org/tech2go"">LA Public Library Tech2go item-specific terms</a></p>
+        </li>
+        <li>
+          <h3>Los Angeles Public Library Tech2go computer bundle</h3><p class=""area"">Los Angeles, California</p>
+          <dl>
+            <dt>Choose the correct item</dt><dd>This is a Chromebook plus hotspot, collected at its designated location. Check its separate catalogue listing. <span class=""source""><a href=""https://www.lapl.org/tech2go"">LA Public Library Tech2go bundle terms</a></span></dd>
+            <dt>Agreement and identification</dt><dd>The agreement requires the card, signed terms and matching government photo ID; its teen exception excludes computer bundles. <span class=""source""><a href=""https://www.lapl.org/sites/default/files/media/document/2026-07/tech2go-mobile-device-usage-agreement-revised.pdf"">LAPL linked mobile-device agreement: scope and item-specific exceptions</a></span></dd>
+          </dl>
+          <p><a href=""https://www.lapl.org/tech2go"">LA Public Library Tech2go bundle terms</a></p>
+        </li>
+        <li>
+          <h3>Toronto Public Library Wi-Fi Hotspots</h3><p class=""area"">Toronto, Ontario</p>
+          <dl>
+            <dt>Availability notice reviewed December 1</dt><dd>TPL reports all hotspots checked out and the next lending cycle in Winter 2027. Check its program page before planning a visit. <span class=""source""><a href=""https://tpl.ca/using-the-library/computer-services/wifi-hotspots/"">Toronto Wi-Fi Hotspot program eligibility and lending-cycle notice</a></span></dd>
+            <dt>Who the program serves</dt><dd>For Toronto residents without home internet who hold a TPL card; all ages may participate, with one device per household. Confirm card eligibility with the branch. <span class=""source""><a href=""https://tpl.ca/using-the-library/computer-services/wifi-hotspots/"">Toronto Wi-Fi Hotspot program eligibility and lending-cycle notice</a></span></dd>
+            <dt>Return branch</dt><dd>Return the hotspot to the branch that lent it. <span class=""source""><a href=""https://tpl.ca/help/borrowing-materials/"">Toronto Public Library borrowing periods and return exceptions</a></span></dd>
+          </dl>
+          <p><a href=""https://tpl.ca/using-the-library/computer-services/wifi-hotspots/"">Toronto Wi-Fi Hotspot program eligibility and lending-cycle notice</a></p>
+        </li>
+      </ul>
+    </section>
+    <!-- LIBRARY-HOTSPOT-LENDING:END -->
+    <section class=""comparison"" aria-labelledby=""next-step-title"">
+      <h2 id=""next-step-title"">Before you go</h2>
+      <p>Name the exact hotspot or bundle when you ask. Confirm the card and age requirements, loan length, pickup process, due date and return branch. A published policy does not mean a unit is available or that service will reach your location.</p>
+      <p><a href=""https://itsmeb-lab.github.io/wilke-public-labs/library-hotspot-lending/comparison.csv"" download>Download the 25 question and program rows (CSV)</a>.</p>
+      <p><a href=""https://itsmeb-lab.github.io/wilke-public-labs/guide-finder/"">Find another community resource guide</a>.</p>
+    </section>"
+"pet-food-donation-rules","Where can I donate pet food, and what condition must it be in?","Compare opened and sealed pet-food donation rules at selected U.S. and Canadian organizations. Check original packaging, expiration restrictions and current drop-off instructions.","https://itsmeb-lab.github.io/wilke-public-labs/pet-food-donation-rules/","2026-12-01","STAGING_DRAFT_ONLY","<div class=""intro"">
+      <p>An opened bag of dry food can be useful to one program and refused by another. Keep the original packaging, identify the exact organization and check its current instructions before loading the car.</p>
+      <p>This guide compares donating food, not eligibility to receive aid. Four organizations&#39; donation sources were reviewed December 1, 2026. Charlotte Animal Care &amp; Control could not be rechecked; all five of its answers remain unconfirmed.</p>
+    </div>
+    <section class=""comparison"" aria-labelledby=""notes-title"">
+      <h2 id=""notes-title"">Check these limits first</h2>
+      <ul>
+        <li>Charlotte Animal Care &amp; Control&#39;s donation page could not be rechecked on December 1. Do not rely on its older recorded instructions; confirm the current policy directly before traveling. <a href=""https://www.charlottenc.gov/Animal-Care-and-Control/Donate"">Source and current instructions</a>.</li>
+        <li>Humane Society of Charlotte donation rules and assistance rules are different. Its assistance page reports a pause on new aid clients while describing donation options. A listed donation does not establish an appointment or eligibility to receive food. <a href=""https://humanesocietyofcharlotte.org/retention/pet-food-bank/"">Source and current instructions</a>.</li>
+      </ul>
+    </section>
+    <!-- PET-FOOD-DONATION-RULES:START -->
+    <nav id=""items"" class=""choices"" aria-label=""Choose an item"" tabindex=""-1"">
+      <p>Choose an item</p>
+      <ul role=""list"">
+        <li><a href=""#open-dry"">Donate an opened bag of dry food in its original packaging</a></li>
+        <li><a href=""#sealed-dry"">Donate a factory-sealed dry dog or cat food bag</a></li>
+        <li><a href=""#sealed-canned"">Donate unopened canned dog or cat food</a></li>
+        <li><a href=""#past-date"">Donate pet food past its expiration date</a></li>
+        <li><a href=""#repackaged"">Donate dry food transferred out of its original bag</a></li>
+        <li><a href=""#before-driving"">Before driving</a></li>
+      </ul>
+    </nav>
+    <p class=""reviewed"">Snapshot reviewed <time datetime=""2026-12-01"">December 1, 2026</time>.</p>
+    <section id=""open-dry"" class=""comparison"" aria-labelledby=""open-dry-title"" tabindex=""-1"">
+      <h2 id=""open-dry-title"">Donate an opened bag of dry food in its original packaging</h2>
+      <ul class=""cards"" role=""list"">
+        <li data-operator=""wisconsin-humane"" data-fit=""excluded"" id=""answer--open-dry--wisconsin-humane"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--open-dry--wisconsin-humane"" aria-label=""Wisconsin Humane Society animal-care donations — Donate an opened bag of dry food in its original packaging"">Wisconsin Humane Society animal-care donations</a></h3><p class=""area"">Wisconsin</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>The animal-care wish list requires unopened dry cat and dog food bags.</p>
+          <p class=""source""><a href=""https://www.wihumane.org/ways-to-give/wish-list/"">Wisconsin Humane Society accepted animal-care items</a></p>
+        </li>
+        <li data-operator=""humane-charlotte"" data-fit=""listed"" id=""answer--open-dry--humane-charlotte"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--open-dry--humane-charlotte"" aria-label=""Humane Society of Charlotte Pet Food Bank — Donate an opened bag of dry food in its original packaging"">Humane Society of Charlotte Pet Food Bank</a></h3><p class=""area"">Charlotte, North Carolina</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>The food bank accepts opened dry pet food in its original packaging.</p>
+          <p class=""source""><a href=""https://humanesocietyofcharlotte.org/pfb/"">Humane Society of Charlotte Pet Food Bank donation rules</a></p>
+        </li>
+        <li data-operator=""charlotte-animal-care"" data-fit=""unknown"" id=""answer--open-dry--charlotte-animal-care"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--open-dry--charlotte-animal-care"" aria-label=""Charlotte Animal Care &amp; Control — current donation rules unconfirmed — Donate an opened bag of dry food in its original packaging"">Charlotte Animal Care &amp; Control — current donation rules unconfirmed</a></h3><p class=""area"">Charlotte, North Carolina</p>
+          <p><span class=""fit unknown"">Unconfirmed</span></p>
+          <p>The checked rules leave this item unclear. Confirm with the organizer.</p>
+          <p class=""source""><a href=""https://www.charlottenc.gov/Animal-Care-and-Control/Donate"">Check with Charlotte Animal Care &amp; Control — current donation rules unconfirmed</a></p>
+        </li>
+        <li data-operator=""montgomery-humane"" data-fit=""excluded"" id=""answer--open-dry--montgomery-humane"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--open-dry--montgomery-humane"" aria-label=""Montgomery County Humane Society Pet Food Pantry — Donate an opened bag of dry food in its original packaging"">Montgomery County Humane Society Pet Food Pantry</a></h3><p class=""area"">Montgomery County, Maryland</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>The pantry requires unopened donations.</p>
+          <p class=""source""><a href=""https://www.mchumane.org/community-support-pet-food-bank"">Montgomery County Humane Society pet food pantry terms</a></p>
+        </li>
+        <li data-operator=""toronto-humane"" data-fit=""excluded"" id=""answer--open-dry--toronto-humane"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--open-dry--toronto-humane"" aria-label=""Toronto Humane Society food donations — Donate an opened bag of dry food in its original packaging"">Toronto Humane Society food donations</a></h3><p class=""area"">Toronto, Ontario</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>Toronto Humane Society excludes opened pet food packages.</p>
+          <p class=""source""><a href=""https://www.torontohumanesociety.com/what-monetary-and-retail-items-can-i-donate-to-toronto-humane-society/"">Toronto Humane Society in-kind donation rules</a></p>
+        </li>
+      </ul>
+      <p class=""return""><a href=""#items"">Choose another item</a></p>
+    </section>
+    <section id=""sealed-dry"" class=""comparison"" aria-labelledby=""sealed-dry-title"" tabindex=""-1"">
+      <h2 id=""sealed-dry-title"">Donate a factory-sealed dry dog or cat food bag</h2>
+      <ul class=""cards"" role=""list"">
+        <li data-operator=""wisconsin-humane"" data-fit=""listed"" id=""answer--sealed-dry--wisconsin-humane"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--sealed-dry--wisconsin-humane"" aria-label=""Wisconsin Humane Society animal-care donations — Donate a factory-sealed dry dog or cat food bag"">Wisconsin Humane Society animal-care donations</a></h3><p class=""area"">Wisconsin</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>The accepted list includes unopened dry cat and dog food.</p>
+          <p class=""source""><a href=""https://www.wihumane.org/ways-to-give/wish-list/"">Wisconsin Humane Society accepted animal-care items</a></p>
+        </li>
+        <li data-operator=""humane-charlotte"" data-fit=""listed"" id=""answer--sealed-dry--humane-charlotte"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--sealed-dry--humane-charlotte"" aria-label=""Humane Society of Charlotte Pet Food Bank — Donate a factory-sealed dry dog or cat food bag"">Humane Society of Charlotte Pet Food Bank</a></h3><p class=""area"">Charlotte, North Carolina</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>Dry dog and cat food in its original packaging is listed.</p>
+          <p class=""source""><a href=""https://humanesocietyofcharlotte.org/pfb/"">Humane Society of Charlotte Pet Food Bank donation rules</a></p>
+        </li>
+        <li data-operator=""charlotte-animal-care"" data-fit=""unknown"" id=""answer--sealed-dry--charlotte-animal-care"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--sealed-dry--charlotte-animal-care"" aria-label=""Charlotte Animal Care &amp; Control — current donation rules unconfirmed — Donate a factory-sealed dry dog or cat food bag"">Charlotte Animal Care &amp; Control — current donation rules unconfirmed</a></h3><p class=""area"">Charlotte, North Carolina</p>
+          <p><span class=""fit unknown"">Unconfirmed</span></p>
+          <p>The checked rules leave this item unclear. Confirm with the organizer.</p>
+          <p class=""source""><a href=""https://www.charlottenc.gov/Animal-Care-and-Control/Donate"">Check with Charlotte Animal Care &amp; Control — current donation rules unconfirmed</a></p>
+        </li>
+        <li data-operator=""montgomery-humane"" data-fit=""listed"" id=""answer--sealed-dry--montgomery-humane"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--sealed-dry--montgomery-humane"" aria-label=""Montgomery County Humane Society Pet Food Pantry — Donate a factory-sealed dry dog or cat food bag"">Montgomery County Humane Society Pet Food Pantry</a></h3><p class=""area"">Montgomery County, Maryland</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>Unopened, unexpired, non-prescription dry dog and cat food is listed.</p>
+          <p class=""source""><a href=""https://www.mchumane.org/community-support-pet-food-bank"">Montgomery County Humane Society pet food pantry terms</a></p>
+        </li>
+        <li data-operator=""toronto-humane"" data-fit=""listed"" id=""answer--sealed-dry--toronto-humane"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--sealed-dry--toronto-humane"" aria-label=""Toronto Humane Society food donations — Donate a factory-sealed dry dog or cat food bag"">Toronto Humane Society food donations</a></h3><p class=""area"">Toronto, Ontario</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>The in-kind donation page lists unopened dry dog and cat food.</p>
+          <p class=""source""><a href=""https://www.torontohumanesociety.com/what-monetary-and-retail-items-can-i-donate-to-toronto-humane-society/"">Toronto Humane Society in-kind donation rules</a></p>
+        </li>
+      </ul>
+      <p class=""return""><a href=""#items"">Choose another item</a></p>
+    </section>
+    <section id=""sealed-canned"" class=""comparison"" aria-labelledby=""sealed-canned-title"" tabindex=""-1"">
+      <h2 id=""sealed-canned-title"">Donate unopened canned dog or cat food</h2>
+      <ul class=""cards"" role=""list"">
+        <li data-operator=""wisconsin-humane"" data-fit=""listed"" id=""answer--sealed-canned--wisconsin-humane"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--sealed-canned--wisconsin-humane"" aria-label=""Wisconsin Humane Society animal-care donations — Donate unopened canned dog or cat food"">Wisconsin Humane Society animal-care donations</a></h3><p class=""area"">Wisconsin</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>Canned dog and cat food is listed among accepted animal-care items.</p>
+          <p class=""source""><a href=""https://www.wihumane.org/ways-to-give/wish-list/"">Wisconsin Humane Society accepted animal-care items</a></p>
+        </li>
+        <li data-operator=""humane-charlotte"" data-fit=""listed"" id=""answer--sealed-canned--humane-charlotte"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--sealed-canned--humane-charlotte"" aria-label=""Humane Society of Charlotte Pet Food Bank — Donate unopened canned dog or cat food"">Humane Society of Charlotte Pet Food Bank</a></h3><p class=""area"">Charlotte, North Carolina</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>Wet dog and cat food is listed. Keep the original packaging and check current donation instructions.</p>
+          <p class=""source""><a href=""https://humanesocietyofcharlotte.org/pfb/"">Humane Society of Charlotte Pet Food Bank donation rules</a></p>
+        </li>
+        <li data-operator=""charlotte-animal-care"" data-fit=""unknown"" id=""answer--sealed-canned--charlotte-animal-care"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--sealed-canned--charlotte-animal-care"" aria-label=""Charlotte Animal Care &amp; Control — current donation rules unconfirmed — Donate unopened canned dog or cat food"">Charlotte Animal Care &amp; Control — current donation rules unconfirmed</a></h3><p class=""area"">Charlotte, North Carolina</p>
+          <p><span class=""fit unknown"">Unconfirmed</span></p>
+          <p>The checked rules leave this item unclear. Confirm with the organizer.</p>
+          <p class=""source""><a href=""https://www.charlottenc.gov/Animal-Care-and-Control/Donate"">Check with Charlotte Animal Care &amp; Control — current donation rules unconfirmed</a></p>
+        </li>
+        <li data-operator=""montgomery-humane"" data-fit=""listed"" id=""answer--sealed-canned--montgomery-humane"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--sealed-canned--montgomery-humane"" aria-label=""Montgomery County Humane Society Pet Food Pantry — Donate unopened canned dog or cat food"">Montgomery County Humane Society Pet Food Pantry</a></h3><p class=""area"">Montgomery County, Maryland</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>The pantry lists unopened, unexpired, non-prescription canned food for both dogs and cats.</p>
+          <p class=""source""><a href=""https://www.mchumane.org/community-support-pet-food-bank"">Montgomery County Humane Society pet food pantry terms</a></p>
+        </li>
+        <li data-operator=""toronto-humane"" data-fit=""listed"" id=""answer--sealed-canned--toronto-humane"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--sealed-canned--toronto-humane"" aria-label=""Toronto Humane Society food donations — Donate unopened canned dog or cat food"">Toronto Humane Society food donations</a></h3><p class=""area"">Toronto, Ontario</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>The guide lists unopened canned dog and cat food.</p>
+          <p class=""source""><a href=""https://www.torontohumanesociety.com/what-monetary-and-retail-items-can-i-donate-to-toronto-humane-society/"">Toronto Humane Society in-kind donation rules</a></p>
+        </li>
+      </ul>
+      <p class=""return""><a href=""#items"">Choose another item</a></p>
+    </section>
+    <section id=""past-date"" class=""comparison"" aria-labelledby=""past-date-title"" tabindex=""-1"">
+      <h2 id=""past-date-title"">Donate pet food past its expiration date</h2>
+      <ul class=""cards"" role=""list"">
+        <li data-operator=""wisconsin-humane"" data-fit=""excluded"" id=""answer--past-date--wisconsin-humane"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--past-date--wisconsin-humane"" aria-label=""Wisconsin Humane Society animal-care donations — Donate pet food past its expiration date"">Wisconsin Humane Society animal-care donations</a></h3><p class=""area"">Wisconsin</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>The organization explicitly excludes expired pet food.</p>
+          <p class=""source""><a href=""https://www.wihumane.org/ways-to-give/wish-list/"">Wisconsin Humane Society accepted animal-care items</a></p>
+        </li>
+        <li data-operator=""humane-charlotte"" data-fit=""unknown"" id=""answer--past-date--humane-charlotte"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--past-date--humane-charlotte"" aria-label=""Humane Society of Charlotte Pet Food Bank — Donate pet food past its expiration date"">Humane Society of Charlotte Pet Food Bank</a></h3><p class=""area"">Charlotte, North Carolina</p>
+          <p><span class=""fit unknown"">Unconfirmed</span></p>
+          <p>The checked rules leave this item unclear. Confirm with the organizer.</p>
+          <p class=""source""><a href=""https://humanesocietyofcharlotte.org/pfb/"">Check with Humane Society of Charlotte Pet Food Bank</a></p>
+        </li>
+        <li data-operator=""charlotte-animal-care"" data-fit=""unknown"" id=""answer--past-date--charlotte-animal-care"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--past-date--charlotte-animal-care"" aria-label=""Charlotte Animal Care &amp; Control — current donation rules unconfirmed — Donate pet food past its expiration date"">Charlotte Animal Care &amp; Control — current donation rules unconfirmed</a></h3><p class=""area"">Charlotte, North Carolina</p>
+          <p><span class=""fit unknown"">Unconfirmed</span></p>
+          <p>The checked rules leave this item unclear. Confirm with the organizer.</p>
+          <p class=""source""><a href=""https://www.charlottenc.gov/Animal-Care-and-Control/Donate"">Check with Charlotte Animal Care &amp; Control — current donation rules unconfirmed</a></p>
+        </li>
+        <li data-operator=""montgomery-humane"" data-fit=""excluded"" id=""answer--past-date--montgomery-humane"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--past-date--montgomery-humane"" aria-label=""Montgomery County Humane Society Pet Food Pantry — Donate pet food past its expiration date"">Montgomery County Humane Society Pet Food Pantry</a></h3><p class=""area"">Montgomery County, Maryland</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>The pantry excludes expired food.</p>
+          <p class=""source""><a href=""https://www.mchumane.org/community-support-pet-food-bank"">Montgomery County Humane Society pet food pantry terms</a></p>
+        </li>
+        <li data-operator=""toronto-humane"" data-fit=""unknown"" id=""answer--past-date--toronto-humane"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--past-date--toronto-humane"" aria-label=""Toronto Humane Society food donations — Donate pet food past its expiration date"">Toronto Humane Society food donations</a></h3><p class=""area"">Toronto, Ontario</p>
+          <p><span class=""fit unknown"">Unconfirmed</span></p>
+          <p>The checked rules leave this item unclear. Confirm with the organizer.</p>
+          <p class=""source""><a href=""https://www.torontohumanesociety.com/what-monetary-and-retail-items-can-i-donate-to-toronto-humane-society/"">Check with Toronto Humane Society food donations</a></p>
+        </li>
+      </ul>
+      <p class=""return""><a href=""#items"">Choose another item</a></p>
+    </section>
+    <section id=""repackaged"" class=""comparison"" aria-labelledby=""repackaged-title"" tabindex=""-1"">
+      <h2 id=""repackaged-title"">Donate dry food transferred out of its original bag</h2>
+      <ul class=""cards"" role=""list"">
+        <li data-operator=""wisconsin-humane"" data-fit=""excluded"" id=""answer--repackaged--wisconsin-humane"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--repackaged--wisconsin-humane"" aria-label=""Wisconsin Humane Society animal-care donations — Donate dry food transferred out of its original bag"">Wisconsin Humane Society animal-care donations</a></h3><p class=""area"">Wisconsin</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>Dry food transferred out of its original bag does not meet the unopened-bag requirement.</p>
+          <p class=""source""><a href=""https://www.wihumane.org/ways-to-give/wish-list/"">Wisconsin Humane Society accepted animal-care items</a></p>
+        </li>
+        <li data-operator=""humane-charlotte"" data-fit=""excluded"" id=""answer--repackaged--humane-charlotte"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--repackaged--humane-charlotte"" aria-label=""Humane Society of Charlotte Pet Food Bank — Donate dry food transferred out of its original bag"">Humane Society of Charlotte Pet Food Bank</a></h3><p class=""area"">Charlotte, North Carolina</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>The food bank requires original packaging to verify the product.</p>
+          <p class=""source""><a href=""https://humanesocietyofcharlotte.org/pfb/"">Humane Society of Charlotte Pet Food Bank donation rules</a></p>
+        </li>
+        <li data-operator=""charlotte-animal-care"" data-fit=""unknown"" id=""answer--repackaged--charlotte-animal-care"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--repackaged--charlotte-animal-care"" aria-label=""Charlotte Animal Care &amp; Control — current donation rules unconfirmed — Donate dry food transferred out of its original bag"">Charlotte Animal Care &amp; Control — current donation rules unconfirmed</a></h3><p class=""area"">Charlotte, North Carolina</p>
+          <p><span class=""fit unknown"">Unconfirmed</span></p>
+          <p>The checked rules leave this item unclear. Confirm with the organizer.</p>
+          <p class=""source""><a href=""https://www.charlottenc.gov/Animal-Care-and-Control/Donate"">Check with Charlotte Animal Care &amp; Control — current donation rules unconfirmed</a></p>
+        </li>
+        <li data-operator=""montgomery-humane"" data-fit=""excluded"" id=""answer--repackaged--montgomery-humane"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--repackaged--montgomery-humane"" aria-label=""Montgomery County Humane Society Pet Food Pantry — Donate dry food transferred out of its original bag"">Montgomery County Humane Society Pet Food Pantry</a></h3><p class=""area"">Montgomery County, Maryland</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>The pantry requires unopened food.</p>
+          <p class=""source""><a href=""https://www.mchumane.org/community-support-pet-food-bank"">Montgomery County Humane Society pet food pantry terms</a></p>
+        </li>
+        <li data-operator=""toronto-humane"" data-fit=""excluded"" id=""answer--repackaged--toronto-humane"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--repackaged--toronto-humane"" aria-label=""Toronto Humane Society food donations — Donate dry food transferred out of its original bag"">Toronto Humane Society food donations</a></h3><p class=""area"">Toronto, Ontario</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>The organization excludes opened pet food containers and bags.</p>
+          <p class=""source""><a href=""https://www.torontohumanesociety.com/what-monetary-and-retail-items-can-i-donate-to-toronto-humane-society/"">Toronto Humane Society in-kind donation rules</a></p>
+        </li>
+      </ul>
+      <p class=""return""><a href=""#items"">Choose another item</a></p>
+    </section>
+    <section id=""before-driving"" class=""prep"" aria-labelledby=""before-driving-title"" tabindex=""-1"">
+      <h2 id=""before-driving-title"">Before driving</h2>
+      <p>Confirm the exact organization, packaging, date restrictions and current donation drop-off instructions.</p>
+      <ul class=""cards"" role=""list"">
+        <li>
+          <h3>Wisconsin Humane Society animal-care donations</h3><p class=""area"">Wisconsin</p>
+          <dl>
+            <dt>Donation route</dt><dd>Use the named campus and its current hours. The pantry accepts drop-offs at WHS shelters during operating hours. <span class=""source""><a href=""https://www.wihumane.org/service/pet-food-pantry/"">Wisconsin Humane Society Pet Food Pantry — donations and receiving assistance</a></span></dd>
+            <dt>Receiving food is separate</dt><dd>Pantry supplies depend on donations; the published program does not guarantee stock. Check the selected campus before a trip. <span class=""source""><a href=""https://www.wihumane.org/service/pet-food-pantry/"">Wisconsin Humane Society Pet Food Pantry — donations and receiving assistance</a></span></dd>
+          </dl>
+          <p><a href=""https://www.wihumane.org/ways-to-give/wish-list/"">Wisconsin Humane Society accepted animal-care items</a></p>
+        </li>
+        <li>
+          <h3>Humane Society of Charlotte Pet Food Bank</h3><p class=""area"">Charlotte, North Carolina</p>
+          <dl>
+            <dt>Donating food</dt><dd>Keep dry food in its original packaging. Confirm the current donation entrance; large donations require a scheduled drop-off. <span class=""source""><a href=""https://humanesocietyofcharlotte.org/pfb/"">Humane Society of Charlotte Pet Food Bank donation rules</a></span></dd>
+            <dt>Seeking assistance</dt><dd>The assistance page reviewed December 1 says new-client submissions are paused. It serves owned pets of Mecklenburg County residents and requires pickup appointments. Recheck the notice; donating does not establish eligibility or availability. <span class=""source""><a href=""https://humanesocietyofcharlotte.org/retention/pet-food-bank/"">Humane Society of Charlotte assistance eligibility and new-client pause notice</a></span></dd>
+          </dl>
+          <p><a href=""https://humanesocietyofcharlotte.org/pfb/"">Humane Society of Charlotte Pet Food Bank donation rules</a></p>
+        </li>
+        <li>
+          <h3>Charlotte Animal Care &amp; Control — current donation rules unconfirmed</h3><p class=""area"">Charlotte, North Carolina</p>
+          <dl>
+            <dt>Current policy not verified</dt><dd>The December 1 source retrieval was unavailable. Earlier rules are not presented as current. Check the City donation page directly before bringing food; do not substitute the separate Humane Society of Charlotte rules. <span class=""source""><a href=""https://www.charlottenc.gov/Animal-Care-and-Control/Donate"">Charlotte Animal Care &amp; Control donation page — December 1 retrieval unavailable; prior review November 26</a> (reviewed <time datetime=""2026-11-26"">November 26, 2026</time>)</span></dd>
+          </dl>
+          <p><a href=""https://www.charlottenc.gov/Animal-Care-and-Control/Donate"">Charlotte Animal Care &amp; Control donation page — December 1 retrieval unavailable; prior review November 26</a> (reviewed <time datetime=""2026-11-26"">November 26, 2026</time>)</p>
+        </li>
+        <li>
+          <h3>Montgomery County Humane Society Pet Food Pantry</h3><p class=""area"">Montgomery County, Maryland</p>
+          <dl>
+            <dt>Donation conditions</dt><dd>Only unopened, unexpired, non-prescription dog or cat food; smaller dry-food bags are preferred. Check current drop-off instructions. <span class=""source""><a href=""https://www.mchumane.org/community-support-pet-food-bank"">Montgomery County Humane Society pet food pantry terms</a></span></dd>
+            <dt>Receiving food is separate</dt><dd>The pantry warns that inventory can run out. Its distribution schedule differs from donation drop-off; check current hours and eligibility directly. <span class=""source""><a href=""https://www.mchumane.org/community-support-pet-food-bank"">Montgomery County Humane Society pet food pantry terms</a></span></dd>
+          </dl>
+          <p><a href=""https://www.mchumane.org/community-support-pet-food-bank"">Montgomery County Humane Society pet food pantry terms</a></p>
+        </li>
+        <li>
+          <h3>Toronto Humane Society food donations</h3><p class=""area"">Toronto, Ontario</p>
+          <dl>
+            <dt>Donation route</dt><dd>The guide lists 11 River Street during operating hours. Check current hours and needs before traveling. Donation acceptance does not establish eligibility for a community assistance program. <span class=""source""><a href=""https://www.torontohumanesociety.com/what-monetary-and-retail-items-can-i-donate-to-toronto-humane-society/"">Toronto Humane Society in-kind donation rules</a></span></dd>
+          </dl>
+          <p><a href=""https://www.torontohumanesociety.com/what-monetary-and-retail-items-can-i-donate-to-toronto-humane-society/"">Toronto Humane Society in-kind donation rules</a></p>
+        </li>
+      </ul>
+    </section>
+    <!-- PET-FOOD-DONATION-RULES:END -->
+    <section class=""comparison"" aria-labelledby=""next-step-title"">
+      <h2 id=""next-step-title"">Before you go</h2>
+      <p>Tell the organization the food type, whether the package is open, whether it remains in its original packaging and the printed expiration date. Ask where and when donations are currently accepted. Do not leave food outside a closed facility without its instructions.</p>
+      <p><a href=""https://itsmeb-lab.github.io/wilke-public-labs/pet-food-donation-rules/comparison.csv"" download>Download the 25 question and program rows (CSV)</a>.</p>
+      <p><a href=""https://itsmeb-lab.github.io/wilke-public-labs/guide-finder/"">Find another community resource guide</a>.</p>
+    </section>"

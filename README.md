@@ -146,7 +146,7 @@ Found these labs through Upwork? Keep pre-contract discussion and payment in the
 
 The [public sitemap](https://itsmeb-lab.github.io/wilke-public-labs/sitemap.xml) lists the current published site URLs; consult the sitemap itself for the current inventory rather than relying on a count in this README. Its presence and the pages' metadata do not prove search indexing, visitors or conversions.
 
-Subscribe to the [community guide updates feed](https://itsmeb-lab.github.io/wilke-public-labs/guide-updates.xml) in an RSS reader. Each item uses the original canonical guide URL and its observed deployment time.
+Subscribe to the [community guide updates feed](https://itsmeb-lab.github.io/wilke-public-labs/guide-updates.xml) in an RSS reader. Each item uses the original canonical guide URL and its publication date; deployment verification is recorded separately.
 
 ## License
 

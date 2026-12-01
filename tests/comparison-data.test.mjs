@@ -10,12 +10,12 @@ const { records } = snapshot;
 
 test('combined downloads match the reviewed article catalogs', () => {
   update('--check');
-  assert.equal(snapshot.snapshot.guide_count, 16);
-  assert.equal(snapshot.snapshot.program_route_count, 100);
+  assert.equal(snapshot.snapshot.guide_count, 18);
+  assert.equal(snapshot.snapshot.program_route_count, 110);
   assert.equal(snapshot.snapshot.country_count, 5);
-  assert.equal(snapshot.snapshot.record_count, 512);
-  assert.equal(snapshot.snapshot.reviewed_rule_count, 390);
-  assert.equal(snapshot.snapshot.unconfirmed_count, 122);
+  assert.equal(snapshot.snapshot.record_count, 562);
+  assert.equal(snapshot.snapshot.reviewed_rule_count, 430);
+  assert.equal(snapshot.snapshot.unconfirmed_count, 132);
   assert.equal(new Set(records.map(({ record_id }) => record_id)).size, records.length);
   assert.deepEqual(JSON.parse(read('comparison-data/community-comparisons.json')), snapshot);
 });

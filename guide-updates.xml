@@ -5,8 +5,22 @@
   <link>https://itsmeb-lab.github.io/wilke-public-labs/#community-guides</link>
   <description>New public comparisons, planning worksheets and source-linked community guides.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 26 Nov 2026 15:17:30 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 21:21:09 GMT</lastBuildDate>
   <atom:link href="https://itsmeb-lab.github.io/wilke-public-labs/guide-updates.xml" rel="self" type="application/rss+xml" />
+  <item>
+    <title>Borrow a Library Wi-Fi Hotspot</title>
+    <link>https://itsmeb-lab.github.io/wilke-public-labs/library-hotspot-lending/</link>
+    <guid isPermaLink="true">https://itsmeb-lab.github.io/wilke-public-labs/library-hotspot-lending/</guid>
+    <description>Compare hotspot eligibility, holds, loan periods and returns at selected U.S. and Canadian libraries. See unavailable cycles and unresolved terms before traveling.</description>
+    <pubDate>Tue, 01 Dec 2026 21:21:09 GMT</pubDate>
+  </item>
+  <item>
+    <title>Where to Donate Pet Food</title>
+    <link>https://itsmeb-lab.github.io/wilke-public-labs/pet-food-donation-rules/</link>
+    <guid isPermaLink="true">https://itsmeb-lab.github.io/wilke-public-labs/pet-food-donation-rules/</guid>
+    <description>Compare opened and sealed pet-food donation rules at selected U.S. and Canadian organizations. Check original packaging, expiration restrictions and current drop-off instructions.</description>
+    <pubDate>Tue, 01 Dec 2026 21:21:09 GMT</pubDate>
+  </item>
   <item>
     <title>Borrow a Home Energy Meter or Thermal Camera</title>
     <link>https://itsmeb-lab.github.io/wilke-public-labs/home-energy-tool-lending/</link>
@@ -128,3 +142,4 @@
   </item>
 </channel>
 </rss>
+
