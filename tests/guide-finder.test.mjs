@@ -11,7 +11,7 @@ const read = (file) => readFileSync(new URL('../' + file, import.meta.url), 'utf
 
 test('finder projections stay in sync with the public guide catalogs', () => {
   update('--check');
-  assert.equal(guides.length, 16);
+  assert.equal(guides.length, 18);
   assert.equal(regions.length, 33);
   const html = read('guide-finder/index.html');
   for (const { slug, tasks } of guides) {

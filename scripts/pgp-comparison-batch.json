@@ -1,0 +1,41 @@
+[
+  {
+    "slug": "library-hotspot-lending",
+    "marker": "LIBRARY-HOTSPOT-LENDING",
+    "catalog": "../library-hotspot-lending/catalog.json",
+    "title": "Borrow a Library Wi-Fi Hotspot",
+    "heading": "Where can I borrow a library Wi-Fi hotspot?",
+    "description": "Compare hotspot eligibility, holds, loan periods and returns at selected U.S. and Canadian libraries. See unavailable cycles and unresolved terms before traveling.",
+    "intro": [
+      "A borrowed Wi-Fi hotspot can provide temporary internet access, but the card rules, loan period and return instructions depend on the library and the exact kit.",
+      "This guide compares five named lending routes in Greenfield, York County, Los Angeles and Toronto. It describes published policies, not live stock or guaranteed coverage. Confirm eligibility and availability with the named library."
+    ],
+    "notes": [
+      { "text": "Availability: these are published lending rules, not live inventory. Toronto's page reviewed December 1, 2026 reports no units remaining in the current cycle and points to Winter 2027. Check the library before traveling.", "source": "https://tpl.ca/using-the-library/computer-services/wifi-hotspots/" },
+      { "text": "LAPL's hotspot listing and linked mobile-device agreement differ in scope. Ask staff to confirm the standalone hotspot's age, loan and return conditions; do not apply computer-bundle or kiosk rules automatically.", "source": "https://www.lapl.org/tech2go" },
+      { "text": "The linked LAPL agreement contains separate computer-bundle conditions. Ask which terms govern the item you plan to borrow.", "source": "https://www.lapl.org/sites/default/files/media/document/2026-07/tech2go-mobile-device-usage-agreement-revised.pdf" }
+    ],
+    "copy": { "prepAnchor": "before-checkout", "prepHeading": "Before checkout", "prepLead": "Confirm the exact kit, eligibility, service coverage, availability and due date with the lending library." },
+    "followup": "Name the exact hotspot or bundle when you ask. Confirm the card and age requirements, loan length, pickup process, due date and return branch. A published policy does not mean a unit is available or that service will reach your location.",
+    "uniqueValue": "One source-linked comparison distinguishes five named lending routes, conflicting standalone-versus-bundle terms, exhausted lending cycles and explicitly unresolved answers."
+  },
+  {
+    "slug": "pet-food-donation-rules",
+    "marker": "PET-FOOD-DONATION-RULES",
+    "catalog": "../pet-food-donation-rules/catalog.json",
+    "title": "Where to Donate Pet Food",
+    "heading": "Where can I donate pet food, and what condition must it be in?",
+    "description": "Compare opened and sealed pet-food donation rules at selected U.S. and Canadian organizations. Check original packaging, expiration restrictions and current drop-off instructions.",
+    "intro": [
+      "An opened bag of dry food can be useful to one program and refused by another. Keep the original packaging, identify the exact organization and check its current instructions before loading the car.",
+      "This guide compares donating food, not eligibility to receive aid. Four organizations' donation sources were reviewed December 1, 2026. Charlotte Animal Care & Control could not be rechecked; all five of its answers remain unconfirmed."
+    ],
+    "notes": [
+      { "text": "Charlotte Animal Care & Control's donation page could not be rechecked on December 1. Do not rely on its older recorded instructions; confirm the current policy directly before traveling.", "source": "https://www.charlottenc.gov/Animal-Care-and-Control/Donate" },
+      { "text": "Humane Society of Charlotte donation rules and assistance rules are different. Its assistance page reports a pause on new aid clients while describing donation options. A listed donation does not establish an appointment or eligibility to receive food.", "source": "https://humanesocietyofcharlotte.org/retention/pet-food-bank/" }
+    ],
+    "copy": { "prepAnchor": "before-driving", "prepHeading": "Before driving", "prepLead": "Confirm the exact organization, packaging, date restrictions and current donation drop-off instructions." },
+    "followup": "Tell the organization the food type, whether the package is open, whether it remains in its original packaging and the printed expiration date. Ask where and when donations are currently accepted. Do not leave food outside a closed facility without its instructions.",
+    "uniqueValue": "One source-linked comparison separates opened-food allowances from sealed-package requirements across named organizations, keeps a failed source recheck unconfirmed, and distinguishes donating from receiving aid."
+  }
+]

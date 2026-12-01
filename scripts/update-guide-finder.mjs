@@ -48,6 +48,9 @@ const regionNames = Object.freeze({
 });
 
 const taskAliases = {
+  "library-hotspot-lending": {"minor-with-guardian": ["borrow wifi wi-fi hotspot internet teenager child parent guardian library age"], "hold-hotspot": ["reserve wifi wi-fi hotspot mobile internet library hold availability"], "keep-six-weeks": ["borrow wifi hotspot internet six weeks long loan due date"], "same-item-renewal": ["renew extend wifi hotspot loan internet library"], "other-branch": ["return wifi hotspot different another library branch kit"]},
+  "pet-food-donation-rules": {"open-dry": ["donate opened open bag dry pet dog cat food original packaging"], "sealed-dry": ["donate unopened sealed dry kibble dog cat pet food"], "sealed-canned": ["donate unopened canned wet dog cat pet food cans"], "past-date": ["donate expired pet food expiration date dog cat"], "repackaged": ["donate repackaged pet food container transferred missing original bag"]},
+
   'home-energy-tool-lending': {
     'power-meter': ['borrow check out plug-in electricity meter kill a watt energy monitor appliance watts library'],
     'thermal-camera': ['borrow check out thermal imaging camera infrared heat picture flir home energy library'],
