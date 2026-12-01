@@ -39,3 +39,7 @@ Refresh the public finder when a guide, task or named route changes. Update the 
 The Spanish Milwaukee guide uses the same route, task, source and status records as the English guide. When the English catalog changes, review every affected Spanish entry, replace the catalog hash in the translation file with that reviewed snapshot’s hash, and run `node scripts/update-milwaukee-bulky-es.mjs --write`. The reciprocal language links are checked separately from the canonical links.
 
 Refresh the combined data with `node scripts/update-comparison-data.mjs --write` after any catalog change. The CSV, JSON and published summary derive from the same records as the individual comparisons. The Spanish edition uses the English comparison source records and does not multiply those records.
+
+### Spanish hotspot projection
+
+The existing English hotspot catalog is the sole policy inventory. After a source change, review the Spanish dictionary and update its source blob identity, regenerate with `node scripts/update-library-hotspot-es.mjs --write`, and check both language views, reciprocal language links and finder routes before release. No extra records are counted in the combined dataset.

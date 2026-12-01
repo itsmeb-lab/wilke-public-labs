@@ -26,6 +26,7 @@ export const comparisonGuides = Object.freeze([
   { slug: 'pet-food-donation-rules', marker: 'PET-FOOD-DONATION-RULES' },
 ]);
 const localizedGuides = Object.freeze([
+  { slug: 'prestamo-wifi-bibliotecas', marker: 'LIBRARY-HOTSPOT-ES', catalogSlug: 'library-hotspot-lending' },
   { slug: 'milwaukee-articulos-voluminosos', marker: 'MILWAUKEE-BULKY-ES', catalogSlug: 'milwaukee-bulky-items' },
 ]);
 const read = (path) => readFileSync(new URL(path, root), 'utf8');

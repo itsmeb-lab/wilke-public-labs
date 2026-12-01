@@ -12,7 +12,7 @@ Freelance profiles and claims are weak evidence. This repository is the opposite
 
 ## Find a free community resource
 
-Start with the [community guide finder](https://itsmeb-lab.github.io/wilke-public-labs/guide-finder/) to browse tasks and named programs, or the [comparison data](https://itsmeb-lab.github.io/wilke-public-labs/comparison-data/) to inspect the source-linked records. The comparisons cover selected programs in the United States, Canada, the United Kingdom, Australia and New Zealand, not every location in those countries. Most guides are in English; the [Spanish Milwaukee bulky-item guide](https://itsmeb-lab.github.io/wilke-public-labs/milwaukee-articulos-voluminosos/) shares the English guide's underlying policy records. Check the operator's current instructions before making a trip. Published rules are not live availability, and unconfirmed details are not approvals.
+Start with the [community guide finder](https://itsmeb-lab.github.io/wilke-public-labs/guide-finder/) to browse tasks and named programs, or the [comparison data](https://itsmeb-lab.github.io/wilke-public-labs/comparison-data/) to inspect the source-linked records. The comparisons cover selected programs in the United States, Canada, the United Kingdom, Australia and New Zealand, not every location in those countries. Most guides are in English; the [Spanish Milwaukee bulky-item guide](https://itsmeb-lab.github.io/wilke-public-labs/milwaukee-articulos-voluminosos/) shares the English guide's underlying policy records, as does the [Spanish library Wi-Fi hotspot guide](https://itsmeb-lab.github.io/wilke-public-labs/prestamo-wifi-bibliotecas/). Check the operator's current instructions before making a trip. Published rules are not live availability, and unconfirmed details are not approvals.
 
 ## Live labs
 
@@ -101,6 +101,9 @@ Then open a lab:
 - `http://localhost:8080/tool-library-borrowing/`
 - `http://localhost:8080/library-sensory-spaces/`
 - `http://localhost:8080/eyeglass-donation-rules/`
+- `http://localhost:8080/library-hotspot-lending/`
+- `http://localhost:8080/prestamo-wifi-bibliotecas/`
+- `http://localhost:8080/pet-food-donation-rules/`
 - `http://localhost:8080/guide-finder/`
 - `http://localhost:8080/comparison-data/`
 - `http://localhost:8080/library-instrument-borrowing/`

@@ -48,7 +48,7 @@ const regionNames = Object.freeze({
 });
 
 const taskAliases = {
-  "library-hotspot-lending": {"minor-with-guardian": ["borrow wifi wi-fi hotspot internet teenager child parent guardian library age"], "hold-hotspot": ["reserve wifi wi-fi hotspot mobile internet library hold availability"], "keep-six-weeks": ["borrow wifi hotspot internet six weeks long loan due date"], "same-item-renewal": ["renew extend wifi hotspot loan internet library"], "other-branch": ["return wifi hotspot different another library branch kit"]},
+  "library-hotspot-lending":{"minor-with-guardian":["borrow wifi wi-fi hotspot internet teenager child parent guardian library age","pedir prestado punto wifi biblioteca adolescente menor tutor 14 17"],"hold-hotspot":["reserve wifi wi-fi hotspot mobile internet library hold availability","reservar reserva punto wifi biblioteca internet"],"keep-six-weeks":["borrow wifi hotspot internet six weeks long loan due date","conservar préstamo punto wifi biblioteca seis semanas plazo"],"same-item-renewal":["renew extend wifi hotspot loan internet library","renovar renovación préstamo punto wifi biblioteca internet"],"other-branch":["return wifi hotspot different another library branch kit","devolver devolución punto wifi biblioteca otra sucursal"]},
   "pet-food-donation-rules": {"open-dry": ["donate opened open bag dry pet dog cat food original packaging"], "sealed-dry": ["donate unopened sealed dry kibble dog cat pet food"], "sealed-canned": ["donate unopened canned wet dog cat pet food cans"], "past-date": ["donate expired pet food expiration date dog cat"], "repackaged": ["donate repackaged pet food container transferred missing original bag"]},
 
   'home-energy-tool-lending': {
