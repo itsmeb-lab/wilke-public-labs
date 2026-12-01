@@ -10,6 +10,10 @@ Public, inspectable capability demos for automation, workflow reliability, and A
 
 Freelance profiles and claims are weak evidence. This repository is the opposite: small runnable demos with source code, explicit truth boundaries, and reproducible tests.
 
+## Find a free community resource
+
+Start with the [community guide finder](https://itsmeb-lab.github.io/wilke-public-labs/guide-finder/) to browse tasks and named programs, or the [comparison data](https://itsmeb-lab.github.io/wilke-public-labs/comparison-data/) to inspect the source-linked records. The comparisons cover selected programs in the United States, Canada, the United Kingdom, Australia and New Zealand, not every location in those countries. Most guides are in English; the [Spanish Milwaukee bulky-item guide](https://itsmeb-lab.github.io/wilke-public-labs/milwaukee-articulos-voluminosos/) shares the English guide's underlying policy records. Check the operator's current instructions before making a trip. Published rules are not live availability, and unconfirmed details are not approvals.
+
 ## Live labs
 
 ### 01 — Automation Reliability Lab
@@ -104,6 +108,10 @@ Then open a lab:
 - `http://localhost:8080/library-memory-labs/`
 - `http://localhost:8080/household-document-shredding/`
 - `http://localhost:8080/library-state-park-passes/`
+- `http://localhost:8080/home-energy-tool-lending/`
+- `http://localhost:8080/milwaukee-junk-removal/`
+- `http://localhost:8080/estimate-change-calculator/`
+- `http://localhost:8080/hardwood-finish-return/`
 
 See [how to verify the public comparisons and trace a source change](./COMPARISON-MAINTENANCE.md).
 
@@ -136,7 +144,7 @@ Start with the [diagnostic scope and free handoff checklist](https://wilkeservic
 
 Found these labs through Upwork? Keep pre-contract discussion and payment in the existing Upwork conversation. Do not use the direct-site contact route to move a marketplace relationship off-platform.
 
-The [public sitemap](https://itsmeb-lab.github.io/wilke-public-labs/sitemap.xml) lists the twenty-three published pages. Its presence and the pages' metadata do not prove search indexing, visitors or conversions.
+The [public sitemap](https://itsmeb-lab.github.io/wilke-public-labs/sitemap.xml) lists the current published site URLs; consult the sitemap itself for the current inventory rather than relying on a count in this README. Its presence and the pages' metadata do not prove search indexing, visitors or conversions.
 
 Subscribe to the [community guide updates feed](https://itsmeb-lab.github.io/wilke-public-labs/guide-updates.xml) in an RSS reader. Each item uses the original canonical guide URL and its observed deployment time.
 
