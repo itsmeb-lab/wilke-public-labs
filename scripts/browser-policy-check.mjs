@@ -36,6 +36,7 @@ const served=new Map([
  ["library-state-park-passes",new Set(["index.html"])],
  ["home-energy-tool-lending",new Set(["index.html"])],
  ["library-hotspot-lending",new Set(["index.html"])],
+ ["prestamo-wifi-bibliotecas",new Set(["index.html"])],
  ["pet-food-donation-rules",new Set(["index.html"])],
  ["guide-finder",new Set(["index.html","finder.css","index-data.mjs","search.mjs","app.mjs"])],
  ["milwaukee-articulos-voluminosos",new Set(["index.html"])],
@@ -301,6 +302,7 @@ try{
    {folder:"home-energy-tool-lending",name:"home energy power meters",anchor:"power-meter",title:"Borrow a plug-in electricity meter",statuses:{"fargo":"listed","norfolk":"ask","fairfax":"listed","vancouver":"listed","kent":"unknown","joondalup":"listed","ballarat":"ask","dunedin":"listed"}},
  {folder:"library-state-park-passes",name:"library park pass holds",anchor:"library-hold",title:"Place a library hold before pickup",statuses:{"wisconsin-dnr":"unknown","york-county-sc":"excluded","mesa-county-co":"listed","california-library":"unknown","anne-arundel-md":"unknown","northern-onondaga-ny":"excluded","toronto-on":"listed"}},
    {folder:"library-hotspot-lending",name:"hotspot loan scope",anchor:"keep-six-weeks",title:"Keep a hotspot for at least six weeks",statuses:{greenfield:"excluded","york-county":"excluded","la-standalone":"ask","la-computer-bundle":"listed",toronto:"listed"}},
+   {folder:"prestamo-wifi-bibliotecas",name:"Spanish hotspot loan scope",anchor:"keep-six-weeks",title:"Conservar un punto Wi-Fi al menos seis semanas",statuses:{greenfield:"excluded","york-county":"excluded","la-standalone":"ask","la-computer-bundle":"listed",toronto:"listed"}},
    {folder:"pet-food-donation-rules",name:"opened pet food donations",anchor:"open-dry",title:"Donate an opened bag of dry food in its original packaging",statuses:{"wisconsin-humane":"excluded","humane-charlotte":"listed","charlotte-animal-care":"unknown","montgomery-humane":"excluded","toronto-humane":"excluded"}},
    {folder:"milwaukee-articulos-voluminosos",name:"Milwaukee articles in Spanish",anchor:"tv",title:"Televisor",statuses:{"milwaukee-curb":"excluded","milwaukee-drop-off":"listed","wauwatosa-curb":"listed","wauwatosa-drop-off":"listed"}}
   ];

@@ -1,0 +1,132 @@
+{
+  "sourceBlob": "4312b37d3135d792389655a2c141b7e1122f445b",
+  "sources": {
+    "greenfield-guide": "Greenfield Public Library · acuerdo de préstamo de puntos Wi-Fi",
+    "york-county-guide": "York County Library · política de puntos Wi-Fi",
+    "la-standalone-guide": "Los Angeles Public Library Tech2go · condiciones del dispositivo individual",
+    "la-computer-bundle-guide": "Los Angeles Public Library Tech2go · condiciones del equipo combinado",
+    "toronto-guide": "Toronto Public Library · plazos de préstamo y excepciones de devolución",
+    "toronto-program": "Toronto Public Library · requisitos y aviso del ciclo de préstamos Wi-Fi",
+    "la-standalone-agreement": "LAPL · acuerdo de dispositivos móviles enlazado, alcance y excepciones por dispositivo",
+    "la-computer-bundle-agreement": "LAPL · acuerdo de dispositivos móviles enlazado, alcance y excepciones por dispositivo"
+  },
+  "tasks": {
+    "minor-with-guardian": "Pedir prestado un punto Wi-Fi entre los 14 y 17 años con un tutor",
+    "hold-hotspot": "Reservar un punto Wi-Fi",
+    "keep-six-weeks": "Conservar un punto Wi-Fi al menos seis semanas",
+    "same-item-renewal": "Renovar el préstamo del mismo punto Wi-Fi",
+    "other-branch": "Devolver el equipo en otra sucursal"
+  },
+  "operators": {
+    "greenfield": {
+      "name": "Greenfield Public Library · punto Wi-Fi",
+      "area": "Greenfield, Wisconsin, Estados Unidos",
+      "prep": [
+        [
+          "Tarjeta válida",
+          "Lleve una tarjeta actualizada del Milwaukee County Federated Library System; el acuerdo exige multas inferiores a 10,01 USD. Los dispositivos se prestan por orden de llegada."
+        ],
+        [
+          "Límite por hogar",
+          "Un equipo por hogar, seguido de siete días de espera después de devolverlo. Confirme que haya una unidad disponible antes de viajar."
+        ],
+        [
+          "Zona de servicio",
+          "La política limita el uso de internet a Estados Unidos. Esta guía no verifica la señal ni la disponibilidad actual."
+        ]
+      ]
+    },
+    "york-county": {
+      "name": "York County Library · puntos Wi-Fi móviles",
+      "area": "Condado de York, Carolina del Sur, Estados Unidos",
+      "prep": [
+        [
+          "Qué llevar",
+          "Se requiere una tarjeta de YCL en regla, multas de no más de 10 USD y un acuerdo de préstamo de punto Wi-Fi firmado."
+        ],
+        [
+          "Cobertura y uso",
+          "La biblioteca advierte que la cobertura de T-Mobile es más débil en el oeste del condado de York. Se aplica filtrado; no se recomienda la reproducción de contenidos en línea ni los videojuegos."
+        ],
+        [
+          "Disponibilidad y vencimiento",
+          "La disponibilidad no está garantizada. La política publicada desactiva los dispositivos atrasados dentro de las 24 horas posteriores al vencimiento."
+        ]
+      ]
+    },
+    "la-standalone": {
+      "name": "Los Angeles Public Library Tech2go · punto Wi-Fi individual",
+      "area": "Los Ángeles, California, Estados Unidos",
+      "prep": [
+        [
+          "Elija el dispositivo correcto",
+          "Consulte la ficha Mobile Hotspots, no la del equipo con Chromebook. Compruebe la disponibilidad en el catálogo enlazado."
+        ],
+        [
+          "Confirme los requisitos",
+          "La descripción general habla de personas adultas. El acuerdo enlazado permite adolescentes para algunos dispositivos; confirme si la excepción se aplica a los puntos Wi-Fi individuales."
+        ],
+        [
+          "Confirme las condiciones del préstamo",
+          "La página del dispositivo indica seis semanas. El acuerdo enlazado establece otras condiciones generales para préstamos a domicilio; pregunte cuáles rigen este punto Wi-Fi."
+        ]
+      ]
+    },
+    "la-computer-bundle": {
+      "name": "Los Angeles Public Library Tech2go · equipo con computadora",
+      "area": "Los Ángeles, California, Estados Unidos",
+      "prep": [
+        [
+          "Elija el dispositivo correcto",
+          "Este equipo consta de una Chromebook y un punto Wi-Fi; se recoge en el lugar designado. Consulte su ficha de catálogo por separado."
+        ],
+        [
+          "Acuerdo e identificación",
+          "El acuerdo exige la tarjeta, las condiciones firmadas y una identificación oficial con foto cuyos datos coincidan; la excepción para adolescentes excluye los equipos con computadora."
+        ]
+      ]
+    },
+    "toronto": {
+      "name": "Toronto Public Library · puntos Wi-Fi",
+      "area": "Toronto, Ontario, Canadá",
+      "prep": [
+        [
+          "Aviso de disponibilidad revisado el 1 de diciembre",
+          "TPL informa que todos los puntos Wi-Fi están prestados y que el próximo ciclo será en el invierno de 2027. Consulte la página del programa antes de planificar una visita."
+        ],
+        [
+          "A quién sirve el programa",
+          "Para residentes de Toronto sin internet en casa que tengan una tarjeta de TPL; pueden participar personas de cualquier edad, con un dispositivo por hogar. Confirme los requisitos de la tarjeta con la sucursal."
+        ],
+        [
+          "Sucursal de devolución",
+          "Devuelva el punto Wi-Fi a la sucursal que lo prestó."
+        ]
+      ]
+    }
+  },
+  "rules": {
+    "greenfield:minor-with-guardian": "La persona que toma el préstamo puede tener 14 años o más. El padre, la madre o el tutor legal debe firmar también si la persona tiene menos de 18 años.",
+    "greenfield:hold-hotspot": "El acuerdo no permite reservas.",
+    "greenfield:keep-six-weeks": "El préstamo dura siete días.",
+    "greenfield:same-item-renewal": "La biblioteca no ofrece renovaciones ni un período de gracia.",
+    "greenfield:other-branch": "Devuelva todas las piezas del equipo al mostrador de circulación de Greenfield durante el horario de apertura, no a otra biblioteca ni a un buzón de devolución.",
+    "york-county:minor-with-guardian": "La persona que toma el préstamo debe tener al menos 18 años.",
+    "york-county:hold-hotspot": "La biblioteca acepta reservas; si no se recoge el dispositivo, la reserva vence después de siete días.",
+    "york-county:keep-six-weeks": "El préstamo dura dos semanas, con un dispositivo por domicilio.",
+    "york-county:other-branch": "Devuelva el equipo completo al mostrador de atención de la sucursal que lo prestó. No se permite usar buzones de devolución.",
+    "la-standalone:minor-with-guardian": "Los requisitos para adolescentes no están claros entre la descripción general y el acuerdo enlazado. Confirme las condiciones de este punto Wi-Fi específico con el personal.",
+    "la-standalone:keep-six-weeks": "La página del dispositivo indica seis semanas; el acuerdo enlazado establece otras condiciones generales para préstamos a domicilio. Confirme la fecha de devolución de este punto Wi-Fi.",
+    "la-standalone:other-branch": "El acuerdo indica que los dispositivos móviles se devuelven a la sucursal que los prestó. Confirme las instrucciones específicas del punto Wi-Fi antes de usar otra sucursal.",
+    "la-computer-bundle:minor-with-guardian": "El acuerdo excluye los equipos con computadora de su excepción de préstamo para adolescentes.",
+    "la-computer-bundle:hold-hotspot": "Las reservas de equipos se describen como atendidas por orden de llegada. Pregunte al personal cómo se solicitan y si hay unidades disponibles.",
+    "la-computer-bundle:keep-six-weeks": "El plazo máximo de préstamo publicado del equipo es de seis meses. Confirme la fecha asignada al retirar el equipo.",
+    "la-computer-bundle:same-item-renewal": "El acuerdo específico del equipo combinado no permite renovaciones.",
+    "la-computer-bundle:other-branch": "Devuelva el dispositivo y los accesorios al mostrador de circulación de la sucursal que lo prestó.",
+    "toronto:minor-with-guardian": "El programa permite participar a personas de cualquier edad que cumplan los requisitos. Todas las unidades estaban prestadas en la fecha de revisión.",
+    "toronto:hold-hotspot": "Cuando se distribuyen todas las unidades, no hay lista de espera ni reservas. Consulte el aviso del siguiente ciclo de préstamos.",
+    "toronto:keep-six-weeks": "El programa permite un préstamo de hasta seis meses. La página revisada el 1 de diciembre informa que todas las unidades están prestadas; el siguiente ciclo será en el invierno de 2027. Confirme la fecha de devolución asignada.",
+    "toronto:same-item-renewal": "La tabla de préstamos de puntos Wi-Fi no permite renovaciones.",
+    "toronto:other-branch": "Los puntos Wi-Fi deben devolverse a la sucursal que los prestó originalmente."
+  }
+}

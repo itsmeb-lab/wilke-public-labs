@@ -37,6 +37,12 @@ function render() {
     const task = addText(heading, 'a', item.label);
     task.href = '../' + item.slug + '/#' + item.id;
     card.append(heading);
+    if (item.slug === 'library-hotspot-lending') {
+      const spanish = addText(card, 'a', 'Ver esta pregunta en español');
+      spanish.lang = 'es-US';
+      spanish.hreflang = 'es-US';
+      spanish.href = '../prestamo-wifi-bibliotecas/#' + item.id;
+    }
     addText(card, 'p', item.title, 'finder-result-source');
     const list = document.createElement('ul');
     list.className = 'finder-operators';
@@ -45,6 +51,13 @@ function render() {
       const link = addText(row, 'a', route.name + ' · ' + route.area);
       link.href = '../' + item.slug + '/#answer--' + item.id + '--' + route.id;
       row.append(document.createTextNode(' — ' + states[route.fit]));
+      if (item.slug === 'library-hotspot-lending') {
+        row.append(document.createTextNode(' · '));
+        const spanish = addText(row, 'a', 'Respuesta en español');
+        spanish.lang = 'es-US';
+        spanish.hreflang = 'es-US';
+        spanish.href = '../prestamo-wifi-bibliotecas/#answer--' + item.id + '--' + route.id;
+      }
       list.append(row);
     }
     card.append(list);
