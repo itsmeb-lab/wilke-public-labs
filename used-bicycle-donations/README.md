@@ -2,7 +2,7 @@
 
 Compare bicycle donation rules for rideable bikes, heavy rust, usable spare parts, used helmets and pickup at named community bike shops. Rules apply to the named program. Missing evidence appears as an unconfirmed answer.
 
-- [Published guide](https://itsmeb-lab.github.io/wilke-public-labs/used-bicycle-donations/)
+- [Published guide](https://atlasprimelabs.github.io/public-labs/used-bicycle-donations/)
 - [Reviewed catalog](./catalog.json)
 - [Comparison CSV](./comparison.csv)
 

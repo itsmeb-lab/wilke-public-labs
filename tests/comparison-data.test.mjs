@@ -42,7 +42,7 @@ test('the dataset metadata points to the two visible downloads without duplicati
   const html = read('comparison-data/index.html');
   const meta = JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
   assert.equal(meta['@type'], 'Dataset');
-  assert.equal(meta.url, 'https://itsmeb-lab.github.io/wilke-public-labs/comparison-data/');
+  assert.equal(meta.url, 'https://atlasprimelabs.github.io/public-labs/comparison-data/');
   assert.deepEqual(meta.distribution.map(({ encodingFormat }) => encodingFormat), ['text/csv', 'application/json']);
   assert.ok(meta.distribution.every(({ contentUrl }) => html.includes('href="./' + new URL(contentUrl).pathname.split('/').at(-1) + '" download')));
   assert.equal(records.some(({ guide }) => guide === 'milwaukee-articulos-voluminosos'), false);

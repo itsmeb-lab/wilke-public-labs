@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import { checkServed, checkRobots, sourceImpact, sourcesReviewedBefore } from '../scripts/review-comparisons.mjs';
 
 const root = new URL('../', import.meta.url);
-const base = 'https://itsmeb-lab.github.io/wilke-public-labs/';
+const base = 'https://atlasprimelabs.github.io/public-labs/';
 const fakeResponse = (request, init) => {
   assert.equal(init.redirect, 'error');
   assert.ok(init.signal instanceof AbortSignal);
@@ -80,7 +80,7 @@ test('a valid byte match with a noindex response is flagged separately', async (
 
 test('robots lookup uses the origin root and reports the received directives', async () => {
   const result = await checkRobots(async (url, init) => {
-    assert.equal(url.href, 'https://itsmeb-lab.github.io/robots.txt');
+    assert.equal(url.href, 'https://atlasprimelabs.github.io/robots.txt');
     assert.equal(init.redirect, 'error');
     return { url: url.href, status: 200, ok: true, text: async () => '# comment\nUser-agent: *\nDisallow: /example/\n' };
   });

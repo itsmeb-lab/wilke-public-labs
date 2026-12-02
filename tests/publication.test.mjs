@@ -5,7 +5,7 @@ import path from 'node:path';
 import { describe, it } from 'node:test';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const origin = 'https://itsmeb-lab.github.io/wilke-public-labs/';
+const origin = 'https://atlasprimelabs.github.io/public-labs/';
 const pages = [
   ['index.html', '', 'lab_index'],
   ['automation-reliability-lab/index.html', 'automation-reliability-lab/', 'automation_lab'],

@@ -150,7 +150,7 @@ try{
   await check("partial-day and holiday notices at "+width+"px",async()=>{
    await click('[data-example="early"]');let s=await state();assert.ok(s.answer.includes("6 p.m."));assert.ok(s.answer.includes("partial-day"));
    await click('[data-example="chips"]');s=await state();assert.equal(s.date,"2026-11-26");assert.ok(s.answer.includes("Thanksgiving"));assert.equal(s.sources.length,2);
-   assert.equal(new URL(s.share).origin,"https://itsmeb-lab.github.io");assert.ok(new URL(s.share).hash.includes("date=2026-11-26"));
+   assert.equal(new URL(s.share).origin,"https://atlasprimelabs.github.io");assert.ok(new URL(s.share).hash.includes("date=2026-11-26"));
   });
   await check("unsupported shared view refuses then recovers at "+width+"px",async()=>{
    await rpc("POST",sid("/url"),{url:page+"#task=electronics&place=perry-memorial"});

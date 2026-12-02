@@ -16,9 +16,10 @@ export const ENGINE_FILES = Object.freeze({
   'pageOpportunityTypes.ts': 'ab3c224ad66b438cdf45b06426da1c3954c7ba28',
   'types.ts': 'ade96630bca882dcb5035232bc5273f7918e83d5',
 });
+// Stable project namespace preserves prior page identities and selection receipts.
 const PROJECT = 'wilke-public-labs';
 const FAMILY = 'source-backed-comparison';
-const SITE = 'https://itsmeb-lab.github.io/wilke-public-labs/';
+const SITE = 'https://atlasprimelabs.github.io/public-labs/';
 const sha256 = (value) => createHash('sha256').update(value).digest('hex');
 const gitBlob = (value) => createHash('sha1').update('blob ' + value.length + '\0').update(value).digest('hex');
 const json = (value) => JSON.stringify(value, null, 2) + '\n';
@@ -70,7 +71,7 @@ function renderPage(definition, catalog, block, recordCount) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>${escape(definition.title)} | Wilke Public Labs</title>
+  <title>${escape(definition.title)} | Atlas Prime Labs</title>
   <meta name="description" content="${escape(definition.description)}">
   <link rel="canonical" href="${canonical}">
   <meta property="og:type" content="website">
@@ -82,7 +83,7 @@ function renderPage(definition, catalog, block, recordCount) {
 </head>
 <body>
   <a class="skip" href="#main">Skip to the comparison</a>
-  <header><div class="wrap site-header"><a href="../">Wilke Public Labs</a></div></header>
+  <header><div class="wrap site-header"><a href="../">Atlas Prime Labs</a></div></header>
   <main id="main" class="wrap" tabindex="-1">
     <div class="intro">
       <h1>${escape(definition.heading)}</h1>

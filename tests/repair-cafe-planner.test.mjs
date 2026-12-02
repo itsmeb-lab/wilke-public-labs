@@ -62,7 +62,7 @@ test('HTML and spreadsheet projections preserve text with their own escaping rul
 
 test('the single canonical page is discoverable and every navigation target works without script', () => {
   const html = read('../repair-cafe-planner/index.html');
-  const canonical = 'https://itsmeb-lab.github.io/wilke-public-labs/repair-cafe-planner/';
+  const canonical = 'https://atlasprimelabs.github.io/public-labs/repair-cafe-planner/';
   assert.deepEqual([...html.matchAll(/rel="canonical" href="([^"]+)"/g)].map((match) => match[1]), [canonical]);
   assert.ok(html.includes(`<meta property="og:url" content="${canonical}">`));
   assert.doesNotMatch(html, /<script\b|<form\b|noindex|data-diagnostic-link/);
