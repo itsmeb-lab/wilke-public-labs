@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { access, mkdtemp, readFile, rm, stat, symlink } from 'node:fs/promises';
+import { access, mkdtemp, readFile, realpath, rm, stat, symlink } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -81,7 +81,7 @@ test('an ordinary new private sibling directory remains writable', async () => {
   try {
     const target = join(scratch, 'private-report');
     const result = await writeHandoffPackage(structuredClone(raw), target, { css });
-    assert.equal(result.target, target);
+    assert.equal(result.target, await realpath(target));
     assert.equal(result.manifest.publicRelease, false);
     assert.equal(result.manifest.deliveredToCustomer, false);
     assert.equal((await stat(join(target, 'report.html'))).isFile(), true);
