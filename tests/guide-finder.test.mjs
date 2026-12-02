@@ -27,6 +27,101 @@ test('search normalizes common wording and still opens the canonical task', () =
   assert.equal(search('dispose couch Milwaukee')[0].id, 'sofa-or-mattress');
 });
 
+test('ordinary Spanish hotspot questions preserve the named task and route evidence', () => {
+  const cases = [
+    ['¿Dónde puedo reservar un punto Wi-Fi?', '', 'hold-hotspot'],
+    ['¿Podría reservar puntos Wi-Fi en Greenfield?', 'us-wi', 'hold-hotspot'],
+    ['Quiero reservar un punto wifi en York County', 'us-sc', 'hold-hotspot'],
+    ['¿Puedo reservar un punto Wi Fi en Toronto?', 'ca-on', 'hold-hotspot'],
+    ['¿PUEDO RESERVAR UN PUNTO WI-FI EN LA BIBLIOTECA DE TORONTO?', 'ca-on', 'hold-hotspot'],
+    ['¿Puedo renovar el préstamo del mismo punto Wi-Fi?', '', 'same-item-renewal'],
+    ['¿Puedo renovar mi préstamo de wifi en Toronto?', 'ca-on', 'same-item-renewal'],
+    ['¿Puede renovar el préstamo actual del punto WI‑FI en Los Ángeles?', 'us-ca', 'same-item-renewal'],
+    ['renovación del préstamo de punto wifi', '', 'same-item-renewal'],
+    ['¿Puedo pedir prestado un punto Wi-Fi con un tutor en Greenfield?', 'us-wi', 'minor-with-guardian'],
+    ['¿Dónde pedir prestado punto wifi para un menor?', '', 'minor-with-guardian'],
+    ['¿Puedo conservar un punto Wi-Fi al menos seis semanas en Toronto?', 'ca-on', 'keep-six-weeks'],
+    ['¿Puedo conservar el préstamo del punto Wi Fi seis semanas?', '', 'keep-six-weeks'],
+    ['¿Puedo devolver el punto Wi-Fi en otra sucursal?', '', 'other-branch'],
+    ['¿Puedo devolver un punto Wi Fi en otra biblioteca de York County?', 'us-sc', 'other-branch'],
+  ];
+  const hotspot = guides.find(({ slug }) => slug === 'library-hotspot-lending');
+  for (const [question, region, id] of cases) {
+    const results = search(question, region);
+    assert.equal(results.length, 1, question);
+    const [result] = results;
+    assert.equal(result.slug, hotspot.slug, question);
+    assert.equal(result.id, id, question);
+    const source = hotspot.tasks.find((task) => task.id === id);
+    for (const route of result.routes) {
+      const { terms, ...record } = route;
+      assert.deepEqual(record, source.routes.find(({ id: sourceId }) => sourceId === route.id), question);
+      if (region) assert.equal(route.region, region, question);
+    }
+  }
+  assert.deepEqual(search('¿Puedo reservar un punto Wi-Fi en Toronto?')[0].routes.map(({ id, fit }) => [id, fit]), [['toronto', 'excluded']]);
+  assert.deepEqual(search('¿Puedo reservar un punto Wi-Fi en York County?')[0].routes.map(({ id, fit }) => [id, fit]), [['york-county', 'listed']]);
+  assert.deepEqual(search('¿Puedo renovar el préstamo del mismo punto Wi-Fi?', 'us-sc')[0].routes.map(({ id, fit }) => [id, fit]), [['york-county', 'unknown']]);
+});
+
+test('Spanish normalization does not discard negation, qualifiers or unmatched locations', () => {
+  const unsupported = [
+    'No quiero renovar el préstamo de un punto Wi-Fi',
+    'Pedir prestado un punto wifi sin tutor',
+    'Ni reservar ni renovar un punto Wi-Fi',
+    'Nunca renovar un punto Wi-Fi',
+    'Conservar un punto wifi siete semanas',
+    'Devolver el punto Wi-Fi en la misma sucursal',
+    'Renovar el préstamo de otro punto Wi-Fi',
+    '¿Dónde puedo reservar un punto Wi-Fi en Madrid?',
+    '¿Puedo reservar un punto Wi-Fi en Toronto York County?',
+  ];
+  for (const question of unsupported) assert.deepEqual(search(question), [], question);
+  assert.deepEqual(search('¿Puedo reservar un punto Wi-Fi en Toronto?', 'us-wi'), []);
+  assert.deepEqual(search('¿Dónde puedo?', ''), []);
+  assert.deepEqual(search('renew wifi without a card'), []);
+  assert.deepEqual(search('do not renew wifi'), []);
+  assert.deepEqual(search('Can I reserve a wifi hotspot in LA?'), []);
+  for (const abbreviation of ['LA', 'MI', 'DE', 'ES', 'AL', 'IN', 'ME', 'IT', 'AT', 'MY']) {
+    assert.deepEqual(search('¿Dónde puedo reservar un punto Wi-Fi en ' + abbreviation + '?'), [], abbreviation);
+  }
+  assert.deepEqual(search('¿Dónde puedo reservar un punto Wi-Fi en LA y Toronto?'), []);
+  assert.deepEqual(search('¿Dónde puedo reservar un punto Wi-Fi en LA, Toronto?'), []);
+});
+
+test('Wi-Fi punctuation variants retain English hotspot questions and policy statuses', () => {
+  for (const variant of ['wifi', 'Wi-Fi', 'Wi‑Fi', 'Wi Fi']) {
+    const [hold] = search('Can I reserve a ' + variant + ' hotspot in Toronto?');
+    assert.equal(hold.id, 'hold-hotspot', variant);
+    assert.deepEqual(hold.routes.map(({ id, fit }) => [id, fit]), [['toronto', 'excluded']], variant);
+    const [renewal] = search('Can I renew the current ' + variant + ' hotspot loan?', 'us-sc');
+    assert.equal(renewal.id, 'same-item-renewal', variant);
+    assert.deepEqual(renewal.routes.map(({ id, fit }) => [id, fit]), [['york-county', 'unknown']], variant);
+  }
+});
+
+test('Spanish location abbreviations remain required when the question is reordered', () => {
+  for (const abbreviation of ['LA', 'MI', 'DE', 'ES', 'AL', 'IN', 'ME', 'IT', 'AT', 'MY']) {
+    const questions = [
+      '¿Dónde en ' + abbreviation + ' puedo reservar un punto Wi-Fi?',
+      '¿En ' + abbreviation + ' puedo reservar un punto Wi-Fi?',
+      '¿PUEDO EN ' + abbreviation + ' RESERVAR UN PUNTO WI-FI?',
+      '¿Puedo reservar en ' + abbreviation + ' un punto Wi-Fi?',
+    ];
+    for (const question of questions) for (const region of ['', 'ca-on']) {
+      assert.deepEqual(search(question, region), [], question + ' / ' + region);
+    }
+  }
+  for (const question of [
+    '¿EN LA BIBLIOTECA DE TORONTO PUEDO RESERVAR UN PUNTO WI-FI?',
+    '¿EN MI BIBLIOTECA DE TORONTO PUEDO RESERVAR UN PUNTO WI-FI?',
+  ]) {
+    const [result] = search(question);
+    assert.equal(result.id, 'hold-hotspot', question);
+    assert.deepEqual(result.routes.map(({ id, fit }) => [id, fit]), [['toronto', 'excluded']], question);
+  }
+});
+
 test('location filtering and status operate on one named route without joining places', () => {
   const [eyes] = search('donate broken glasses', 'us-ga');
   assert.equal(eyes.id, 'broken-frames');
