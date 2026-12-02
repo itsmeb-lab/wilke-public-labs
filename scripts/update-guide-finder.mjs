@@ -171,7 +171,7 @@ export function compile() {
   const regionIds = new Set();
   const guides = comparisonGuides.map(({ slug }) => {
     const info = JSON.parse(read(slug + '/catalog.json'));
-    const title = read(slug + '/index.html').match(/<title>([^<>]+)<\/title>/)?.[1].replace(/ \| Wilke Public Labs$/, '');
+    const title = read(slug + '/index.html').match(/<title>([^<>]+)<\/title>/)?.[1].replace(/ \| Atlas Prime Labs$/, '');
     const aliases = taskAliases[slug];
     if (!title || !aliases || Object.keys(aliases).length !== info.tasks.length) throw new Error('Review search metadata for ' + slug);
     const rules = new Map(info.rules.map((row) => [row.task + ':' + row.operator, row.fit]));

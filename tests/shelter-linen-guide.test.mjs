@@ -5,7 +5,7 @@ import { project, update } from '../scripts/update-shelter-linens.mjs';
 
 const read = (relative) => readFileSync(new URL(relative, import.meta.url), 'utf8');
 const catalog = () => JSON.parse(read('../shelter-linen-guide/catalog.json'));
-const canonical = 'https://itsmeb-lab.github.io/wilke-public-labs/shelter-linen-guide/';
+const canonical = 'https://atlasprimelabs.github.io/public-labs/shelter-linen-guide/';
 
 test('shelter comparison reproduces the published HTML and CSV from one reviewed catalog', () => {
   update('--check');

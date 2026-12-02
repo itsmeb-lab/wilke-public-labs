@@ -1,6 +1,6 @@
 import { SERVICES, parseVisitDate, validateCatalog } from "./engine.mjs?v=20261125-v7";
 
-export const POLICY_PAGE_URL = "https://itsmeb-lab.github.io/wilke-public-labs/published-policy-lab/";
+export const POLICY_PAGE_URL = "https://atlasprimelabs.github.io/public-labs/published-policy-lab/";
 function checkedView(catalog, value) {
  validateCatalog(catalog);
  if(!value || typeof value!=="object" || typeof value.serviceId!=="string" || !Object.hasOwn(SERVICES,value.serviceId))throw new Error("This shared view names a task outside this example set.");

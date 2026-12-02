@@ -1,6 +1,6 @@
 # Animal shelter linen donation guide
 
-The [guide](https://itsmeb-lab.github.io/wilke-public-labs/shelter-linen-guide/) compares six household linen categories across seven selected shelters in the United States and New Zealand. It includes a link from each checked rule to its operator, and keeps local animal-care drop-off instructions separate from thrift or resale channels.
+The [guide](https://atlasprimelabs.github.io/public-labs/shelter-linen-guide/) compares six household linen categories across seven selected shelters in the United States and New Zealand. It includes a link from each checked rule to its operator, and keeps local animal-care drop-off instructions separate from thrift or resale channels.
 
 The [catalog](./catalog.json) distinguishes an explicit restriction from a current wish-list preference. "Ask first" means a related category is listed, but size, type or another detail needs confirmation. An unconfirmed comparison cell has no supporting policy citation and links to the operator for confirmation.
 

@@ -36,7 +36,7 @@ foreach ($slugs as $slug) {
     requireCondition(is_array($cells) && count($cells) === count($columns), 'Wrong row shape for ' . $slug);
     $row = array_combine($columns, $cells);
     requireCondition($row['slug'] === $slug && $row['publication_state'] === 'STAGING_DRAFT_ONLY', 'Scope moved for ' . $slug);
-    requireCondition($row['canonical_reference'] === 'https://itsmeb-lab.github.io/wilke-public-labs/' . $slug . '/', 'Canonical moved for ' . $slug);
+    requireCondition($row['canonical_reference'] === 'https://atlasprimelabs.github.io/public-labs/' . $slug . '/', 'Canonical moved for ' . $slug);
     $reviewDate = in_array($slug, ['library-instrument-borrowing', 'used-bicycle-donations', 'library-memory-labs', 'household-document-shredding', 'library-state-park-passes'], true) ? '2026-11-26' : '2026-11-25';
     requireCondition($row['reviewed_on'] === $reviewDate && $row['heading'] !== '' && $row['description'] !== '', 'Missing reviewed metadata.');
     requireCondition(str_contains($row['comparison_html'], "\n"), 'Expected a multiline HTML cell.');

@@ -15,8 +15,8 @@ Read the current guide registry and check for an existing resource before adding
 ```sh
 node scripts/prepare-pgp-comparisons.mjs \
   --engine-source /path/to/saas-factory/packages/universal-pgp/src \
-  --labs-root /path/to/wilke-public-labs \
-  --definitions /path/to/wilke-public-labs/scripts/pgp-comparison-batch.json \
+  --labs-root /path/to/public-labs \
+  --definitions /path/to/public-labs/scripts/pgp-comparison-batch.json \
   --output /path/to/private-review/comparison-batch
 ```
 

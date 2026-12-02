@@ -8,7 +8,7 @@ import { sourceImpact } from '../scripts/review-comparisons.mjs';
 const read = (file) => readFileSync(new URL('../' + file, import.meta.url), 'utf8');
 const catalog = JSON.parse(read('milwaukee-bulky-items/catalog.json'));
 const translation = JSON.parse(read('milwaukee-articulos-voluminosos/translation.json'));
-const hosts = 'https://itsmeb-lab.github.io/wilke-public-labs/';
+const hosts = 'https://atlasprimelabs.github.io/public-labs/';
 const es = 'milwaukee-articulos-voluminosos/';
 const en = 'milwaukee-bulky-items/';
 
