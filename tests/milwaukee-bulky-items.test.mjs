@@ -5,7 +5,7 @@ import { project, update } from '../scripts/update-milwaukee-bulky.mjs';
 
 const read = (relative) => readFileSync(new URL(relative, import.meta.url), 'utf8');
 const catalog = () => JSON.parse(read('../milwaukee-bulky-items/catalog.json'));
-const canonical = 'https://itsmeb-lab.github.io/wilke-public-labs/milwaukee-bulky-items/';
+const canonical = 'https://atlasprimelabs.github.io/public-labs/milwaukee-bulky-items/';
 
 test('the municipal route catalog matches static HTML and CSV', () => {
   update('--check');

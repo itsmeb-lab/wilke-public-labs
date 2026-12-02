@@ -10,12 +10,12 @@ const { records } = snapshot;
 
 test('combined downloads match the reviewed article catalogs', () => {
   update('--check');
-  assert.equal(snapshot.snapshot.guide_count, 18);
-  assert.equal(snapshot.snapshot.program_route_count, 110);
+  assert.equal(snapshot.snapshot.guide_count, 19);
+  assert.equal(snapshot.snapshot.program_route_count, 114);
   assert.equal(snapshot.snapshot.country_count, 5);
-  assert.equal(snapshot.snapshot.record_count, 562);
-  assert.equal(snapshot.snapshot.reviewed_rule_count, 430);
-  assert.equal(snapshot.snapshot.unconfirmed_count, 132);
+  assert.equal(snapshot.snapshot.record_count, 582);
+  assert.equal(snapshot.snapshot.reviewed_rule_count, 448);
+  assert.equal(snapshot.snapshot.unconfirmed_count, 134);
   assert.equal(new Set(records.map(({ record_id }) => record_id)).size, records.length);
   assert.deepEqual(JSON.parse(read('comparison-data/community-comparisons.json')), snapshot);
 });
@@ -42,7 +42,7 @@ test('the dataset metadata points to the two visible downloads without duplicati
   const html = read('comparison-data/index.html');
   const meta = JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/)[1]);
   assert.equal(meta['@type'], 'Dataset');
-  assert.equal(meta.url, 'https://itsmeb-lab.github.io/wilke-public-labs/comparison-data/');
+  assert.equal(meta.url, 'https://atlasprimelabs.github.io/public-labs/comparison-data/');
   assert.deepEqual(meta.distribution.map(({ encodingFormat }) => encodingFormat), ['text/csv', 'application/json']);
   assert.ok(meta.distribution.every(({ contentUrl }) => html.includes('href="./' + new URL(contentUrl).pathname.split('/').at(-1) + '" download')));
   assert.equal(records.some(({ guide }) => guide === 'milwaukee-articulos-voluminosos'), false);

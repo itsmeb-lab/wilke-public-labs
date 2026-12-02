@@ -57,7 +57,7 @@ test('the standalone worksheet has a static example and keeps entries in the bro
   const script = html('estimate-change-calculator/change-calculator.mjs');
   assert.match(page, /id="change-tool"[^>]*\bhidden/);
   assert.match(page, /\$2,035/);
-  assert.match(page, /<link rel="canonical" href="https:\/\/itsmeb-lab\.github\.io\/wilke-public-labs\/estimate-change-calculator\/">/);
+  assert.match(page, /<link rel="canonical" href="https:\/\/atlasprimelabs\.github\.io\/public-labs\/estimate-change-calculator\/">/);
   assert.doesNotMatch(page, /<form\b|type="file"|name="robots"|<script[^>]+https:/i);
   assert.doesNotMatch(script, /fetch\(|sendBeacon|XMLHttpRequest|localStorage|sessionStorage|innerHTML|location\.search/);
   assert.match(script, /estimateChange\(/);

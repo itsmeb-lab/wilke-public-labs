@@ -4,7 +4,7 @@ const filler = new Set(['a', 'about', 'an', 'and', 'are', 'at', 'being', 'can', 
 const spanishFiller = new Set(['al', 'como', 'con', 'de', 'del', 'donde', 'el', 'en', 'es', 'hay', 'la', 'las', 'mi', 'mis', 'para', 'podemos', 'podria', 'podrian', 'por', 'puede', 'pueden', 'puedes', 'puedo', 'que', 'quiero', 'su', 'sus', 'tu', 'tus', 'un', 'una', 'unas', 'unos', 'y', 'yo']);
 // Do not treat English/location wording such as "in LA" as Spanish articles.
 // These cues cover the Spanish questions supported by the existing catalog aliases.
-const spanishCues = new Set(['biblioteca', 'conservar', 'devolver', 'devolucion', 'donde', 'pedir', 'podemos', 'podria', 'podrian', 'prestado', 'prestamo', 'puede', 'pueden', 'puedes', 'puedo', 'quiero', 'renovacion', 'renovar', 'reserva', 'reservar']);
+const spanishCues = new Set(['biblioteca', 'conservar', 'devolver', 'devolucion', 'donacion', 'donar', 'donde', 'pedir', 'podemos', 'podria', 'podrian', 'prestado', 'prestamo', 'puede', 'pueden', 'puedes', 'puedo', 'quiero', 'renovacion', 'renovar', 'reserva', 'reservar']);
 const aliases = new Map(Object.entries({
   eyeglasses: 'glasses',
   eyeglass: 'glasses',

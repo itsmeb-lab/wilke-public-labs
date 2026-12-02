@@ -9,7 +9,7 @@ import { buildSearchIndex, searchGuides } from '../guide-finder/search.mjs';
 const read = p => readFileSync(new URL('../' + p, import.meta.url), 'utf8');
 const original = read('library-hotspot-lending/catalog.json');
 const translation = JSON.parse(read('prestamo-wifi-bibliotecas/translation.json'));
-const base = 'https://itsmeb-lab.github.io/wilke-public-labs/';
+const base = 'https://atlasprimelabs.github.io/public-labs/';
 test('Spanish hotspot is a projection of the same 25 source records and refuses changed source', () => {
   update('--check');
   const source = JSON.parse(original), localized = localizeHotspot(original, translation);

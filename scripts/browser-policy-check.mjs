@@ -38,6 +38,8 @@ const served=new Map([
  ["library-hotspot-lending",new Set(["index.html"])],
  ["prestamo-wifi-bibliotecas",new Set(["index.html"])],
  ["pet-food-donation-rules",new Set(["index.html"])],
+ ["donar-alimentos-mascotas",new Set(["index.html"])],
+ ["library-sewing-machine-access",new Set(["index.html"])],
  ["guide-finder",new Set(["index.html","finder.css","index-data.mjs","search.mjs","app.mjs"])],
  ["milwaukee-articulos-voluminosos",new Set(["index.html"])],
  ["comparison-data",new Set(["index.html","community-comparisons.csv","community-comparisons.json"])]
@@ -150,7 +152,7 @@ try{
   await check("partial-day and holiday notices at "+width+"px",async()=>{
    await click('[data-example="early"]');let s=await state();assert.ok(s.answer.includes("6 p.m."));assert.ok(s.answer.includes("partial-day"));
    await click('[data-example="chips"]');s=await state();assert.equal(s.date,"2026-11-26");assert.ok(s.answer.includes("Thanksgiving"));assert.equal(s.sources.length,2);
-   assert.equal(new URL(s.share).origin,"https://itsmeb-lab.github.io");assert.ok(new URL(s.share).hash.includes("date=2026-11-26"));
+   assert.equal(new URL(s.share).origin,"https://atlasprimelabs.github.io");assert.ok(new URL(s.share).hash.includes("date=2026-11-26"));
   });
   await check("unsupported shared view refuses then recovers at "+width+"px",async()=>{
    await rpc("POST",sid("/url"),{url:page+"#task=electronics&place=perry-memorial"});
@@ -185,6 +187,10 @@ try{
    assert.equal(initial.link,"#answer--broken-frames--georgia-lions");
    assert.ok(initial.text.includes("Georgia Lions Lighthouse")&&!initial.text.includes("Minnesota"));
    assert.equal(initial.width,width);assert.ok(initial.scroll<=width+1);
+   const spanish=await execute("const q=document.getElementById('lookup'),s=document.getElementById('region');q.value='¿Dónde puedo donar una bolsa abierta de comida para mascotas?';s.value='us-nc';q.dispatchEvent(new Event('input'));return {question:document.querySelector('#matches > li > a[hreflang=\"es-US\"]')?.getAttribute('href'),links:[...document.querySelectorAll('#matches li li a[hreflang=\"es-US\"]')].map(a=>a.getAttribute('href')),text:document.getElementById('matches').innerText,scroll:document.documentElement.scrollWidth};");
+   assert.equal(spanish.question,"../donar-alimentos-mascotas/#open-dry");
+   assert.deepEqual(spanish.links,["../donar-alimentos-mascotas/#answer--open-dry--humane-charlotte","../donar-alimentos-mascotas/#answer--open-dry--charlotte-animal-care"]);
+   assert.match(spanish.text,/Listed by organizer/);assert.match(spanish.text,/Unconfirmed/);assert.ok(spanish.scroll<=width+1);
    const noMatch=await execute("const q=document.getElementById('lookup');q.value='unlisted service';q.dispatchEvent(new Event('input'));return {status:document.getElementById('result-status').innerText, found:document.getElementById('matches').children.length, sources:performance.getEntriesByType('resource').map(entry=>new URL(entry.name).origin)};");
    assert.ok(noMatch.status.includes("No matching"));assert.equal(noMatch.found,0);
    assert.ok(noMatch.sources.length>0&&noMatch.sources.every(value=>value===origin));
@@ -278,13 +284,14 @@ try{
  await check("guide finder static list with JavaScript disabled",async()=>{
   const state=await execute("return {hidden:getComputedStyle(document.getElementById('finder')).display==='none', guides:document.querySelectorAll('.browse-guide').length, link:document.querySelector('.browse-guide a[href=\"../repair-cafe-planner/#microwave\"]')?.hash};");
   assert.equal(state.hidden,true);
-  assert.equal(state.guides,18);
+  assert.equal(state.guides,19);
   assert.equal(state.link,"#microwave");
   return state;
  });
  await closeSession();
  for(const [width,height] of [[320,800],[1280,900]]){
   const cases=[
+   {folder:"library-sewing-machine-access",name:"sewing machine loan versus workstation",anchor:"take-home",title:"Can I take a sewing machine home?",statuses:{"memorial-hall":"listed",clarington:"listed","johnson-county":"excluded","south-san-francisco":"excluded"}},
    {folder:"repair-cafe-planner",name:"repair café",anchor:"microwave",title:"Microwave",statuses:{"san-francisco":"excluded",peninsula:"unknown",toronto:"unknown","york-region":"listed",wales:"excluded","rice-county":"unknown",waverley:"excluded"}},
    {folder:"shelter-linen-guide",name:"shelter linen",anchor:"bath-towels",title:"Large bath towels",statuses:{"wisconsin-humane":"ask",charlotte:"paused","haywood-county":"ask",voorhees:"ask",christchurch:"ask","casa-grande":"listed","silicon-valley":"ask"}},
    {folder:"milwaukee-bulky-items",name:"Milwaukee bulky item",anchor:"commercial-hauler",title:"Load handled by a paid hauler",statuses:{"milwaukee-curb":"ask","milwaukee-drop-off":"ask","wauwatosa-curb":"ask","wauwatosa-drop-off":"excluded"}},
@@ -304,6 +311,8 @@ try{
    {folder:"library-hotspot-lending",name:"hotspot loan scope",anchor:"keep-six-weeks",title:"Keep a hotspot for at least six weeks",statuses:{greenfield:"excluded","york-county":"excluded","la-standalone":"ask","la-computer-bundle":"listed",toronto:"listed"}},
    {folder:"prestamo-wifi-bibliotecas",name:"Spanish hotspot loan scope",anchor:"keep-six-weeks",title:"Conservar un punto Wi-Fi al menos seis semanas",statuses:{greenfield:"excluded","york-county":"excluded","la-standalone":"ask","la-computer-bundle":"listed",toronto:"listed"}},
    {folder:"pet-food-donation-rules",name:"opened pet food donations",anchor:"open-dry",title:"Donate an opened bag of dry food in its original packaging",statuses:{"wisconsin-humane":"excluded","humane-charlotte":"listed","charlotte-animal-care":"unknown","montgomery-humane":"excluded","toronto-humane":"excluded"}},
+   {folder:"donar-alimentos-mascotas",name:"Spanish opened pet food donations",anchor:"open-dry",title:"Donar una bolsa abierta de alimento seco en su envase original",statuses:{"wisconsin-humane":"excluded","humane-charlotte":"listed","charlotte-animal-care":"unknown","montgomery-humane":"excluded","toronto-humane":"excluded"}},
+   {folder:"donar-alimentos-mascotas",name:"Spanish expired pet food restrictions",anchor:"past-date",title:"Donar alimento para mascotas después de su fecha de vencimiento",statuses:{"wisconsin-humane":"excluded","humane-charlotte":"unknown","charlotte-animal-care":"unknown","montgomery-humane":"excluded","toronto-humane":"unknown"}},
    {folder:"milwaukee-articulos-voluminosos",name:"Milwaukee articles in Spanish",anchor:"tv",title:"Televisor",statuses:{"milwaukee-curb":"excluded","milwaukee-drop-off":"listed","wauwatosa-curb":"listed","wauwatosa-drop-off":"listed"}}
   ];
   await session(width,height,false,origin+"/"+cases[0].folder+"/");
@@ -336,6 +345,10 @@ try{
     assert.ok(heading.top>=0&&heading.top<heading.height);
     assert.deepEqual(heading.statuses,statuses);
     assert.ok(heading.resources.length>0&&heading.resources.every(resource=>resource===origin));
+    if(folder==="donar-alimentos-mascotas"&&anchor==="open-dry"){
+     const reader=await execute("return {lang:document.documentElement.lang,download:document.querySelector('a[download]')?.getAttribute('href'),unknown:document.querySelectorAll('[data-fit=unknown]').length,dates:[...document.querySelectorAll('time')].map(t=>t.dateTime),scripts:document.querySelectorAll('script').length};");
+     assert.equal(reader.lang,"es-US");assert.equal(reader.download,"./comparison.csv");assert.equal(reader.unknown,7);assert.ok(reader.dates.includes("2026-11-26"));assert.equal(reader.scripts,0);
+    }
     const operator=Object.keys(statuses)[0];
     const answer="answer--"+anchor+"--"+operator;
     await activateLink('a.answer-link[href="#'+answer+'"]');

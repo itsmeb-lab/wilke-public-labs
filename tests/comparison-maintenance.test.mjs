@@ -4,7 +4,7 @@ import { test } from 'node:test';
 import { checkServed, checkRobots, sourceImpact, sourcesReviewedBefore } from '../scripts/review-comparisons.mjs';
 
 const root = new URL('../', import.meta.url);
-const base = 'https://itsmeb-lab.github.io/wilke-public-labs/';
+const base = 'https://atlasprimelabs.github.io/public-labs/';
 const fakeResponse = (request, init) => {
   assert.equal(init.redirect, 'error');
   assert.ok(init.signal instanceof AbortSignal);
@@ -49,10 +49,14 @@ test('source review finds an alternate mentioned only in the page notes', () => 
 
 test('release verification reads only the exact canonical pages, downloads and sitemap', async () => {
   const reads = await checkServed(fakeResponse);
-  assert.equal(reads.length, 73);
+  assert.equal(reads.length, 77);
   assert.ok(reads.some((entry) => entry.url === base));
   assert.ok(reads.some((entry) => entry.url === base + 'published-policy-lab/wood-chip-load.mjs?v=20261125-1'));
   assert.ok(reads.some((entry) => entry.url === base + 'milwaukee-bulky-items/comparison.csv'));
+  assert.ok(reads.some((entry) => entry.url === base + 'donar-alimentos-mascotas/'));
+  assert.ok(reads.some((entry) => entry.url === base + 'donar-alimentos-mascotas/comparison.csv'));
+  assert.ok(reads.some((entry) => entry.url === base + 'library-sewing-machine-access/'));
+  assert.ok(reads.some((entry) => entry.url === base + 'library-sewing-machine-access/comparison.csv'));
   assert.ok(reads.every((entry) => entry.status === 200 && entry.bytes > 100));
 });
 
@@ -80,7 +84,7 @@ test('a valid byte match with a noindex response is flagged separately', async (
 
 test('robots lookup uses the origin root and reports the received directives', async () => {
   const result = await checkRobots(async (url, init) => {
-    assert.equal(url.href, 'https://itsmeb-lab.github.io/robots.txt');
+    assert.equal(url.href, 'https://atlasprimelabs.github.io/robots.txt');
     assert.equal(init.redirect, 'error');
     return { url: url.href, status: 200, ok: true, text: async () => '# comment\nUser-agent: *\nDisallow: /example/\n' };
   });

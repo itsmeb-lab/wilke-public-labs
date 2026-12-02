@@ -5,7 +5,7 @@ import path from 'node:path';
 import { describe, it } from 'node:test';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const origin = 'https://itsmeb-lab.github.io/wilke-public-labs/';
+const origin = 'https://atlasprimelabs.github.io/public-labs/';
 const pages = [
   ['index.html', '', 'lab_index'],
   ['automation-reliability-lab/index.html', 'automation-reliability-lab/', 'automation_lab'],
@@ -90,7 +90,7 @@ describe('publication inventory', () => {
     const xml = readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
     assert.match(xml, /xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9"/);
     const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-    assert.deepEqual(urls.sort(), [...pages.map(([, slug]) => origin + slug), origin + 'published-policy-lab/', origin + 'repair-cafe-planner/', origin + 'shelter-linen-guide/', origin + 'milwaukee-bulky-items/', origin + 'food-scrap-drop-off/', origin + 'library-scanning/', origin + 'library-museum-passes/', origin + 'library-seed-borrowing/', origin + 'tool-library-borrowing/', origin + 'milwaukee-cleanout-floor-handoff/', origin + 'milwaukee-junk-removal/', origin + 'estimate-change-calculator/', origin + 'hardwood-finish-return/', origin + 'library-sensory-spaces/', origin + 'eyeglass-donation-rules/', origin + 'guide-finder/', origin + 'milwaukee-articulos-voluminosos/', origin + 'comparison-data/', origin + 'library-instrument-borrowing/', origin + 'used-bicycle-donations/', origin + 'library-memory-labs/', origin + 'household-document-shredding/', origin + 'library-state-park-passes/', origin + 'home-energy-tool-lending/', origin + 'library-hotspot-lending/', origin + 'prestamo-wifi-bibliotecas/', origin + 'pet-food-donation-rules/'].sort());
+    assert.deepEqual(urls.sort(), [...pages.map(([, slug]) => origin + slug), origin + 'published-policy-lab/', origin + 'repair-cafe-planner/', origin + 'shelter-linen-guide/', origin + 'milwaukee-bulky-items/', origin + 'food-scrap-drop-off/', origin + 'library-scanning/', origin + 'library-museum-passes/', origin + 'library-seed-borrowing/', origin + 'tool-library-borrowing/', origin + 'milwaukee-cleanout-floor-handoff/', origin + 'milwaukee-junk-removal/', origin + 'estimate-change-calculator/', origin + 'hardwood-finish-return/', origin + 'library-sensory-spaces/', origin + 'eyeglass-donation-rules/', origin + 'guide-finder/', origin + 'milwaukee-articulos-voluminosos/', origin + 'comparison-data/', origin + 'library-instrument-borrowing/', origin + 'used-bicycle-donations/', origin + 'library-memory-labs/', origin + 'household-document-shredding/', origin + 'library-state-park-passes/', origin + 'home-energy-tool-lending/', origin + 'library-hotspot-lending/', origin + 'prestamo-wifi-bibliotecas/', origin + 'pet-food-donation-rules/', origin + 'donar-alimentos-mascotas/', origin + 'library-sewing-machine-access/'].sort());
     assert.doesNotMatch(xml, /utm_|localhost|\/admin|\/login/);
   });
   it('does not broaden the offer into Windows administration', () => {

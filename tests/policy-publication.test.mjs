@@ -5,7 +5,7 @@ import { catalog } from "../published-policy-lab/data.mjs";
 const html=readFileSync(new URL("../published-policy-lab/index.html",import.meta.url),"utf8");
 const app=readFileSync(new URL("../published-policy-lab/app.mjs",import.meta.url),"utf8");
 const engine=readFileSync(new URL("../published-policy-lab/engine.mjs",import.meta.url),"utf8");
-const canonical="https://itsmeb-lab.github.io/wilke-public-labs/published-policy-lab/";
+const canonical="https://atlasprimelabs.github.io/public-labs/published-policy-lab/";
 test("policy page has one untracked canonical, title, description and heading",()=>{
  assert.deepEqual([...html.matchAll(/<link rel="canonical" href="([^"]+)">/g)].map(m=>m[1]),[canonical]);
  assert.equal([...html.matchAll(/<title>[^<]+<\/title>/g)].length,1);

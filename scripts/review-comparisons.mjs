@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { parseVisitDate } from '../published-policy-lab/engine.mjs';
 
 const root = new URL('../', import.meta.url);
-const site = new URL('https://itsmeb-lab.github.io/wilke-public-labs/');
+const site = new URL('https://atlasprimelabs.github.io/public-labs/');
 export const comparisonGuides = Object.freeze([
   { slug: 'repair-cafe-planner', marker: 'REPAIR-CAFE' },
   { slug: 'shelter-linen-guide', marker: 'SHELTER-LINENS' },
@@ -24,8 +24,10 @@ export const comparisonGuides = Object.freeze([
   { slug: 'home-energy-tool-lending', marker: 'HOME-ENERGY-TOOL-LENDING' },
   { slug: 'library-hotspot-lending', marker: 'LIBRARY-HOTSPOT-LENDING' },
   { slug: 'pet-food-donation-rules', marker: 'PET-FOOD-DONATION-RULES' },
+  { slug: 'library-sewing-machine-access', marker: 'LIBRARY-SEWING-MACHINE-ACCESS' },
 ]);
 const localizedGuides = Object.freeze([
+  { slug: 'donar-alimentos-mascotas', marker: 'PET-FOOD-ES', catalogSlug: 'pet-food-donation-rules' },
   { slug: 'prestamo-wifi-bibliotecas', marker: 'LIBRARY-HOTSPOT-ES', catalogSlug: 'library-hotspot-lending' },
   { slug: 'milwaukee-articulos-voluminosos', marker: 'MILWAUKEE-BULKY-ES', catalogSlug: 'milwaukee-bulky-items' },
 ]);

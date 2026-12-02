@@ -8,6 +8,7 @@ const status = document.getElementById('result-status');
 const results = document.getElementById('matches');
 
 const states = { listed: 'Listed by organizer', excluded: 'Excluded', ask: 'Ask first', paused: 'No current need', unknown: 'Unconfirmed' };
+const spanishGuides = { 'library-hotspot-lending': 'prestamo-wifi-bibliotecas', 'pet-food-donation-rules': 'donar-alimentos-mascotas' };
 for (const { id, label } of regions) region.append(new Option(label, id));
 
 function addText(parent, tag, value, className) {
@@ -37,11 +38,12 @@ function render() {
     const task = addText(heading, 'a', item.label);
     task.href = '../' + item.slug + '/#' + item.id;
     card.append(heading);
-    if (item.slug === 'library-hotspot-lending') {
+    const spanishSlug = spanishGuides[item.slug];
+    if (spanishSlug) {
       const spanish = addText(card, 'a', 'Ver esta pregunta en español');
       spanish.lang = 'es-US';
       spanish.hreflang = 'es-US';
-      spanish.href = '../prestamo-wifi-bibliotecas/#' + item.id;
+      spanish.href = '../' + spanishSlug + '/#' + item.id;
     }
     addText(card, 'p', item.title, 'finder-result-source');
     const list = document.createElement('ul');
@@ -51,12 +53,12 @@ function render() {
       const link = addText(row, 'a', route.name + ' · ' + route.area);
       link.href = '../' + item.slug + '/#answer--' + item.id + '--' + route.id;
       row.append(document.createTextNode(' — ' + states[route.fit]));
-      if (item.slug === 'library-hotspot-lending') {
+      if (spanishSlug) {
         row.append(document.createTextNode(' · '));
         const spanish = addText(row, 'a', 'Respuesta en español');
         spanish.lang = 'es-US';
         spanish.hreflang = 'es-US';
-        spanish.href = '../prestamo-wifi-bibliotecas/#answer--' + item.id + '--' + route.id;
+        spanish.href = '../' + spanishSlug + '/#answer--' + item.id + '--' + route.id;
       }
       list.append(row);
     }

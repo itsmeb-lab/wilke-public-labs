@@ -2,7 +2,7 @@
 
 A browser-only example of task-specific answers from checked primary policies. Thirteen sample places and programs in South Carolina, North Carolina and Kentucky cover recycling, notary, printing, borrowing, room-use and municipal mulch rules.
 
-**Live page:** https://itsmeb-lab.github.io/wilke-public-labs/published-policy-lab/
+**Live page:** https://atlasprimelabs.github.io/public-labs/published-policy-lab/
 
 ## Use it
 
@@ -16,7 +16,7 @@ A source-directed alternate location is offered only when the snapshot explicitl
 
 ## Estimate a full wood-chip load
 
-The [Wake Forest comparison](https://itsmeb-lab.github.io/wilke-public-labs/published-policy-lab/#wood-chip-load) uses the town’s approximate 20 cubic yards as a planning figure. Its math estimates a volume from area and the depth you choose. The result does not predict a delivery size or confirm eligibility or scheduling. The formula and worked example remain visible without JavaScript.
+The [Wake Forest comparison](https://atlasprimelabs.github.io/public-labs/published-policy-lab/#wood-chip-load) uses the town’s approximate 20 cubic yards as a planning figure. Its math estimates a volume from area and the depth you choose. The result does not predict a delivery size or confirm eligibility or scheduling. The formula and worked example remain visible without JavaScript.
 
 ## Scope and privacy
 
@@ -57,7 +57,7 @@ Tests cover policy fixtures and the actual browser module with a minimal DOM. Th
 4. Run `npm run policy:update` to refresh the ordinary-HTML rule block and joined CSV, then `npm run policy:check` and `npm test`. Review browser output before publishing.
 5. Correct or remove unsupported records rather than expanding uncertain combinations.
 
-[Report a source correction](https://github.com/itsmeb-lab/wilke-public-labs/issues/new?template=policy-correction.yml) or [suggest a useful task](https://github.com/itsmeb-lab/wilke-public-labs/issues/new?template=task-suggestion.yml). These optional public GitHub forms require a GitHub account to post. Include the affected task and public source; never identity documents or private personal details. Suggestions are research inputs, not promises to launch or evidence of search volume.
+[Report a source correction](https://github.com/AtlasPrimeLabs/public-labs/issues/new?template=policy-correction.yml) or [suggest a useful task](https://github.com/AtlasPrimeLabs/public-labs/issues/new?template=task-suggestion.yml). These optional public GitHub forms require a GitHub account to post. Include the affected task and public source; never identity documents or private personal details. Suggestions are research inputs, not promises to launch or evidence of search volume.
 
 ## Plain-text policy snapshot
 

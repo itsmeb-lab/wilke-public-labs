@@ -30,5 +30,5 @@ test('the guide links to operator instructions without accepting documents', () 
   const html = read('../library-scanning/index.html');
   assert.match(html, /href="https:\/\/mpl\.org\/library\/print\.php"/);
   assert.doesNotMatch(html, /<form\b|<script\b|type="file"/);
-  assert.ok(html.includes('<link rel="canonical" href="https://itsmeb-lab.github.io/wilke-public-labs/library-scanning/">'));
+  assert.ok(html.includes('<link rel="canonical" href="https://atlasprimelabs.github.io/public-labs/library-scanning/">'));
 });

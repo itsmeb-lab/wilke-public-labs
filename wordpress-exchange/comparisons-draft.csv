@@ -1,5 +1,5 @@
 "slug","heading","description","canonical_reference","reviewed_on","publication_state","comparison_html"
-"repair-cafe-planner","What can I bring to a repair café?","Check whether selected repair cafés list bikes, toasters, microwaves and other items. Find the organizer’s check-in rules and current event listing before you go.","https://itsmeb-lab.github.io/wilke-public-labs/repair-cafe-planner/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
+"repair-cafe-planner","What can I bring to a repair café?","Check whether selected repair cafés list bikes, toasters, microwaves and other items. Find the organizer’s check-in rules and current event listing before you go.","https://atlasprimelabs.github.io/public-labs/repair-cafe-planner/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
       <p>Choose an item to compare the rules at selected repair cafés. Then check the organizer’s event listing for the date, volunteer specialties and how to sign up.</p>
       <p class=""find""><a href=""https://www.repaircafe.org/en/visit/"">Find a café near you through Repair Café International</a></p>
     </div>
@@ -374,12 +374,12 @@
       <h2 id=""notes-title"">Using these rules</h2>
       <p>Event listings can limit what volunteers consider on the day. A listed item can still be declined. Each comparison links to the organizer’s published rules.</p>
       <ul class=""utility-links"" role=""list"">
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/repair-cafe-planner/comparison.csv"" download>Download comparison data (CSV)</a></li>
-        <li><a href=""https://github.com/itsmeb-lab/wilke-public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/published-policy-lab/"">Check other local program rules</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/repair-cafe-planner/comparison.csv"" download>Download comparison data (CSV)</a></li>
+        <li><a href=""https://github.com/AtlasPrimeLabs/public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/published-policy-lab/"">Check other local program rules</a></li>
       </ul>
     </section>"
-"shelter-linen-guide","Can I donate towels, sheets or blankets to an animal shelter?","Check published animal-shelter donation rules for towels, fitted sheets, comforters and pillows. Compare seven organizations and find their original drop-off instructions.","https://itsmeb-lab.github.io/wilke-public-labs/shelter-linen-guide/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
+"shelter-linen-guide","Can I donate towels, sheets or blankets to an animal shelter?","Check published animal-shelter donation rules for towels, fitted sheets, comforters and pillows. Compare seven organizations and find their original drop-off instructions.","https://atlasprimelabs.github.io/public-labs/shelter-linen-guide/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
       <p>Choose the linen you have. Compare what selected shelters list and check the drop-off instructions before loading the car.</p>
       <p>Call a shelter if its wish list leaves your size, material or quantity unclear. Rules can change as a shelter fills up or runs low.</p>
     </div>
@@ -758,15 +758,15 @@
     <section class=""notes"" aria-labelledby=""sources-and-data"">
       <h2 id=""sources-and-data"">Sources and data</h2>
       <ul class=""utility-links"" role=""list"">
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/shelter-linen-guide/comparison.csv"" download>Download comparison data (CSV)</a></li>
-        <li><a href=""https://github.com/itsmeb-lab/wilke-public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/published-policy-lab/"">Check other local program rules</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/shelter-linen-guide/comparison.csv"" download>Download comparison data (CSV)</a></li>
+        <li><a href=""https://github.com/AtlasPrimeLabs/public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/published-policy-lab/"">Check other local program rules</a></li>
       </ul>
     </section>"
-"milwaukee-bulky-items","Bulky pickup or drop-off in Milwaukee and Wauwatosa?","Compare city curbside pickup and drop-off for a sofa, mattress, TV or refrigerator in Milwaukee and Wauwatosa. Check proof of access, mixed-load rules and contractor vehicle limits.","https://itsmeb-lab.github.io/wilke-public-labs/milwaukee-bulky-items/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
+"milwaukee-bulky-items","Bulky pickup or drop-off in Milwaukee and Wauwatosa?","Compare city curbside pickup and drop-off for a sofa, mattress, TV or refrigerator in Milwaukee and Wauwatosa. Check proof of access, mixed-load rules and contractor vehicle limits.","https://atlasprimelabs.github.io/public-labs/milwaukee-bulky-items/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
       <p>Pick an item to compare four municipal routes. The city providing your address’s waste service and whether you take the load yourself can change your options.</p>
       <p>For a whole-house or rental cleanout, start with an item list and separate what stays, what may be donated and what needs a different receiving facility.</p>
-      <p><a href=""https://itsmeb-lab.github.io/wilke-public-labs/milwaukee-articulos-voluminosos/"" lang=""es-US"" hreflang=""es-US"">Leer esta guía en español</a></p>
+      <p><a href=""https://atlasprimelabs.github.io/public-labs/milwaukee-articulos-voluminosos/"" lang=""es-US"" hreflang=""es-US"">Leer esta guía en español</a></p>
     </div>
     <!-- MILWAUKEE-BULKY:START -->
     <nav id=""items"" class=""choices"" aria-label=""Choose an item"" tabindex=""-1"">
@@ -1005,14 +1005,14 @@
     <section class=""notes"" aria-labelledby=""sources-and-data"">
       <h2 id=""sources-and-data"">Sources and data</h2>
       <ul class=""utility-links"" role=""list"">
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/milwaukee-bulky-items/comparison.csv"" download>Download comparison data (CSV)</a></li>
-        <li><a href=""https://github.com/itsmeb-lab/wilke-public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/milwaukee-cleanout-floor-handoff/"">Plan a cleanout before a hardwood estimate</a></li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/shelter-linen-guide/"">Check donation options for towels and bedding</a></li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/published-policy-lab/"">Check other local program rules</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/milwaukee-bulky-items/comparison.csv"" download>Download comparison data (CSV)</a></li>
+        <li><a href=""https://github.com/AtlasPrimeLabs/public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/milwaukee-cleanout-floor-handoff/"">Plan a cleanout before a hardwood estimate</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/shelter-linen-guide/"">Check donation options for towels and bedding</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/published-policy-lab/"">Check other local program rules</a></li>
       </ul>
     </section>"
-"food-scrap-drop-off","What can go in a food-scrap drop-off bin?","Compare published public drop-off rules for raw and cooked meat, paper bags, certified compostable bags and tea bags. Check bin access before you make the trip.","https://itsmeb-lab.github.io/wilke-public-labs/food-scrap-drop-off/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
+"food-scrap-drop-off","What can go in a food-scrap drop-off bin?","Compare published public drop-off rules for raw and cooked meat, paper bags, certified compostable bags and tea bags. Check bin access before you make the trip.","https://atlasprimelabs.github.io/public-labs/food-scrap-drop-off/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
       <p>Choose a food scrap or bag to compare six public drop-off programs. Check the exact bin’s directions, especially if you use a compostable liner or the cart stays locked.</p>
       <p>For other North Carolina locations, use the <a href=""https://www.deq.nc.gov/about/divisions/environmental-assistance-and-customer-service/recycling-and-materials-management/use-food-nc/use-food-nc-consumers"">state’s food-scrap drop-off map</a> and confirm the operator’s instructions.</p>
     </div>
@@ -1303,12 +1303,12 @@
     <section class=""notes"" aria-labelledby=""sources-and-data"">
       <h2 id=""sources-and-data"">Sources and data</h2>
       <ul class=""utility-links"" role=""list"">
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/food-scrap-drop-off/comparison.csv"" download>Download comparison data (CSV)</a></li>
-        <li><a href=""https://github.com/itsmeb-lab/wilke-public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/published-policy-lab/"">Check other local program rules</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/food-scrap-drop-off/comparison.csv"" download>Download comparison data (CSV)</a></li>
+        <li><a href=""https://github.com/AtlasPrimeLabs/public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/published-policy-lab/"">Check other local program rules</a></li>
       </ul>
     </section>"
-"library-scanning","Can I scan documents at the library?","Compare scanning to USB or email, library card requirements, scanner sizes and two-sided feeding at seven libraries.","https://itsmeb-lab.github.io/wilke-public-labs/library-scanning/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
+"library-scanning","Can I scan documents at the library?","Compare scanning to USB or email, library card requirements, scanner sizes and two-sided feeding at seven libraries.","https://atlasprimelabs.github.io/public-labs/library-scanning/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
       <p>Pick the scan you need and compare seven libraries. Check where you can send the file, whether you need a card and what size the scanner takes.</p>
       <p>Check with your branch for equipment availability. Some locations charge per page for USB scanning or offer USB without direct email.</p>
     </div>
@@ -1636,13 +1636,13 @@
     <section class=""notes"" aria-labelledby=""sources-and-data"">
       <h2 id=""sources-and-data"">Sources and data</h2>
       <ul class=""utility-links"" role=""list"">
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/library-scanning/comparison.csv"" download>Download comparison data (CSV)</a></li>
-        <li><a href=""https://github.com/itsmeb-lab/wilke-public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/published-policy-lab/"">Check other library and local program rules</a></li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/library-memory-labs/"">Find a library memory lab for VHS and camcorder tapes</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/library-scanning/comparison.csv"" download>Download comparison data (CSV)</a></li>
+        <li><a href=""https://github.com/AtlasPrimeLabs/public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/published-policy-lab/"">Check other library and local program rules</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/library-memory-labs/"">Find a library memory lab for VHS and camcorder tapes</a></li>
       </ul>
     </section>"
-"library-museum-passes","Do I need a separate ticket with a library museum pass?","Compare library pickup, separate timed admission, group limits and return rules for selected museums and attractions in the United States and Canada.","https://itsmeb-lab.github.io/wilke-public-labs/library-museum-passes/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
+"library-museum-passes","Do I need a separate ticket with a library museum pass?","Compare library pickup, separate timed admission, group limits and return rules for selected museums and attractions in the United States and Canada.","https://atlasprimelabs.github.io/public-labs/library-museum-passes/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
       <p>It depends on the pass and the venue. Some places use it at the door, and others ask you to book a time separately. These five routes show what the libraries and venues actually publish.</p>
       <p>Check availability and the visit date with both organizations. If the venue requires a separate timed ticket, make sure the pass and ticket dates match.</p>
     </div>
@@ -1898,13 +1898,13 @@
     <section class=""notes"" aria-labelledby=""sources-and-data"">
       <h2 id=""sources-and-data"">Sources and data</h2>
       <ul class=""utility-links"" role=""list"">
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/library-museum-passes/comparison.csv"" download>Download comparison data (CSV)</a></li>
-        <li><a href=""https://github.com/itsmeb-lab/wilke-public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/library-state-park-passes/"">Compare library passes for state and provincial parks</a></li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/library-scanning/"">Check library document scanning options</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/library-museum-passes/comparison.csv"" download>Download comparison data (CSV)</a></li>
+        <li><a href=""https://github.com/AtlasPrimeLabs/public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/library-state-park-passes/"">Compare library passes for state and provincial parks</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/library-scanning/"">Check library document scanning options</a></li>
       </ul>
     </section>"
-"library-seed-borrowing","Do you have to return seeds to a seed library?","Compare library cards, packet limits, unused seed returns, saved seed donations and pickup instructions at eight seed libraries.","https://itsmeb-lab.github.io/wilke-public-labs/library-seed-borrowing/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
+"library-seed-borrowing","Do you have to return seeds to a seed library?","Compare library cards, packet limits, unused seed returns, saved seed donations and pickup instructions at eight seed libraries.","https://atlasprimelabs.github.io/public-labs/library-seed-borrowing/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
       <p>Some seed libraries let you take seeds without a library card. Others require a card or registration. A library can ask you to bring back unused seeds, invite you to share seeds from your harvest, or make returns optional.</p>
       <p>Choose a question and check the named library. The comparison covers published rules and pickup steps. Check stock with the library before making a trip.</p>
     </div>
@@ -2261,12 +2261,12 @@
     <section class=""notes"" aria-labelledby=""sources-and-data"">
       <h2 id=""sources-and-data"">Sources and data</h2>
       <ul class=""utility-links"" role=""list"">
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/library-seed-borrowing/comparison.csv"" download>Download comparison data (CSV)</a></li>
-        <li><a href=""https://github.com/itsmeb-lab/wilke-public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/published-policy-lab/"">Check other community rules</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/library-seed-borrowing/comparison.csv"" download>Download comparison data (CSV)</a></li>
+        <li><a href=""https://github.com/AtlasPrimeLabs/public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/published-policy-lab/"">Check other community rules</a></li>
       </ul>
     </section>"
-"tool-library-borrowing","Can I borrow tools from a tool library?","Compare household eligibility, free checkout, membership, fees, reservations and returns at six tool lending programs.","https://itsmeb-lab.github.io/wilke-public-labs/tool-library-borrowing/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
+"tool-library-borrowing","Can I borrow tools from a tool library?","Compare household eligibility, free checkout, membership, fees, reservations and returns at six tool lending programs.","https://atlasprimelabs.github.io/public-labs/tool-library-borrowing/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
       <p>A tool library may lend to individual residents, require a paid membership, or serve registered community organizations. Check who can borrow and how fees work for the specific route.</p>
       <p>A program can be free to join and still charge for a loan. A paid program can also include most loans in its membership. Confirm availability and the policy for your exact item.</p>
     </div>
@@ -2551,13 +2551,13 @@
     <section class=""notes"" aria-labelledby=""sources-and-data"">
       <h2 id=""sources-and-data"">Sources and data</h2>
       <ul class=""utility-links"" role=""list"">
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/tool-library-borrowing/comparison.csv"" download>Download comparison data (CSV)</a></li>
-        <li><a href=""https://github.com/itsmeb-lab/wilke-public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/repair-cafe-planner/"">Compare when a repair café can help</a></li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/home-energy-tool-lending/"">See which libraries lend home energy meters and thermal cameras</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/tool-library-borrowing/comparison.csv"" download>Download comparison data (CSV)</a></li>
+        <li><a href=""https://github.com/AtlasPrimeLabs/public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/repair-cafe-planner/"">Compare when a repair café can help</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/home-energy-tool-lending/"">See which libraries lend home energy meters and thermal cameras</a></li>
       </ul>
     </section>"
-"library-sensory-spaces","Do library sensory rooms and quiet hours need a booking?","Compare walk-in access, reservations, library card rules, supervision and visit time at six named library sensory spaces and quiet hours.","https://itsmeb-lab.github.io/wilke-public-labs/library-sensory-spaces/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
+"library-sensory-spaces","Do library sensory rooms and quiet hours need a booking?","Compare walk-in access, reservations, library card rules, supervision and visit time at six named library sensory spaces and quiet hours.","https://atlasprimelabs.github.io/public-labs/library-sensory-spaces/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
       <p>One library can have two sensory spaces with different access rules. Durham’s Main Library has both a walk-in calming room and a room that requires a reservation with an eligible card.</p>
       <p>Check the exact room, branch or event. A quiet hour can change conditions in a shared library space for a set time.</p>
     </div>
@@ -2841,12 +2841,12 @@
     <section class=""notes"" aria-labelledby=""sources-and-data"">
       <h2 id=""sources-and-data"">Sources and data</h2>
       <ul class=""utility-links"" role=""list"">
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/library-sensory-spaces/comparison.csv"" download>Download comparison data (CSV)</a></li>
-        <li><a href=""https://github.com/itsmeb-lab/wilke-public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/library-museum-passes/"">Compare library passes and timed attractions</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/library-sensory-spaces/comparison.csv"" download>Download comparison data (CSV)</a></li>
+        <li><a href=""https://github.com/AtlasPrimeLabs/public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/library-museum-passes/"">Compare library passes and timed attractions</a></li>
       </ul>
     </section>"
-"eyeglass-donation-rules","Can I donate broken glasses, loose lenses or hearing aids?","Compare broken frames, loose lenses, cases, sunglasses and hearing aid donation rules at six named collection programs.","https://itsmeb-lab.github.io/wilke-public-labs/eyeglass-donation-rules/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
+"eyeglass-donation-rules","Can I donate broken glasses, loose lenses or hearing aids?","Compare broken frames, loose lenses, cases, sunglasses and hearing aid donation rules at six named collection programs.","https://atlasprimelabs.github.io/public-labs/eyeglass-donation-rules/","2026-11-25","STAGING_DRAFT_ONLY","<div class=""intro"">
       <p>Some collection centers take broken metal frames for scrap. Others ask for complete glasses. Hearing aids can have a separate route even when the same organization handles both.</p>
       <p>Find the item you have and use the exact collection center’s instructions before visiting or mailing it.</p>
     </div>
@@ -3130,12 +3130,12 @@
     <section class=""notes"" aria-labelledby=""sources-and-data"">
       <h2 id=""sources-and-data"">Sources and data</h2>
       <ul class=""utility-links"" role=""list"">
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/eyeglass-donation-rules/comparison.csv"" download>Download comparison data (CSV)</a></li>
-        <li><a href=""https://github.com/itsmeb-lab/wilke-public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/shelter-linen-guide/"">Compare donation rules for towels and bedding</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/eyeglass-donation-rules/comparison.csv"" download>Download comparison data (CSV)</a></li>
+        <li><a href=""https://github.com/AtlasPrimeLabs/public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/shelter-linen-guide/"">Compare donation rules for towels and bedding</a></li>
       </ul>
     </section>"
-"library-instrument-borrowing","Borrow a Musical Instrument from a Public Library","Compare ukulele, guitar and keyboard lending by card, reservation, age, loan length and return branch in the US, Canada and Australia.","https://itsmeb-lab.github.io/wilke-public-labs/library-instrument-borrowing/","2026-11-26","STAGING_DRAFT_ONLY","<div class=""intro"">
+"library-instrument-borrowing","Borrow a Musical Instrument from a Public Library","Compare ukulele, guitar and keyboard lending by card, reservation, age, loan length and return branch in the US, Canada and Australia.","https://atlasprimelabs.github.io/public-labs/library-instrument-borrowing/","2026-11-26","STAGING_DRAFT_ONLY","<div class=""intro"">
       <p>A library may lend an instrument to take home, offer it only inside a music room, or handle the two through different programs. Start with the named branch and the instrument you want.</p>
       <p>In McFarland, Wisconsin, ukulele kits are first come, first served. Sydney lets members take selected instruments home, while guitars and the grand piano at Green Square are offered through a separate music room hire.</p>
     </div>
@@ -3463,12 +3463,12 @@
     <section class=""notes"" aria-labelledby=""sources-and-data"">
       <h2 id=""sources-and-data"">Sources and data</h2>
       <ul class=""utility-links"" role=""list"">
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/library-instrument-borrowing/comparison.csv"" download>Download comparison data (CSV)</a></li>
-        <li><a href=""https://github.com/itsmeb-lab/wilke-public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/library-museum-passes/"">Compare how public libraries lend museum passes</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/library-instrument-borrowing/comparison.csv"" download>Download comparison data (CSV)</a></li>
+        <li><a href=""https://github.com/AtlasPrimeLabs/public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/library-museum-passes/"">Compare how public libraries lend museum passes</a></li>
       </ul>
     </section>"
-"used-bicycle-donations","Where to Donate a Used or Broken Bicycle","Compare bicycle donation rules for rideable bikes, heavy rust, usable spare parts, used helmets and pickup at named community bike shops.","https://itsmeb-lab.github.io/wilke-public-labs/used-bicycle-donations/","2026-11-26","STAGING_DRAFT_ONLY","<div class=""intro"">
+"used-bicycle-donations","Where to Donate a Used or Broken Bicycle","Compare bicycle donation rules for rideable bikes, heavy rust, usable spare parts, used helmets and pickup at named community bike shops.","https://atlasprimelabs.github.io/public-labs/used-bicycle-donations/","2026-11-26","STAGING_DRAFT_ONLY","<div class=""intro"">
       <p>A community bike shop might repair and rehome a used bicycle, use it for parts or send it to recycling. Start with the exact shop and the condition of your bike.</p>
       <p>Milwaukee Bicycle Collective lists bicycles in any condition. Bike New York excludes excessive rust. Full Cycle in Minneapolis describes a suggested donation for severely damaged bikes it has to process.</p>
     </div>
@@ -3682,12 +3682,12 @@
     <section class=""notes"" aria-labelledby=""sources-and-data"">
       <h2 id=""sources-and-data"">Sources and data</h2>
       <ul class=""utility-links"" role=""list"">
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/used-bicycle-donations/comparison.csv"" download>Download comparison data (CSV)</a></li>
-        <li><a href=""https://github.com/itsmeb-lab/wilke-public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/repair-cafe-planner/"">Find out whether a Repair Café lists bicycle repairs</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/used-bicycle-donations/comparison.csv"" download>Download comparison data (CSV)</a></li>
+        <li><a href=""https://github.com/AtlasPrimeLabs/public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/repair-cafe-planner/"">Find out whether a Repair Café lists bicycle repairs</a></li>
       </ul>
     </section>"
-"library-memory-labs","Digitize VHS and Camcorder Tapes at a Library Memory Lab","Find named library memory labs with VHS, MiniDV or Hi8 equipment. Compare walk-ins, first-visit requirements and ways to save files.","https://itsmeb-lab.github.io/wilke-public-labs/library-memory-labs/","2026-11-26","STAGING_DRAFT_ONLY","<div class=""intro"">
+"library-memory-labs","Digitize VHS and Camcorder Tapes at a Library Memory Lab","Find named library memory labs with VHS, MiniDV or Hi8 equipment. Compare walk-ins, first-visit requirements and ways to save files.","https://atlasprimelabs.github.io/public-labs/library-memory-labs/","2026-11-26","STAGING_DRAFT_ONLY","<div class=""intro"">
       <p>Match the exact format printed on your tape before choosing a station. VHS, MiniDV and Hi8 use different equipment. Some labs list the maximum recording length or which tape standard the deck can read.</p>
       <p>Greater Victoria accepts MiniDV and Hi8 but requires advance booking. DC lists MiniDV while its Video8, Hi8 and Digital8 equipment is temporarily unavailable. Burnaby welcomes walk-ins when equipment is available.</p>
     </div>
@@ -4020,12 +4020,12 @@
     <section class=""notes"" aria-labelledby=""sources-and-data"">
       <h2 id=""sources-and-data"">Sources and data</h2>
       <ul class=""utility-links"" role=""list"">
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/library-memory-labs/comparison.csv"" download>Download comparison data (CSV)</a></li>
-        <li><a href=""https://github.com/itsmeb-lab/wilke-public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/library-scanning/"">Compare library scanners for paper documents</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/library-memory-labs/comparison.csv"" download>Download comparison data (CSV)</a></li>
+        <li><a href=""https://github.com/AtlasPrimeLabs/public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/library-scanning/"">Compare library scanners for paper documents</a></li>
       </ul>
     </section>"
-"household-document-shredding","Where to Shred Household Documents","Compare document shredding drop-offs and events by appointment, staples, box limits, business eligibility and whether you can watch.","https://itsmeb-lab.github.io/wilke-public-labs/household-document-shredding/","2026-11-26","STAGING_DRAFT_ONLY","<div class=""intro"">
+"household-document-shredding","Where to Shred Household Documents","Compare document shredding drop-offs and events by appointment, staples, box limits, business eligibility and whether you can watch.","https://atlasprimelabs.github.io/public-labs/household-document-shredding/","2026-11-26","STAGING_DRAFT_ONLY","<div class=""intro"">
       <p>Some programs shred documents at an event. Others collect paper in locked bins and shred it later. Check the named route before bringing more than a bag or box.</p>
       <p>Orange County, North Carolina takes appointments for a two-box limit and asks you to remove staples and clips. Somerset County events allow staples and clips and let eligible residents watch.</p>
     </div>
@@ -4315,12 +4315,12 @@
     <section class=""notes"" aria-labelledby=""sources-and-data"">
       <h2 id=""sources-and-data"">Sources and data</h2>
       <ul class=""utility-links"" role=""list"">
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/household-document-shredding/comparison.csv"" download>Download comparison data (CSV)</a></li>
-        <li><a href=""https://github.com/itsmeb-lab/wilke-public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/milwaukee-cleanout-floor-handoff/"">Plan which documents and other belongings stay during a Milwaukee cleanout</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/household-document-shredding/comparison.csv"" download>Download comparison data (CSV)</a></li>
+        <li><a href=""https://github.com/AtlasPrimeLabs/public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/milwaukee-cleanout-floor-handoff/"">Plan which documents and other belongings stay during a Milwaukee cleanout</a></li>
       </ul>
     </section>"
-"library-state-park-passes","Borrow a State or Provincial Park Pass from a Public Library","Compare library park passes in Wisconsin, South Carolina, California, Colorado, Maryland, New York and Ontario by vehicle, holds, loan length and park access.","https://itsmeb-lab.github.io/wilke-public-labs/library-state-park-passes/","2026-11-26","STAGING_DRAFT_ONLY","<div class=""intro"">
+"library-state-park-passes","Borrow a State or Provincial Park Pass from a Public Library","Compare library park passes in Wisconsin, South Carolina, California, Colorado, Maryland, New York and Ontario by vehicle, holds, loan length and park access.","https://atlasprimelabs.github.io/public-labs/library-state-park-passes/","2026-11-26","STAGING_DRAFT_ONLY","<div class=""intro"">
       <p>A library pass can cover the vehicle day-use fee. Start by checking which library lends it, which parks accept it and what the park needs from you when you arrive.</p>
       <p>York County Library in South Carolina lends its passport for a week but takes no holds. Toronto also lends its Ontario pass for a week and lets you place a hold. Parks can still reach capacity before you arrive.</p>
     </div>
@@ -4648,12 +4648,12 @@
     <section class=""notes"" aria-labelledby=""sources-and-data"">
       <h2 id=""sources-and-data"">Sources and data</h2>
       <ul class=""utility-links"" role=""list"">
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/library-state-park-passes/comparison.csv"" download>Download comparison data (CSV)</a></li>
-        <li><a href=""https://github.com/itsmeb-lab/wilke-public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
-        <li><a href=""https://itsmeb-lab.github.io/wilke-public-labs/library-museum-passes/"">Compare library passes for museums and other attractions</a></li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/library-state-park-passes/comparison.csv"" download>Download comparison data (CSV)</a></li>
+        <li><a href=""https://github.com/AtlasPrimeLabs/public-labs/issues/new?template=policy-correction.yml"">Report a source correction</a> (public GitHub form)</li>
+        <li><a href=""https://atlasprimelabs.github.io/public-labs/library-museum-passes/"">Compare library passes for museums and other attractions</a></li>
       </ul>
     </section>"
-"home-energy-tool-lending","Where can I borrow a home energy meter or thermal camera?","Compare plug-in electricity meters, thermal cameras and spot thermometers at selected libraries in five countries. Check which kit to reserve and what to bring.","https://itsmeb-lab.github.io/wilke-public-labs/home-energy-tool-lending/","2026-11-26","STAGING_DRAFT_ONLY","<div class=""intro"">
+"home-energy-tool-lending","Where can I borrow a home energy meter or thermal camera?","Compare plug-in electricity meters, thermal cameras and spot thermometers at selected libraries in five countries. Check which kit to reserve and what to bring.","https://atlasprimelabs.github.io/public-labs/home-energy-tool-lending/","2026-11-26","STAGING_DRAFT_ONLY","<div class=""intro"">
       <p>Start with what you want to measure. A plug-in meter measures a compatible appliance's electricity use. A thermal camera produces a heat image. A spot infrared thermometer gives a temperature reading for one area at a time.</p>
       <p>These eight programs publish lending information. Check the exact item and pickup location with the library. The policy below describes the named loan and its published rules. Catalog stock can change at any time.</p>
     </div>
@@ -4959,13 +4959,13 @@
     <section class=""comparison"" aria-labelledby=""before-you-go-title"">
       <h2 id=""before-you-go-title"">What to put in a hold request</h2>
       <p>Include the tool or kit name, a preferred pickup branch and when you can collect it. Ask staff to confirm the exact device, card or ID requirements, the due date and how to return the equipment. For a camera, check whether you also need a phone, an app or a charging cable.</p>
-      <p><a href=""https://itsmeb-lab.github.io/wilke-public-labs/home-energy-tool-lending/comparison.csv"" download>Download the 32 tool and program rows (CSV)</a>.</p>
-      <p>Planning a small repair as well? <a href=""https://itsmeb-lab.github.io/wilke-public-labs/tool-library-borrowing/"">Check tool-library card, fee and return policies</a>.</p>
+      <p><a href=""https://atlasprimelabs.github.io/public-labs/home-energy-tool-lending/comparison.csv"" download>Download the 32 tool and program rows (CSV)</a>.</p>
+      <p>Planning a small repair as well? <a href=""https://atlasprimelabs.github.io/public-labs/tool-library-borrowing/"">Check tool-library card, fee and return policies</a>.</p>
     </section>"
-"library-hotspot-lending","Where can I borrow a library Wi-Fi hotspot?","Compare hotspot eligibility, holds, loan periods and returns at selected U.S. and Canadian libraries. See unavailable cycles and unresolved terms before traveling.","https://itsmeb-lab.github.io/wilke-public-labs/library-hotspot-lending/","2026-12-01","STAGING_DRAFT_ONLY","<div class=""intro"">
+"library-hotspot-lending","Where can I borrow a library Wi-Fi hotspot?","Compare hotspot eligibility, holds, loan periods and returns at selected U.S. and Canadian libraries. See unavailable cycles and unresolved terms before traveling.","https://atlasprimelabs.github.io/public-labs/library-hotspot-lending/","2026-12-01","STAGING_DRAFT_ONLY","<div class=""intro"">
       <p>A borrowed Wi-Fi hotspot can provide temporary internet access, but the card rules, loan period and return instructions depend on the library and the exact kit.</p>
       <p>This guide compares five named lending routes in Greenfield, York County, Los Angeles and Toronto. It describes published policies, not live stock or guaranteed coverage. Confirm eligibility and availability with the named library.</p>
-      <p><a href=""https://itsmeb-lab.github.io/wilke-public-labs/prestamo-wifi-bibliotecas/"" lang=""es-US"" hreflang=""es-US"">Leer esta guía en español</a></p>
+      <p><a href=""https://atlasprimelabs.github.io/public-labs/prestamo-wifi-bibliotecas/"" lang=""es-US"" hreflang=""es-US"">Leer esta guía en español</a></p>
     </div>
     <section class=""comparison"" aria-labelledby=""notes-title"">
       <h2 id=""notes-title"">Check these limits first</h2>
@@ -5222,12 +5222,13 @@
     <section class=""comparison"" aria-labelledby=""next-step-title"">
       <h2 id=""next-step-title"">Before you go</h2>
       <p>Name the exact hotspot or bundle when you ask. Confirm the card and age requirements, loan length, pickup process, due date and return branch. A published policy does not mean a unit is available or that service will reach your location.</p>
-      <p><a href=""https://itsmeb-lab.github.io/wilke-public-labs/library-hotspot-lending/comparison.csv"" download>Download the 25 question and program rows (CSV)</a>.</p>
-      <p><a href=""https://itsmeb-lab.github.io/wilke-public-labs/guide-finder/"">Find another community resource guide</a>.</p>
+      <p><a href=""https://atlasprimelabs.github.io/public-labs/library-hotspot-lending/comparison.csv"" download>Download the 25 question and program rows (CSV)</a>.</p>
+      <p><a href=""https://atlasprimelabs.github.io/public-labs/guide-finder/"">Find another community resource guide</a>.</p>
     </section>"
-"pet-food-donation-rules","Where can I donate pet food, and what condition must it be in?","Compare opened and sealed pet-food donation rules at selected U.S. and Canadian organizations. Check original packaging, expiration restrictions and current drop-off instructions.","https://itsmeb-lab.github.io/wilke-public-labs/pet-food-donation-rules/","2026-12-01","STAGING_DRAFT_ONLY","<div class=""intro"">
+"pet-food-donation-rules","Where can I donate pet food, and what condition must it be in?","Compare opened and sealed pet-food donation rules at selected U.S. and Canadian organizations. Check original packaging, expiration restrictions and current drop-off instructions.","https://atlasprimelabs.github.io/public-labs/pet-food-donation-rules/","2026-12-01","STAGING_DRAFT_ONLY","<div class=""intro"">
       <p>An opened bag of dry food can be useful to one program and refused by another. Keep the original packaging, identify the exact organization and check its current instructions before loading the car.</p>
       <p>This guide compares donating food, not eligibility to receive aid. Four organizations&#39; donation sources were reviewed December 1, 2026. Charlotte Animal Care &amp; Control could not be rechecked; all five of its answers remain unconfirmed.</p>
+      <p><a href=""https://atlasprimelabs.github.io/public-labs/donar-alimentos-mascotas/"" lang=""es-US"" hreflang=""es-US"">Leer esta guía en español</a></p>
     </div>
     <section class=""comparison"" aria-labelledby=""notes-title"">
       <h2 id=""notes-title"">Check these limits first</h2>
@@ -5477,6 +5478,226 @@
     <section class=""comparison"" aria-labelledby=""next-step-title"">
       <h2 id=""next-step-title"">Before you go</h2>
       <p>Tell the organization the food type, whether the package is open, whether it remains in its original packaging and the printed expiration date. Ask where and when donations are currently accepted. Do not leave food outside a closed facility without its instructions.</p>
-      <p><a href=""https://itsmeb-lab.github.io/wilke-public-labs/pet-food-donation-rules/comparison.csv"" download>Download the 25 question and program rows (CSV)</a>.</p>
-      <p><a href=""https://itsmeb-lab.github.io/wilke-public-labs/guide-finder/"">Find another community resource guide</a>.</p>
+      <p><a href=""https://atlasprimelabs.github.io/public-labs/pet-food-donation-rules/comparison.csv"" download>Download the 25 question and program rows (CSV)</a>.</p>
+      <p><a href=""https://atlasprimelabs.github.io/public-labs/guide-finder/"">Find another community resource guide</a>.</p>
+    </section>"
+"library-sewing-machine-access","Borrow a sewing machine or use one at the library?","Compare take-home sewing-machine loans and on-site library sessions in four named U.S. and Canadian programs. Check time limits, booking, supplies and beginner help.","https://atlasprimelabs.github.io/public-labs/library-sewing-machine-access/","2026-12-01","STAGING_DRAFT_ONLY","<div class=""intro"">
+      <p>A small repair does not always require buying a sewing machine. Some libraries lend a kit for days or weeks; others offer a workstation for a few hours.</p>
+      <p>This guide compares four named programs in Massachusetts, Ontario, Kansas and California. It covers published access rules, not live stock or open appointment slots. Eligibility is local: check the preparation notes and the library&#39;s current instructions before traveling.</p>
+    </div>
+    <section class=""comparison"" aria-labelledby=""notes-title"">
+      <h2 id=""notes-title"">Check these limits first</h2>
+      <ul>
+        <li>Memorial Hall&#39;s general card policy is available, but its linked Library of Things agreement could not be retrieved during this review. Confirm machine-specific age, agreement and pickup conditions. Its exact hold procedure remains unconfirmed here. <a href=""https://mhl.org/library-of-things"">Source and current instructions</a>.</li>
+        <li>Clarington physical borrowing requires a full card. An eCard alone is insufficient, and non-residents may need paid membership. The sewing kit&#39;s replacement charge is not a rental price. Its exact machine-hold process remains unconfirmed here. <a href=""https://www.cplma.ca/catalogue-collections/membership-and-borrowing/applying-for-a-library-card/"">Source and current instructions</a>.</li>
+        <li>South San Francisco&#39;s standard sewing machines use a different booking route from its serger and embroidery machine. This comparison is for ongoing equipment access, not the separate Mending Hour or another class. <a href=""https://www.ssfca.gov/Departments/Library/Services/Discovery-Center/Sewing-Machines"">Source and current instructions</a>.</li>
+      </ul>
+    </section>
+    <!-- LIBRARY-SEWING-MACHINE-ACCESS:START -->
+    <nav id=""items"" class=""choices"" aria-label=""Choose an item"" tabindex=""-1"">
+      <p>Choose an item</p>
+      <ul role=""list"">
+        <li><a href=""#take-home"">Can I take a sewing machine home?</a></li>
+        <li><a href=""#reserve-ahead"">Can I arrange use before visiting?</a></li>
+        <li><a href=""#duration-and-return"">How long can I use it, and where does it go back?</a></li>
+        <li><a href=""#project-materials"">What materials should I bring?</a></li>
+        <li><a href=""#beginner-help"">What instructions or beginner help are provided?</a></li>
+        <li><a href=""#before-sewing"">Before collecting or booking</a></li>
+      </ul>
+    </nav>
+    <p class=""reviewed"">Snapshot reviewed <time datetime=""2026-12-01"">December 1, 2026</time>.</p>
+    <section id=""take-home"" class=""comparison"" aria-labelledby=""take-home-title"" tabindex=""-1"">
+      <h2 id=""take-home-title"">Can I take a sewing machine home?</h2>
+      <ul class=""cards"" role=""list"">
+        <li data-operator=""memorial-hall"" data-fit=""listed"" id=""answer--take-home--memorial-hall"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--take-home--memorial-hall"" aria-label=""Memorial Hall Library take-home machine — Can I take a sewing machine home?"">Memorial Hall Library take-home machine</a></h3><p class=""area"">Andover, Massachusetts</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>The library lends a Brother sewing-machine kit for use away from the library.</p>
+          <p class=""source""><a href=""https://mhl.org/library-of-things/sewing-machine"">Memorial Hall sewing-machine loan</a></p>
+        </li>
+        <li data-operator=""clarington"" data-fit=""listed"" id=""answer--take-home--clarington"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--take-home--clarington"" aria-label=""Clarington Library, Museums &amp; Archives take-home kit — Can I take a sewing machine home?"">Clarington Library, Museums &amp; Archives take-home kit</a></h3><p class=""area"">Clarington, Ontario</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>The Singer sewing-machine kit is a circulating Library of Things loan.</p>
+          <p class=""source""><a href=""https://www.cplma.ca/catalogue-collections/library-of-things/sewing-machines/"">Clarington sewing-machine kit</a></p>
+        </li>
+        <li data-operator=""johnson-county"" data-fit=""excluded"" id=""answer--take-home--johnson-county"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--take-home--johnson-county"" aria-label=""Johnson County Library MakerSpace sewing station — Can I take a sewing machine home?"">Johnson County Library MakerSpace sewing station</a></h3><p class=""area"">Central Resource Library, Overland Park, Kansas</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>This entry covers the sewing station used at the Central Resource MakerSpace, not a take-home machine loan.</p>
+          <p class=""source""><a href=""https://www.jocolibrary.org/makerspace/sewing/"">Johnson County MakerSpace sewing</a></p>
+        </li>
+        <li data-operator=""south-san-francisco"" data-fit=""excluded"" id=""answer--take-home--south-san-francisco"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--take-home--south-san-francisco"" aria-label=""South San Francisco Discovery Center standard machine — Can I take a sewing machine home?"">South San Francisco Discovery Center standard machine</a></h3><p class=""area"">Main Library, South San Francisco, California</p>
+          <p><span class=""fit excluded"">Excluded</span></p>
+          <p>These machines stay in the Discovery Center; the FAQ excludes taking one home.</p>
+          <p class=""source""><a href=""https://www.ssfca.gov/files/assets/public/v/1/library/documents/services/ssfpl-sewing-machine-faqs-public.pdf"">South San Francisco sewing FAQ (January 31, 2025)</a></p>
+        </li>
+      </ul>
+      <p class=""return""><a href=""#items"">Choose another item</a></p>
+    </section>
+    <section id=""reserve-ahead"" class=""comparison"" aria-labelledby=""reserve-ahead-title"" tabindex=""-1"">
+      <h2 id=""reserve-ahead-title"">Can I arrange use before visiting?</h2>
+      <ul class=""cards"" role=""list"">
+        <li data-operator=""memorial-hall"" data-fit=""unknown"" id=""answer--reserve-ahead--memorial-hall"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--reserve-ahead--memorial-hall"" aria-label=""Memorial Hall Library take-home machine — Can I arrange use before visiting?"">Memorial Hall Library take-home machine</a></h3><p class=""area"">Andover, Massachusetts</p>
+          <p><span class=""fit unknown"">Unconfirmed</span></p>
+          <p>The checked rules leave this item unclear. Confirm with the organizer.</p>
+          <p class=""source""><a href=""https://mhl.org/library-of-things/sewing-machine"">Check with Memorial Hall Library take-home machine</a></p>
+        </li>
+        <li data-operator=""clarington"" data-fit=""unknown"" id=""answer--reserve-ahead--clarington"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--reserve-ahead--clarington"" aria-label=""Clarington Library, Museums &amp; Archives take-home kit — Can I arrange use before visiting?"">Clarington Library, Museums &amp; Archives take-home kit</a></h3><p class=""area"">Clarington, Ontario</p>
+          <p><span class=""fit unknown"">Unconfirmed</span></p>
+          <p>The checked rules leave this item unclear. Confirm with the organizer.</p>
+          <p class=""source""><a href=""https://www.cplma.ca/catalogue-collections/library-of-things/sewing-machines/"">Check with Clarington Library, Museums &amp; Archives take-home kit</a></p>
+        </li>
+        <li data-operator=""johnson-county"" data-fit=""listed"" id=""answer--reserve-ahead--johnson-county"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--reserve-ahead--johnson-county"" aria-label=""Johnson County Library MakerSpace sewing station — Can I arrange use before visiting?"">Johnson County Library MakerSpace sewing station</a></h3><p class=""area"">Central Resource Library, Overland Park, Kansas</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>Use the equipment reservation route. Unreserved equipment can be booked the same day; a listing does not mean a slot is open.</p>
+          <p class=""source""><a href=""https://www.jocolibrary.org/makerspace/sewing/"">Johnson County MakerSpace sewing</a></p>
+        </li>
+        <li data-operator=""south-san-francisco"" data-fit=""listed"" id=""answer--reserve-ahead--south-san-francisco"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--reserve-ahead--south-san-francisco"" aria-label=""South San Francisco Discovery Center standard machine — Can I arrange use before visiting?"">South San Francisco Discovery Center standard machine</a></h3><p class=""area"">Main Library, South San Francisco, California</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>Booking is optional. Reserve up to 30 days ahead; online bookings need at least 24 hours&#39; notice. Contact staff for shorter-notice requests. An online CivicRec account requires age 18 or a parent/guardian account.</p>
+          <p class=""source""><a href=""https://www.ssfca.gov/files/assets/public/v/1/library/documents/services/ssfpl-sewing-machine-faqs-public.pdf"">South San Francisco sewing FAQ (January 31, 2025)</a></p>
+        </li>
+      </ul>
+      <p class=""return""><a href=""#items"">Choose another item</a></p>
+    </section>
+    <section id=""duration-and-return"" class=""comparison"" aria-labelledby=""duration-and-return-title"" tabindex=""-1"">
+      <h2 id=""duration-and-return-title"">How long can I use it, and where does it go back?</h2>
+      <ul class=""cards"" role=""list"">
+        <li data-operator=""memorial-hall"" data-fit=""listed"" id=""answer--duration-and-return--memorial-hall"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--duration-and-return--memorial-hall"" aria-label=""Memorial Hall Library take-home machine — How long can I use it, and where does it go back?"">Memorial Hall Library take-home machine</a></h3><p class=""area"">Andover, Massachusetts</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>The first loan lasts three weeks. Up to two renewals are allowed if no one is waiting. Return the kit to Memorial Hall&#39;s Circulation Desk.</p>
+          <p class=""source""><a href=""https://mhl.org/library-of-things/sewing-machine"">Memorial Hall sewing-machine loan</a></p>
+        </li>
+        <li data-operator=""clarington"" data-fit=""listed"" id=""answer--duration-and-return--clarington"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--duration-and-return--clarington"" aria-label=""Clarington Library, Museums &amp; Archives take-home kit — How long can I use it, and where does it go back?"">Clarington Library, Museums &amp; Archives take-home kit</a></h3><p class=""area"">Clarington, Ontario</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>The kit&#39;s loan lasts seven days. Hand it to the service desk at any CLMA library location.</p>
+          <p class=""source""><a href=""https://www.cplma.ca/catalogue-collections/library-of-things/sewing-machines/"">Clarington sewing-machine kit</a></p>
+        </li>
+        <li data-operator=""johnson-county"" data-fit=""listed"" id=""answer--duration-and-return--johnson-county"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--duration-and-return--johnson-county"" aria-label=""Johnson County Library MakerSpace sewing station — How long can I use it, and where does it go back?"">Johnson County Library MakerSpace sewing station</a></h3><p class=""area"">Central Resource Library, Overland Park, Kansas</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>Reservations are limited to four hours per week, with only one piece of equipment reserved. This is an on-site session, not an overnight checkout.</p>
+          <p class=""source""><a href=""https://www.jocolibrary.org/makerspace/sewing/"">Johnson County MakerSpace sewing</a></p>
+        </li>
+        <li data-operator=""south-san-francisco"" data-fit=""listed"" id=""answer--duration-and-return--south-san-francisco"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--duration-and-return--south-san-francisco"" aria-label=""South San Francisco Discovery Center standard machine — How long can I use it, and where does it go back?"">South San Francisco Discovery Center standard machine</a></h3><p class=""area"">Main Library, South San Francisco, California</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>Each reservation is at most four hours. Ask staff about extra time only if the machine remains available, and confirm repeat-booking limits. Return equipment to staff after use.</p>
+          <p class=""source""><a href=""https://www.ssfca.gov/files/assets/public/v/1/library/documents/services/ssfpl-sewing-machine-faqs-public.pdf"">South San Francisco sewing FAQ (January 31, 2025)</a></p>
+        </li>
+      </ul>
+      <p class=""return""><a href=""#items"">Choose another item</a></p>
+    </section>
+    <section id=""project-materials"" class=""comparison"" aria-labelledby=""project-materials-title"" tabindex=""-1"">
+      <h2 id=""project-materials-title"">What materials should I bring?</h2>
+      <ul class=""cards"" role=""list"">
+        <li data-operator=""memorial-hall"" data-fit=""listed"" id=""answer--project-materials--memorial-hall"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--project-materials--memorial-hall"" aria-label=""Memorial Hall Library take-home machine — What materials should I bring?"">Memorial Hall Library take-home machine</a></h3><p class=""area"">Andover, Massachusetts</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>Prepare your own project fabric and supplies, plus a table near an electrical outlet. The kit includes accessories and a foot controller.</p>
+          <p class=""source""><a href=""https://mhl.org/library-of-things/sewing-machine"">Memorial Hall sewing-machine loan</a></p>
+        </li>
+        <li data-operator=""clarington"" data-fit=""listed"" id=""answer--project-materials--clarington"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--project-materials--clarington"" aria-label=""Clarington Library, Museums &amp; Archives take-home kit — What materials should I bring?"">Clarington Library, Museums &amp; Archives take-home kit</a></h3><p class=""area"">Clarington, Ontario</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>Provide your own project supplies. The kit includes the machine, selected attachments, bobbins, power cord and carrying case.</p>
+          <p class=""source""><a href=""https://www.cplma.ca/catalogue-collections/library-of-things/sewing-machines/"">Clarington sewing-machine kit</a></p>
+        </li>
+        <li data-operator=""johnson-county"" data-fit=""listed"" id=""answer--project-materials--johnson-county"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--project-materials--johnson-county"" aria-label=""Johnson County Library MakerSpace sewing station — What materials should I bring?"">Johnson County Library MakerSpace sewing station</a></h3><p class=""area"">Central Resource Library, Overland Park, Kansas</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>Bring your fabric and project materials, including matching thread if needed. The library provides neutral thread, sewing tools and an iron.</p>
+          <p class=""source""><a href=""https://www.jocolibrary.org/makerspace/sewing/"">Johnson County MakerSpace sewing</a></p>
+        </li>
+        <li data-operator=""south-san-francisco"" data-fit=""listed"" id=""answer--project-materials--south-san-francisco"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--project-materials--south-san-francisco"" aria-label=""South San Francisco Discovery Center standard machine — What materials should I bring?"">South San Francisco Discovery Center standard machine</a></h3><p class=""area"">Main Library, South San Francisco, California</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>Bring project supplies. The library lists cutting and ironing tools, with thread, needles and fabric offered only while supplies last.</p>
+          <p class=""source""><a href=""https://www.ssfca.gov/Departments/Library/Services/Discovery-Center/Sewing-Machines"">South San Francisco standard sewing machines</a></p>
+        </li>
+      </ul>
+      <p class=""return""><a href=""#items"">Choose another item</a></p>
+    </section>
+    <section id=""beginner-help"" class=""comparison"" aria-labelledby=""beginner-help-title"" tabindex=""-1"">
+      <h2 id=""beginner-help-title"">What instructions or beginner help are provided?</h2>
+      <ul class=""cards"" role=""list"">
+        <li data-operator=""memorial-hall"" data-fit=""listed"" id=""answer--beginner-help--memorial-hall"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--beginner-help--memorial-hall"" aria-label=""Memorial Hall Library take-home machine — What instructions or beginner help are provided?"">Memorial Hall Library take-home machine</a></h3><p class=""area"">Andover, Massachusetts</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>The kit includes a manual and quick-start instructions; the item page links model-specific videos. It does not verify a staff-led lesson.</p>
+          <p class=""source""><a href=""https://mhl.org/library-of-things/sewing-machine"">Memorial Hall sewing-machine loan</a></p>
+        </li>
+        <li data-operator=""clarington"" data-fit=""listed"" id=""answer--beginner-help--clarington"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--beginner-help--clarington"" aria-label=""Clarington Library, Museums &amp; Archives take-home kit — What instructions or beginner help are provided?"">Clarington Library, Museums &amp; Archives take-home kit</a></h3><p class=""area"">Clarington, Ontario</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>An instruction manual is included. The item page does not specify an orientation requirement or promise staff instruction; ask before relying on either.</p>
+          <p class=""source""><a href=""https://www.cplma.ca/catalogue-collections/library-of-things/sewing-machines/"">Clarington sewing-machine kit</a></p>
+        </li>
+        <li data-operator=""johnson-county"" data-fit=""listed"" id=""answer--beginner-help--johnson-county"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--beginner-help--johnson-county"" aria-label=""Johnson County Library MakerSpace sewing station — What instructions or beginner help are provided?"">Johnson County Library MakerSpace sewing station</a></h3><p class=""area"">Central Resource Library, Overland Park, Kansas</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>Beginners are welcome: staff can help with setup and correct use. The library recommends starting with the Janome machine and its tutorial.</p>
+          <p class=""source""><a href=""https://www.jocolibrary.org/makerspace/sewing/"">Johnson County MakerSpace sewing</a></p>
+        </li>
+        <li data-operator=""south-san-francisco"" data-fit=""listed"" id=""answer--beginner-help--south-san-francisco"" tabindex=""-1"">
+          <h3><a class=""answer-link"" href=""#answer--beginner-help--south-san-francisco"" aria-label=""South San Francisco Discovery Center standard machine — What instructions or beginner help are provided?"">South San Francisco Discovery Center standard machine</a></h3><p class=""area"">Main Library, South San Francisco, California</p>
+          <p><span class=""fit listed"">Listed by organizer</span></p>
+          <p>Staff can demonstrate threading, and the page links training resources. Do not treat an equipment reservation as enrollment in a sewing class.</p>
+          <p class=""source""><a href=""https://www.ssfca.gov/Departments/Library/Services/Discovery-Center/Sewing-Machines"">South San Francisco standard sewing machines</a></p>
+        </li>
+      </ul>
+      <p class=""return""><a href=""#items"">Choose another item</a></p>
+    </section>
+    <section id=""before-sewing"" class=""prep"" aria-labelledby=""before-sewing-title"" tabindex=""-1"">
+      <h2 id=""before-sewing-title"">Before collecting or booking</h2>
+      <p>Confirm your eligibility, the exact machine, project materials, assistance needed and the due time or session end.</p>
+      <ul class=""cards"" role=""list"">
+        <li>
+          <h3>Memorial Hall Library take-home machine</h3><p class=""area"">Andover, Massachusetts</p>
+          <dl>
+            <dt>Card access</dt><dd>The general card policy includes eligible Andover users and allows other Massachusetts residents to use their hometown card or apply for an MVLC card. Confirm that your card can borrow this machine. <span class=""source""><a href=""https://mhl.org/borrow/on-the-shelves/library-cards-and-borrowing-items"">Memorial Hall card eligibility</a></span></dd>
+            <dt>Before collection</dt><dd>Ask the Circulation Desk about pickup, holds, any machine-specific age or agreement conditions, and the complete kit. Those machine-specific access conditions were not verified. <span class=""source""><a href=""https://mhl.org/library-of-things/sewing-machine"">Memorial Hall sewing-machine loan</a></span></dd>
+          </dl>
+          <p><a href=""https://mhl.org/library-of-things/sewing-machine"">Memorial Hall sewing-machine loan</a></p>
+        </li>
+        <li>
+          <h3>Clarington Library, Museums &amp; Archives take-home kit</h3><p class=""area"">Clarington, Ontario</p>
+          <dl>
+            <dt>Physical borrowing card</dt><dd>An eCard alone covers online services; upgrade to a full card for physical items. Membership is free for people who live, work or attend school in Durham Region; non-residents pay an annual membership fee. <span class=""source""><a href=""https://www.cplma.ca/catalogue-collections/membership-and-borrowing/applying-for-a-library-card/"">Clarington physical cards and membership</a></span></dd>
+            <dt>Before collection</dt><dd>Bring identification showing your address when applying for a card. Confirm the kit&#39;s pickup and hold process, any sewing-specific access conditions, and responsibility for lost or damaged parts. <span class=""source""><a href=""https://www.cplma.ca/catalogue-collections/membership-and-borrowing/applying-for-a-library-card/"">Clarington physical cards and membership</a> · <a href=""https://www.cplma.ca/catalogue-collections/library-of-things/sewing-machines/"">Clarington sewing-machine kit</a></span></dd>
+          </dl>
+          <p><a href=""https://www.cplma.ca/catalogue-collections/library-of-things/sewing-machines/"">Clarington sewing-machine kit</a></p>
+        </li>
+        <li>
+          <h3>Johnson County Library MakerSpace sewing station</h3><p class=""area"">Central Resource Library, Overland Park, Kansas</p>
+          <dl>
+            <dt>Match the machine to the project</dt><dd>The library lists general-purpose Janome machines and a heavier-duty Sailrite. Ask staff which suits your material and confirm card or age requirements before booking. <span class=""source""><a href=""https://www.jocolibrary.org/makerspace/sewing/"">Johnson County MakerSpace sewing</a></span></dd>
+            <dt>Session scope</dt><dd>This comparison covers the sewing stations at the Central Resource MakerSpace. Its equipment page does not establish take-home checkout or a formal sewing course. <span class=""source""><a href=""https://www.jocolibrary.org/makerspace/sewing/"">Johnson County MakerSpace sewing</a></span></dd>
+          </dl>
+          <p><a href=""https://www.jocolibrary.org/makerspace/sewing/"">Johnson County MakerSpace sewing</a></p>
+        </li>
+        <li>
+          <h3>South San Francisco Discovery Center standard machine</h3><p class=""area"">Main Library, South San Francisco, California</p>
+          <dl>
+            <dt>ID and age</dt><dd>A library card is not required: staff can retain your ID until the equipment is returned. Users aged 13 or older may use the standard machines; younger children need a parent or guardian over 18. <span class=""source""><a href=""https://www.ssfca.gov/files/assets/public/v/1/library/documents/services/ssfpl-sewing-machine-faqs-public.pdf"">South San Francisco sewing FAQ (January 31, 2025)</a></span></dd>
+            <dt>Book the correct equipment</dt><dd>This guide covers standard sewing machines. The serger and embroidery machine have separate appointment arrangements; do not apply standard-machine booking rules to them. <span class=""source""><a href=""https://www.ssfca.gov/Departments/Library/Services/Discovery-Center/Sewing-Machines"">South San Francisco standard sewing machines</a></span></dd>
+          </dl>
+          <p><a href=""https://www.ssfca.gov/Departments/Library/Services/Discovery-Center/Sewing-Machines"">South San Francisco standard sewing machines</a></p>
+        </li>
+      </ul>
+    </section>
+    <!-- LIBRARY-SEWING-MACHINE-ACCESS:END -->
+    <section class=""comparison"" aria-labelledby=""next-step-title"">
+      <h2 id=""next-step-title"">Before you go</h2>
+      <p>Tell staff what you want to sew and whether you need to work at home. Ask about current availability, eligible cards or ID, any orientation or waiver, and pickup or return instructions. Check that the machine suits your material, and allow time to gather the complete kit or clean the workstation.</p>
+      <p><a href=""https://atlasprimelabs.github.io/public-labs/library-sewing-machine-access/comparison.csv"" download>Download the 20 question and program rows (CSV)</a>.</p>
+      <p><a href=""https://atlasprimelabs.github.io/public-labs/guide-finder/"">Find another community resource guide</a>.</p>
     </section>"
