@@ -5,7 +5,7 @@ import { comparisonRecords, serializeCsv } from './organizer-comparison.mjs';
 import { comparisonGuides } from './review-comparisons.mjs';
 
 const working = new URL('../', import.meta.url);
-const live = new URL('https://itsmeb-lab.github.io/wilke-public-labs/');
+const live = new URL('https://atlasprimelabs.github.io/public-labs/');
 const folder = 'comparison-data/';
 const homepage = new URL(folder, live).href;
 const htmlPath = folder + 'index.html';
@@ -61,10 +61,10 @@ export function projectDataset(html, dataset) {
   const meta = {
     '@context': 'https://schema.org',
     '@type': 'Dataset',
-    name: 'Wilke Public Labs Community Guide Comparison Data',
+    name: 'Atlas Prime Labs Community Guide Comparison Data',
     description: 'A source-linked dataset of program rules by task, operator, jurisdiction and review date. Includes explicit restrictions and unresolved answers.',
     url: homepage,
-    creator: { '@type': 'Organization', name: 'Wilke Public Labs', url: live.href },
+    creator: { '@type': 'Organization', name: 'Atlas Prime Labs', url: live.href },
     dateModified: summary.latest_review_date,
     variableMeasured: ['Named program', 'Task', 'Policy status', 'Policy source', 'Source review date'],
     distribution: [[csvPath, 'text/csv'], [jsonPath, 'application/json']].map(([path, encodingFormat]) => ({

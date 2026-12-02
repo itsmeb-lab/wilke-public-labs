@@ -35,6 +35,7 @@ const regionNames = Object.freeze({
   'us-ga': 'United States · Georgia',
   'us-il': 'United States · Illinois',
   'us-in': 'United States · Indiana',
+  'us-ks': 'United States · Kansas',
   'us-ma': 'United States · Massachusetts',
   'us-md': 'United States · Maryland',
   'us-mi': 'United States · Michigan',
@@ -48,8 +49,16 @@ const regionNames = Object.freeze({
 });
 
 const taskAliases = {
+  'library-sewing-machine-access': {
+    'take-home': ['borrow sewing machine take home checkout library mend clothes'],
+    'reserve-ahead': ['reserve book sewing machine library appointment hold before visit'],
+    'duration-and-return': ['sewing machine loan time return due duration hours week days library'],
+    'project-materials': ['sewing machine fabric thread material supplies bring library project'],
+    'beginner-help': ['sewing machine beginner instructions manual training orientation help learn library'],
+  },
+
   "library-hotspot-lending":{"minor-with-guardian":["borrow wifi wi-fi hotspot internet teenager child parent guardian library age","pedir prestado punto wifi biblioteca adolescente menor tutor 14 17"],"hold-hotspot":["reserve wifi wi-fi hotspot mobile internet library hold availability","reservar reserva punto wifi biblioteca internet"],"keep-six-weeks":["borrow wifi hotspot internet six weeks long loan due date","conservar préstamo punto wifi biblioteca seis semanas plazo"],"same-item-renewal":["renew extend wifi hotspot loan internet library","renovar renovación préstamo punto wifi biblioteca internet"],"other-branch":["return wifi hotspot different another library branch kit","devolver devolución punto wifi biblioteca otra sucursal"]},
-  "pet-food-donation-rules": {"open-dry": ["donate opened open bag dry pet dog cat food original packaging"], "sealed-dry": ["donate unopened sealed dry kibble dog cat pet food"], "sealed-canned": ["donate unopened canned wet dog cat pet food cans"], "past-date": ["donate expired pet food expiration date dog cat"], "repackaged": ["donate repackaged pet food container transferred missing original bag"]},
+  "pet-food-donation-rules": {"open-dry": ["donate opened open bag dry pet dog cat food original packaging", "donar donación comida alimento alimentos mascotas perros gatos bolsa abierta abierto seco seca original envase empaque"], "sealed-dry": ["donate unopened sealed dry kibble dog cat pet food", "donar donación comida alimento alimentos mascotas perros gatos bolsa cerrada sellada sin abrir seco seca"], "sealed-canned": ["donate unopened canned wet dog cat pet food cans", "donar donación comida alimento alimentos mascotas perros gatos latas lata enlatada enlatado húmeda húmedo sellada sellado cerrada cerrado sin abrir"], "past-date": ["donate expired pet food expiration date dog cat", "donar donación comida alimento alimentos mascotas perros gatos caducada caducado vencida vencido fecha vencimiento caducidad"], "repackaged": ["donate repackaged pet food container transferred missing original bag", "donar donación comida alimento alimentos mascotas perros gatos seco seca reenvasada reenvasado trasvasada trasvasado cambiado cambiada envase bolsa original fuera retirada retirado sin"]},
 
   'home-energy-tool-lending': {
     'power-meter': ['borrow check out plug-in electricity meter kill a watt energy monitor appliance watts library'],
@@ -171,7 +180,7 @@ export function compile() {
   const regionIds = new Set();
   const guides = comparisonGuides.map(({ slug }) => {
     const info = JSON.parse(read(slug + '/catalog.json'));
-    const title = read(slug + '/index.html').match(/<title>([^<>]+)<\/title>/)?.[1].replace(/ \| Wilke Public Labs$/, '');
+    const title = read(slug + '/index.html').match(/<title>([^<>]+)<\/title>/)?.[1].replace(/ \| Atlas Prime Labs$/, '');
     const aliases = taskAliases[slug];
     if (!title || !aliases || Object.keys(aliases).length !== info.tasks.length) throw new Error('Review search metadata for ' + slug);
     const rules = new Map(info.rules.map((row) => [row.task + ':' + row.operator, row.fit]));

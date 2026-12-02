@@ -43,3 +43,7 @@ Refresh the combined data with `node scripts/update-comparison-data.mjs --write`
 ### Spanish hotspot projection
 
 The existing English hotspot catalog is the sole policy inventory. After a source change, review the Spanish dictionary and update its source blob identity, regenerate with `node scripts/update-library-hotspot-es.mjs --write`, and check both language views, reciprocal language links and finder routes before release. No extra records are counted in the combined dataset.
+
+### Spanish pet-food donation projection
+
+The Spanish pet-food guide uses the existing `pet-food-donation-rules/catalog.json` records. Review every affected dictionary entry, update its source blob identity, and run `node scripts/update-pet-food-es.mjs --write`. Source-change review includes the Spanish page and download without adding another comparison inventory. Check the static notices outside the generated block as well: City of Charlotte source unavailability and the separate Humane Society of Charlotte assistance pause can change independently of donation rules. Preserve each source's actual review date and unresolved answers until the source supports a correction. Recheck reciprocal language links, Spanish finder links and the CSV before release.

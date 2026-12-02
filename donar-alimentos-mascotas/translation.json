@@ -1,0 +1,103 @@
+{
+  "sourceBlob": "1f8d76fddc247dfb483a4a9ec1ca455c065c91d9",
+  "sources": {
+    "wisconsin-humane-guide": "Wisconsin Humane Society · artículos aceptados para el cuidado de animales",
+    "humane-charlotte-guide": "Humane Society of Charlotte · reglas para donar al banco de alimentos para mascotas",
+    "charlotte-animal-care-guide": "Charlotte Animal Care & Control · página de donaciones no disponible para la revisión del 1 de diciembre; revisión anterior del 26 de noviembre",
+    "montgomery-humane-guide": "Montgomery County Humane Society · condiciones de la despensa de alimentos para mascotas",
+    "toronto-humane-guide": "Toronto Humane Society · reglas para donaciones de productos",
+    "wisconsin-humane-pantry": "Wisconsin Humane Society · despensa de alimentos para mascotas: donaciones y recepción de ayuda",
+    "humane-charlotte-assistance": "Humane Society of Charlotte · requisitos de ayuda y aviso de pausa para nuevas solicitudes"
+  },
+  "tasks": {
+    "open-dry": "Donar una bolsa abierta de alimento seco en su envase original",
+    "sealed-dry": "Donar una bolsa de alimento seco para perros o gatos sellada de fábrica",
+    "sealed-canned": "Donar latas sin abrir de alimento para perros o gatos",
+    "past-date": "Donar alimento para mascotas después de su fecha de vencimiento",
+    "repackaged": "Donar alimento seco retirado de su bolsa original"
+  },
+  "operators": {
+    "wisconsin-humane": {
+      "name": "Wisconsin Humane Society · donaciones para el cuidado de animales",
+      "area": "Wisconsin, Estados Unidos",
+      "prep": [
+        [
+          "Dónde donar",
+          "Consulte la sede concreta y su horario actual. La despensa acepta donaciones entregadas en los refugios de WHS durante el horario de atención."
+        ],
+        [
+          "Recibir alimentos es un trámite distinto",
+          "Las existencias de la despensa dependen de las donaciones; el programa publicado no garantiza disponibilidad. Consulte con la sede elegida antes de viajar."
+        ]
+      ]
+    },
+    "humane-charlotte": {
+      "name": "Humane Society of Charlotte · banco de alimentos para mascotas",
+      "area": "Charlotte, Carolina del Norte, Estados Unidos",
+      "prep": [
+        [
+          "Donar alimentos",
+          "Conserve el alimento seco en su envase original. Confirme la entrada actual para donaciones; las donaciones grandes requieren programar la entrega."
+        ],
+        [
+          "Solicitar ayuda",
+          "La página de ayuda revisada el 1 de diciembre indica que las solicitudes de nuevos usuarios están en pausa. El programa atiende a mascotas cuyos dueños residen en el condado de Mecklenburg y exige citas para retirar alimentos. Vuelva a consultar el aviso: donar no demuestra que se cumplan los requisitos ni que haya alimentos disponibles."
+        ]
+      ]
+    },
+    "charlotte-animal-care": {
+      "name": "Charlotte Animal Care & Control · reglas actuales de donación sin confirmar",
+      "area": "Charlotte, Carolina del Norte, Estados Unidos",
+      "prep": [
+        [
+          "Política actual sin verificar",
+          "No fue posible consultar la fuente el 1 de diciembre. Las reglas anteriores no se presentan como vigentes. Consulte directamente la página de donaciones de la Ciudad antes de llevar alimentos; no la sustituya por las reglas de Humane Society of Charlotte, que es otra entidad."
+        ]
+      ]
+    },
+    "montgomery-humane": {
+      "name": "Montgomery County Humane Society · despensa de alimentos para mascotas",
+      "area": "Condado de Montgomery, Maryland, Estados Unidos",
+      "prep": [
+        [
+          "Condiciones de donación",
+          "Solo alimento para perros o gatos sin abrir, sin vencer y que no requiera receta veterinaria; se prefieren bolsas pequeñas de alimento seco. Consulte las instrucciones actuales para entregar donaciones."
+        ],
+        [
+          "Recibir alimentos es un trámite distinto",
+          "La despensa advierte que las existencias pueden agotarse. Su horario de distribución es distinto del horario para entregar donaciones; consulte directamente los horarios actuales y los requisitos para recibir ayuda."
+        ]
+      ]
+    },
+    "toronto-humane": {
+      "name": "Toronto Humane Society · donaciones de alimentos",
+      "area": "Toronto, Ontario, Canadá",
+      "prep": [
+        [
+          "Dónde donar",
+          "La guía indica 11 River Street durante el horario de atención. Consulte los horarios y las necesidades actuales antes de viajar. Que se acepte una donación no significa que se cumplan los requisitos de un programa de ayuda comunitaria."
+        ]
+      ]
+    }
+  },
+  "rules": {
+    "wisconsin-humane:open-dry": "La lista de productos solicitados para el cuidado de animales exige bolsas sin abrir de alimento seco para gatos y perros.",
+    "wisconsin-humane:sealed-dry": "La lista de productos aceptados incluye alimento seco sin abrir para gatos y perros.",
+    "wisconsin-humane:sealed-canned": "El alimento enlatado para perros y gatos figura entre los productos aceptados para el cuidado de animales.",
+    "wisconsin-humane:past-date": "La organización excluye expresamente el alimento para mascotas vencido.",
+    "humane-charlotte:open-dry": "El banco de alimentos acepta alimento seco para mascotas en bolsas abiertas, siempre que conserve su envase original.",
+    "humane-charlotte:sealed-dry": "Se incluye alimento seco para perros y gatos en su envase original.",
+    "humane-charlotte:sealed-canned": "Se incluye alimento húmedo para perros y gatos. Conserve el envase original y consulte las instrucciones actuales para donar.",
+    "humane-charlotte:repackaged": "El banco de alimentos exige el envase original para poder verificar el producto.",
+    "montgomery-humane:open-dry": "La despensa exige donaciones sin abrir.",
+    "montgomery-humane:sealed-dry": "Se incluye alimento seco para perros y gatos sin abrir, sin vencer y que no requiera receta veterinaria.",
+    "montgomery-humane:sealed-canned": "La despensa incluye alimento enlatado para perros y gatos sin abrir, sin vencer y que no requiera receta veterinaria.",
+    "montgomery-humane:past-date": "La despensa excluye los alimentos vencidos.",
+    "montgomery-humane:repackaged": "La despensa exige alimentos sin abrir.",
+    "toronto-humane:open-dry": "Toronto Humane Society excluye los envases abiertos de alimento para mascotas.",
+    "toronto-humane:sealed-dry": "La página de donaciones de productos incluye alimento seco sin abrir para perros y gatos.",
+    "toronto-humane:sealed-canned": "La guía incluye alimento enlatado sin abrir para perros y gatos.",
+    "toronto-humane:repackaged": "La organización excluye los recipientes y las bolsas abiertos de alimento para mascotas.",
+    "wisconsin-humane:repackaged": "El alimento seco retirado de su bolsa original no cumple el requisito de que la bolsa esté sin abrir."
+  }
+}

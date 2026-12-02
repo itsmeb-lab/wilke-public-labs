@@ -11,11 +11,24 @@
       "This guide compares five named lending routes in Greenfield, York County, Los Angeles and Toronto. It describes published policies, not live stock or guaranteed coverage. Confirm eligibility and availability with the named library."
     ],
     "notes": [
-      { "text": "Availability: these are published lending rules, not live inventory. Toronto's page reviewed December 1, 2026 reports no units remaining in the current cycle and points to Winter 2027. Check the library before traveling.", "source": "https://tpl.ca/using-the-library/computer-services/wifi-hotspots/" },
-      { "text": "LAPL's hotspot listing and linked mobile-device agreement differ in scope. Ask staff to confirm the standalone hotspot's age, loan and return conditions; do not apply computer-bundle or kiosk rules automatically.", "source": "https://www.lapl.org/tech2go" },
-      { "text": "The linked LAPL agreement contains separate computer-bundle conditions. Ask which terms govern the item you plan to borrow.", "source": "https://www.lapl.org/sites/default/files/media/document/2026-07/tech2go-mobile-device-usage-agreement-revised.pdf" }
+      {
+        "text": "Availability: these are published lending rules, not live inventory. Toronto's page reviewed December 1, 2026 reports no units remaining in the current cycle and points to Winter 2027. Check the library before traveling.",
+        "source": "https://tpl.ca/using-the-library/computer-services/wifi-hotspots/"
+      },
+      {
+        "text": "LAPL's hotspot listing and linked mobile-device agreement differ in scope. Ask staff to confirm the standalone hotspot's age, loan and return conditions; do not apply computer-bundle or kiosk rules automatically.",
+        "source": "https://www.lapl.org/tech2go"
+      },
+      {
+        "text": "The linked LAPL agreement contains separate computer-bundle conditions. Ask which terms govern the item you plan to borrow.",
+        "source": "https://www.lapl.org/sites/default/files/media/document/2026-07/tech2go-mobile-device-usage-agreement-revised.pdf"
+      }
     ],
-    "copy": { "prepAnchor": "before-checkout", "prepHeading": "Before checkout", "prepLead": "Confirm the exact kit, eligibility, service coverage, availability and due date with the lending library." },
+    "copy": {
+      "prepAnchor": "before-checkout",
+      "prepHeading": "Before checkout",
+      "prepLead": "Confirm the exact kit, eligibility, service coverage, availability and due date with the lending library."
+    },
     "followup": "Name the exact hotspot or bundle when you ask. Confirm the card and age requirements, loan length, pickup process, due date and return branch. A published policy does not mean a unit is available or that service will reach your location.",
     "uniqueValue": "One source-linked comparison distinguishes five named lending routes, conflicting standalone-versus-bundle terms, exhausted lending cycles and explicitly unresolved answers."
   },
@@ -31,11 +44,54 @@
       "This guide compares donating food, not eligibility to receive aid. Four organizations' donation sources were reviewed December 1, 2026. Charlotte Animal Care & Control could not be rechecked; all five of its answers remain unconfirmed."
     ],
     "notes": [
-      { "text": "Charlotte Animal Care & Control's donation page could not be rechecked on December 1. Do not rely on its older recorded instructions; confirm the current policy directly before traveling.", "source": "https://www.charlottenc.gov/Animal-Care-and-Control/Donate" },
-      { "text": "Humane Society of Charlotte donation rules and assistance rules are different. Its assistance page reports a pause on new aid clients while describing donation options. A listed donation does not establish an appointment or eligibility to receive food.", "source": "https://humanesocietyofcharlotte.org/retention/pet-food-bank/" }
+      {
+        "text": "Charlotte Animal Care & Control's donation page could not be rechecked on December 1. Do not rely on its older recorded instructions; confirm the current policy directly before traveling.",
+        "source": "https://www.charlottenc.gov/Animal-Care-and-Control/Donate"
+      },
+      {
+        "text": "Humane Society of Charlotte donation rules and assistance rules are different. Its assistance page reports a pause on new aid clients while describing donation options. A listed donation does not establish an appointment or eligibility to receive food.",
+        "source": "https://humanesocietyofcharlotte.org/retention/pet-food-bank/"
+      }
     ],
-    "copy": { "prepAnchor": "before-driving", "prepHeading": "Before driving", "prepLead": "Confirm the exact organization, packaging, date restrictions and current donation drop-off instructions." },
+    "copy": {
+      "prepAnchor": "before-driving",
+      "prepHeading": "Before driving",
+      "prepLead": "Confirm the exact organization, packaging, date restrictions and current donation drop-off instructions."
+    },
     "followup": "Tell the organization the food type, whether the package is open, whether it remains in its original packaging and the printed expiration date. Ask where and when donations are currently accepted. Do not leave food outside a closed facility without its instructions.",
     "uniqueValue": "One source-linked comparison separates opened-food allowances from sealed-package requirements across named organizations, keeps a failed source recheck unconfirmed, and distinguishes donating from receiving aid."
+  },
+  {
+    "slug": "library-sewing-machine-access",
+    "marker": "LIBRARY-SEWING-MACHINE-ACCESS",
+    "catalog": "../library-sewing-machine-access/catalog.json",
+    "title": "Borrow or Use a Library Sewing Machine",
+    "heading": "Borrow a sewing machine or use one at the library?",
+    "description": "Compare take-home sewing-machine loans and on-site library sessions in four named U.S. and Canadian programs. Check time limits, booking, supplies and beginner help.",
+    "intro": [
+      "A small repair does not always require buying a sewing machine. Some libraries lend a kit for days or weeks; others offer a workstation for a few hours.",
+      "This guide compares four named programs in Massachusetts, Ontario, Kansas and California. It covers published access rules, not live stock or open appointment slots. Eligibility is local: check the preparation notes and the library's current instructions before traveling."
+    ],
+    "notes": [
+      {
+        "text": "Memorial Hall's general card policy is available, but its linked Library of Things agreement could not be retrieved during this review. Confirm machine-specific age, agreement and pickup conditions. Its exact hold procedure remains unconfirmed here.",
+        "source": "https://mhl.org/library-of-things"
+      },
+      {
+        "text": "Clarington physical borrowing requires a full card. An eCard alone is insufficient, and non-residents may need paid membership. The sewing kit's replacement charge is not a rental price. Its exact machine-hold process remains unconfirmed here.",
+        "source": "https://www.cplma.ca/catalogue-collections/membership-and-borrowing/applying-for-a-library-card/"
+      },
+      {
+        "text": "South San Francisco's standard sewing machines use a different booking route from its serger and embroidery machine. This comparison is for ongoing equipment access, not the separate Mending Hour or another class.",
+        "source": "https://www.ssfca.gov/Departments/Library/Services/Discovery-Center/Sewing-Machines"
+      }
+    ],
+    "copy": {
+      "prepAnchor": "before-sewing",
+      "prepHeading": "Before collecting or booking",
+      "prepLead": "Confirm your eligibility, the exact machine, project materials, assistance needed and the due time or session end."
+    },
+    "followup": "Tell staff what you want to sew and whether you need to work at home. Ask about current availability, eligible cards or ID, any orientation or waiver, and pickup or return instructions. Check that the machine suits your material, and allow time to gather the complete kit or clean the workstation.",
+    "uniqueValue": "A compact comparison separates multi-day take-home loans from hourly library workstations, distinguishes a weekly reservation allowance from a per-session limit, explains card and supply constraints, and retains two unverified machine-hold procedures as unknown."
   }
 ]

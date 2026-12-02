@@ -1,0 +1,288 @@
+{
+  "checkedOn": "2026-12-01",
+  "sources": {
+    "mhl-machine": {
+      "label": "Memorial Hall sewing-machine loan",
+      "url": "https://mhl.org/library-of-things/sewing-machine",
+      "checkedOn": "2026-12-01"
+    },
+    "mhl-cards": {
+      "label": "Memorial Hall card eligibility",
+      "url": "https://mhl.org/borrow/on-the-shelves/library-cards-and-borrowing-items",
+      "checkedOn": "2026-12-01"
+    },
+    "clarington-machine": {
+      "label": "Clarington sewing-machine kit",
+      "url": "https://www.cplma.ca/catalogue-collections/library-of-things/sewing-machines/",
+      "checkedOn": "2026-12-01"
+    },
+    "clarington-cards": {
+      "label": "Clarington physical cards and membership",
+      "url": "https://www.cplma.ca/catalogue-collections/membership-and-borrowing/applying-for-a-library-card/",
+      "checkedOn": "2026-12-01"
+    },
+    "johnson-sewing": {
+      "label": "Johnson County MakerSpace sewing",
+      "url": "https://www.jocolibrary.org/makerspace/sewing/",
+      "checkedOn": "2026-12-01"
+    },
+    "ssf-machines": {
+      "label": "South San Francisco standard sewing machines",
+      "url": "https://www.ssfca.gov/Departments/Library/Services/Discovery-Center/Sewing-Machines",
+      "checkedOn": "2026-12-01"
+    },
+    "ssf-faq": {
+      "label": "South San Francisco sewing FAQ (January 31, 2025)",
+      "url": "https://www.ssfca.gov/files/assets/public/v/1/library/documents/services/ssfpl-sewing-machine-faqs-public.pdf",
+      "checkedOn": "2026-12-01"
+    }
+  },
+  "operators": [
+    {
+      "id": "memorial-hall",
+      "name": "Memorial Hall Library take-home machine",
+      "area": "Andover, Massachusetts",
+      "country": "US",
+      "jurisdiction": "us-ma",
+      "visitSource": "mhl-machine",
+      "sourceIds": [
+        "mhl-machine",
+        "mhl-cards"
+      ],
+      "prep": [
+        {
+          "label": "Card access",
+          "text": "The general card policy includes eligible Andover users and allows other Massachusetts residents to use their hometown card or apply for an MVLC card. Confirm that your card can borrow this machine.",
+          "source": "mhl-cards"
+        },
+        {
+          "label": "Before collection",
+          "text": "Ask the Circulation Desk about pickup, holds, any machine-specific age or agreement conditions, and the complete kit. Those machine-specific access conditions were not verified.",
+          "source": "mhl-machine"
+        }
+      ]
+    },
+    {
+      "id": "clarington",
+      "name": "Clarington Library, Museums & Archives take-home kit",
+      "area": "Clarington, Ontario",
+      "country": "CA",
+      "jurisdiction": "ca-on",
+      "visitSource": "clarington-machine",
+      "sourceIds": [
+        "clarington-machine",
+        "clarington-cards"
+      ],
+      "prep": [
+        {
+          "label": "Physical borrowing card",
+          "text": "An eCard alone covers online services; upgrade to a full card for physical items. Membership is free for people who live, work or attend school in Durham Region; non-residents pay an annual membership fee.",
+          "source": "clarington-cards"
+        },
+        {
+          "label": "Before collection",
+          "text": "Bring identification showing your address when applying for a card. Confirm the kit's pickup and hold process, any sewing-specific access conditions, and responsibility for lost or damaged parts.",
+          "source": "clarington-cards",
+          "extraSource": "clarington-machine"
+        }
+      ]
+    },
+    {
+      "id": "johnson-county",
+      "name": "Johnson County Library MakerSpace sewing station",
+      "area": "Central Resource Library, Overland Park, Kansas",
+      "country": "US",
+      "jurisdiction": "us-ks",
+      "visitSource": "johnson-sewing",
+      "sourceIds": [
+        "johnson-sewing"
+      ],
+      "prep": [
+        {
+          "label": "Match the machine to the project",
+          "text": "The library lists general-purpose Janome machines and a heavier-duty Sailrite. Ask staff which suits your material and confirm card or age requirements before booking.",
+          "source": "johnson-sewing"
+        },
+        {
+          "label": "Session scope",
+          "text": "This comparison covers the sewing stations at the Central Resource MakerSpace. Its equipment page does not establish take-home checkout or a formal sewing course.",
+          "source": "johnson-sewing"
+        }
+      ]
+    },
+    {
+      "id": "south-san-francisco",
+      "name": "South San Francisco Discovery Center standard machine",
+      "area": "Main Library, South San Francisco, California",
+      "country": "US",
+      "jurisdiction": "us-ca",
+      "visitSource": "ssf-machines",
+      "sourceIds": [
+        "ssf-machines",
+        "ssf-faq"
+      ],
+      "prep": [
+        {
+          "label": "ID and age",
+          "text": "A library card is not required: staff can retain your ID until the equipment is returned. Users aged 13 or older may use the standard machines; younger children need a parent or guardian over 18.",
+          "source": "ssf-faq"
+        },
+        {
+          "label": "Book the correct equipment",
+          "text": "This guide covers standard sewing machines. The serger and embroidery machine have separate appointment arrangements; do not apply standard-machine booking rules to them.",
+          "source": "ssf-machines"
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "take-home",
+      "label": "Can I take a sewing machine home?"
+    },
+    {
+      "id": "reserve-ahead",
+      "label": "Can I arrange use before visiting?"
+    },
+    {
+      "id": "duration-and-return",
+      "label": "How long can I use it, and where does it go back?"
+    },
+    {
+      "id": "project-materials",
+      "label": "What materials should I bring?"
+    },
+    {
+      "id": "beginner-help",
+      "label": "What instructions or beginner help are provided?"
+    }
+  ],
+  "rules": [
+    {
+      "operator": "memorial-hall",
+      "task": "take-home",
+      "fit": "listed",
+      "text": "The library lends a Brother sewing-machine kit for use away from the library.",
+      "source": "mhl-machine"
+    },
+    {
+      "operator": "clarington",
+      "task": "take-home",
+      "fit": "listed",
+      "text": "The Singer sewing-machine kit is a circulating Library of Things loan.",
+      "source": "clarington-machine"
+    },
+    {
+      "operator": "johnson-county",
+      "task": "take-home",
+      "fit": "excluded",
+      "text": "This entry covers the sewing station used at the Central Resource MakerSpace, not a take-home machine loan.",
+      "source": "johnson-sewing"
+    },
+    {
+      "operator": "south-san-francisco",
+      "task": "take-home",
+      "fit": "excluded",
+      "text": "These machines stay in the Discovery Center; the FAQ excludes taking one home.",
+      "source": "ssf-faq"
+    },
+    {
+      "operator": "johnson-county",
+      "task": "reserve-ahead",
+      "fit": "listed",
+      "text": "Use the equipment reservation route. Unreserved equipment can be booked the same day; a listing does not mean a slot is open.",
+      "source": "johnson-sewing"
+    },
+    {
+      "operator": "south-san-francisco",
+      "task": "reserve-ahead",
+      "fit": "listed",
+      "text": "Booking is optional. Reserve up to 30 days ahead; online bookings need at least 24 hours' notice. Contact staff for shorter-notice requests. An online CivicRec account requires age 18 or a parent/guardian account.",
+      "source": "ssf-faq"
+    },
+    {
+      "operator": "memorial-hall",
+      "task": "duration-and-return",
+      "fit": "listed",
+      "text": "The first loan lasts three weeks. Up to two renewals are allowed if no one is waiting. Return the kit to Memorial Hall's Circulation Desk.",
+      "source": "mhl-machine"
+    },
+    {
+      "operator": "clarington",
+      "task": "duration-and-return",
+      "fit": "listed",
+      "text": "The kit's loan lasts seven days. Hand it to the service desk at any CLMA library location.",
+      "source": "clarington-machine"
+    },
+    {
+      "operator": "johnson-county",
+      "task": "duration-and-return",
+      "fit": "listed",
+      "text": "Reservations are limited to four hours per week, with only one piece of equipment reserved. This is an on-site session, not an overnight checkout.",
+      "source": "johnson-sewing"
+    },
+    {
+      "operator": "south-san-francisco",
+      "task": "duration-and-return",
+      "fit": "listed",
+      "text": "Each reservation is at most four hours. Ask staff about extra time only if the machine remains available, and confirm repeat-booking limits. Return equipment to staff after use.",
+      "source": "ssf-faq"
+    },
+    {
+      "operator": "memorial-hall",
+      "task": "project-materials",
+      "fit": "listed",
+      "text": "Prepare your own project fabric and supplies, plus a table near an electrical outlet. The kit includes accessories and a foot controller.",
+      "source": "mhl-machine"
+    },
+    {
+      "operator": "clarington",
+      "task": "project-materials",
+      "fit": "listed",
+      "text": "Provide your own project supplies. The kit includes the machine, selected attachments, bobbins, power cord and carrying case.",
+      "source": "clarington-machine"
+    },
+    {
+      "operator": "johnson-county",
+      "task": "project-materials",
+      "fit": "listed",
+      "text": "Bring your fabric and project materials, including matching thread if needed. The library provides neutral thread, sewing tools and an iron.",
+      "source": "johnson-sewing"
+    },
+    {
+      "operator": "south-san-francisco",
+      "task": "project-materials",
+      "fit": "listed",
+      "text": "Bring project supplies. The library lists cutting and ironing tools, with thread, needles and fabric offered only while supplies last.",
+      "source": "ssf-machines"
+    },
+    {
+      "operator": "memorial-hall",
+      "task": "beginner-help",
+      "fit": "listed",
+      "text": "The kit includes a manual and quick-start instructions; the item page links model-specific videos. It does not verify a staff-led lesson.",
+      "source": "mhl-machine"
+    },
+    {
+      "operator": "clarington",
+      "task": "beginner-help",
+      "fit": "listed",
+      "text": "An instruction manual is included. The item page does not specify an orientation requirement or promise staff instruction; ask before relying on either.",
+      "source": "clarington-machine"
+    },
+    {
+      "operator": "johnson-county",
+      "task": "beginner-help",
+      "fit": "listed",
+      "text": "Beginners are welcome: staff can help with setup and correct use. The library recommends starting with the Janome machine and its tutorial.",
+      "source": "johnson-sewing"
+    },
+    {
+      "operator": "south-san-francisco",
+      "task": "beginner-help",
+      "fit": "listed",
+      "text": "Staff can demonstrate threading, and the page links training resources. Do not treat an equipment reservation as enrollment in a sewing class.",
+      "source": "ssf-machines"
+    }
+  ]
+}

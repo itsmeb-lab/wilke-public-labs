@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { serializeCsv } from './organizer-comparison.mjs';
 import { comparisonGuides } from './review-comparisons.mjs';
 
-const site = 'https://itsmeb-lab.github.io/wilke-public-labs/';
+const site = 'https://atlasprimelabs.github.io/public-labs/';
 const root = new URL('../', import.meta.url);
 const output = new URL('wordpress-exchange/comparisons-draft.csv', root);
 const read = (path) => readFileSync(new URL(path, root), 'utf8');

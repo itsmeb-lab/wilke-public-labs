@@ -28,6 +28,29 @@ jobs:
       - name: Check actual browser layouts and no-script content
         shell: pwsh
         run: node scripts/browser-policy-check.mjs
+      - name: Verify diagnostic case, service order, and synthetic handoff
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $diagnosticQaRoot = Join-Path $env:RUNNER_TEMP 'wilke-diagnostic-${{ github.run_id }}-${{ github.run_attempt }}'
+          New-Item -ItemType Directory -Path $diagnosticQaRoot | Out-Null
+          node diagnostic-case-lab/verify-browser.mjs --out-dir (Join-Path $diagnosticQaRoot 'public-browser')
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $diagnosticReport = Join-Path $diagnosticQaRoot 'synthetic-report'
+          node diagnostic-case-lab/build-handoff.mjs --input diagnostic-case-lab/fixtures/synthetic-false-success.json --out-dir $diagnosticReport
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          node diagnostic-case-lab/build-handoff.mjs --verify (Join-Path $diagnosticReport 'report.html')
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          node diagnostic-case-lab/verify-handoff-browser.mjs --report (Join-Path $diagnosticReport 'report.html') --out-dir (Join-Path $diagnosticQaRoot 'private-browser')
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
       - name: Run Windows watchdog fixture
         shell: pwsh
         run: .\windows-process-recovery-watchdog\powershell\Test-ProcessWatchdog.ps1
+      - name: Retain synthetic diagnostic QA evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: diagnostic-synthetic-qa
+          path: ${{ runner.temp }}/wilke-diagnostic-${{ github.run_id }}-${{ github.run_attempt }}/
+          if-no-files-found: ignore
+          retention-days: 7

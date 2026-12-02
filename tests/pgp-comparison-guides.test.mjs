@@ -39,11 +39,12 @@ test('pet food guide keeps the unavailable source unconfirmed and separates aid 
 test('both new guides have discovery, canonical and download paths', () => {
   const index = read('index.html'), sitemap = read('sitemap.xml'), feed = read('guide-updates.xml');
   for (const slug of ['library-hotspot-lending', 'pet-food-donation-rules']) {
-    const canonical = 'https://itsmeb-lab.github.io/wilke-public-labs/' + slug + '/';
+    const canonical = 'https://atlasprimelabs.github.io/public-labs/' + slug + '/';
     const html = read(slug + '/index.html');
     assert.ok(index.includes('href="./' + slug + '/"'));
     assert.ok(sitemap.includes('<loc>' + canonical + '</loc>'));
-    assert.ok(feed.includes('<guid isPermaLink="true">' + canonical + '</guid>'));
+    assert.ok(feed.includes('<link>' + canonical + '</link>'));
+    assert.ok(feed.includes('<guid isPermaLink="false">https://itsmeb-lab.github.io/wilke-public-labs/' + slug + '/</guid>'));
     assert.ok(html.includes('rel="canonical" href="' + canonical + '"'));
     assert.ok(html.includes('href="./comparison.csv" download'));
     assert.doesNotMatch(html, /<form\b|<script\b/);
