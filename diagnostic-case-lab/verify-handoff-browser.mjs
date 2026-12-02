@@ -6,19 +6,16 @@ import { spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { access, mkdir, mkdtemp, readFile, rm, stat, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
-import { dirname, isAbsolute, join, relative, resolve, sep } from 'node:path';
+import { join } from 'node:path';
 import { setTimeout as pause } from 'node:timers/promises';
-import { fileURLToPath, pathToFileURL } from 'node:url';
+import { pathToFileURL } from 'node:url';
+import { resolvePrivateHandoffPath, verifyHandoffPackage } from './handoff-builder.mjs';
 
 const arg = name => { const i = process.argv.indexOf(name); return i < 0 ? null : process.argv[i + 1]; };
 const report = arg('--report');
 const root = arg('--out-dir');
 if (!report || !root) throw new Error('Usage: node verify-handoff-browser.mjs --report <private-report.html> --out-dir <private-receipt-root>');
-const htmlPath = resolve(report);
-const receiptRoot = resolve(root);
-const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const insideRepo = path => { const rel = relative(repoRoot, path); return !isAbsolute(rel) && rel !== '..' && !rel.startsWith('..' + sep); };
-if (insideRepo(htmlPath) || insideRepo(receiptRoot)) throw new Error('Private report and QA receipts must stay outside the public Git repository');
+const [htmlPath, receiptRoot] = await Promise.all([resolvePrivateHandoffPath(report), resolvePrivateHandoffPath(root)]);
 await mkdir(receiptRoot, { recursive: true });
 const outputDir = await mkdtemp(join(receiptRoot, 'atlas-l04-handoff-browser-'));
 const profile = await mkdtemp(join(tmpdir(), 'atlas-l04-private-browser-'));
@@ -115,13 +112,9 @@ async function checkViewport(width) {
 }
 
 try {
-  const html = await readFile(htmlPath);
-  const manifest = JSON.parse(await readFile(join(dirname(htmlPath), 'manifest.json'), 'utf8'));
-  assert.equal(sha256(html), manifest.reportHtmlSha256, 'must verify exact generated report hash');
-  assert.equal(manifest.deliveredToCustomer, false);
-  assert.equal(manifest.customerAcceptanceRecorded, false);
-  assert.equal(manifest.paymentVerified, false);
-  summary.reportSha256 = sha256(html);
+  const integrity = await verifyHandoffPackage(htmlPath);
+  summary.reportSha256 = integrity.reportSha256;
+  summary.checklistSha256 = integrity.checklistSha256;
   const chrome = await installedChrome();
   browserProcess = spawn(chrome, ['--headless=new', '--no-first-run', '--no-default-browser-check',
     '--disable-background-networking', '--disable-extensions', '--disable-sync',

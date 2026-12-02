@@ -57,19 +57,40 @@ for (const [file, slug, content] of pages) {
     it('uses existing local assets and an accessible contact section', () => {
       assert.equal([...html.matchAll(/id="diagnostic-title"/g)].length, 1);
       assert.match(html, /aria-labelledby="diagnostic-title"/);
-      const css = html.match(/<link rel="stylesheet" href="([^"]*lab-site\.css)">/)[1];
+      const css = html.match(/<link rel="stylesheet" href="([^"]*lab-site\.css)(?:\?v=\d{8}-\d+)?"\s*>/)[1];
       assert.ok(existsSync(path.resolve(root, path.dirname(file), css)));
       assert.ok(html.includes('rel="sitemap"'));
     });
   });
 }
 
+describe('lab index audience navigation', () => {
+  it('groups community resources separately from software demos and the diagnostic offer', () => {
+    const html = readFileSync(path.join(root, 'index.html'), 'utf8');
+    const guides = html.split('<section class="labs" id="community-guides"')[1].split('</section>')[0];
+    const demos = html.split('<section class="labs" id="software-demos"')[1];
+    for (const slug of ['published-policy-lab', 'repair-cafe-planner', 'shelter-linen-guide', 'milwaukee-bulky-items', 'food-scrap-drop-off', 'library-scanning', 'library-museum-passes', 'library-seed-borrowing', 'tool-library-borrowing', 'milwaukee-cleanout-floor-handoff', 'library-sensory-spaces', 'eyeglass-donation-rules', 'guide-finder', 'milwaukee-articulos-voluminosos', 'comparison-data', 'library-instrument-borrowing', 'used-bicycle-donations', 'library-memory-labs', 'household-document-shredding', 'library-state-park-passes', 'home-energy-tool-lending']) {
+      assert.ok(guides.includes('href="./' + slug + '/"'));
+    }
+    assert.ok(guides.includes('href="./published-policy-lab/#wood-chip-load"'));
+    assert.ok(guides.includes('href="./milwaukee-junk-removal/"'));
+    assert.ok(guides.includes('href="./estimate-change-calculator/"'));
+    assert.ok(guides.includes('href="./hardwood-finish-return/"'));
+    assert.doesNotMatch(guides, /data-diagnostic-link/);
+    assert.doesNotMatch(guides, /href="\.\/diagnostic-case-lab\//);
+    assert.ok(demos.includes('href="./automation-reliability-lab/"'));
+    assert.ok(demos.includes('href="./windows-process-recovery-watchdog/"'));
+    assert.ok(demos.includes('href="./diagnostic-case-lab/"'));
+    assert.match(demos, /data-diagnostic-link/);
+  });
+});
+
 describe('publication inventory', () => {
-  it('lists precisely the four proposed canonical URLs, without tracking parameters', () => {
+  it('lists the published canonical URLs without tracking parameters', () => {
     const xml = readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
     assert.match(xml, /xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9"/);
     const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-    assert.deepEqual(urls.sort(), pages.map(([, slug]) => origin + slug).sort());
+    assert.deepEqual(urls.sort(), [...pages.map(([, slug]) => origin + slug), origin + 'published-policy-lab/', origin + 'repair-cafe-planner/', origin + 'shelter-linen-guide/', origin + 'milwaukee-bulky-items/', origin + 'food-scrap-drop-off/', origin + 'library-scanning/', origin + 'library-museum-passes/', origin + 'library-seed-borrowing/', origin + 'tool-library-borrowing/', origin + 'milwaukee-cleanout-floor-handoff/', origin + 'milwaukee-junk-removal/', origin + 'estimate-change-calculator/', origin + 'hardwood-finish-return/', origin + 'library-sensory-spaces/', origin + 'eyeglass-donation-rules/', origin + 'guide-finder/', origin + 'milwaukee-articulos-voluminosos/', origin + 'comparison-data/', origin + 'library-instrument-borrowing/', origin + 'used-bicycle-donations/', origin + 'library-memory-labs/', origin + 'household-document-shredding/', origin + 'library-state-park-passes/', origin + 'home-energy-tool-lending/', origin + 'library-hotspot-lending/', origin + 'prestamo-wifi-bibliotecas/', origin + 'pet-food-donation-rules/'].sort());
     assert.doesNotMatch(xml, /utm_|localhost|\/admin|\/login/);
   });
   it('does not broaden the offer into Windows administration', () => {

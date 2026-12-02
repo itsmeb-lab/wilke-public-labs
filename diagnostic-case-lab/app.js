@@ -29,7 +29,7 @@ function show(fixture, rule) {
   }
   $("caseName").textContent = current.fixtureLabel;
   $("resultStatus").textContent = current.diagnosis.recordedFailure ? "FALSE SUCCESS" :
-    current.diagnosis.acceptedSaved ? "SAVED · NOT DELIVERED" : "NOT SAVED";
+    current.diagnosis.acceptedSaved ? "SAVED · DELIVERY UNVERIFIED" : "NOT SAVED";
   $("resultStatus").dataset.state = current.diagnosis.recordedFailure ? "bad" :
     current.diagnosis.acceptedSaved ? "good" : "neutral";
   $("transportValue").textContent = "HTTP " + current.transport.httpStatus;
@@ -37,7 +37,9 @@ function show(fixture, rule) {
   $("persistenceValue").textContent = current.persistence.savedRows + " row(s) · " + (current.persistence.reference ?? "no reference");
   $("uiValue").textContent = current.ui.message;
   $("finding").textContent = current.diagnosis.recordedFailure
-    ? "The UI claims Sent because HTTP succeeded, even though no record was saved."
+    ? current.diagnosis.acceptedSaved
+      ? "The save is verified, but the UI claims Sent without evidence of notification delivery."
+      : "The UI claims Sent because HTTP succeeded, even though no record was saved."
     : current.diagnosis.acceptedSaved
       ? "The save is verified in this fixture. Email delivery and owner acknowledgment remain untested."
       : "The UI declines to claim success because there is no verified saved record.";

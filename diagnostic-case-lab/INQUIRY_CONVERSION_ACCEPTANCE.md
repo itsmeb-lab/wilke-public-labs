@@ -2,6 +2,8 @@
 
 This is an **internal release/fulfillment acceptance contract**, not a customer example, checkout or a claim that an inquiry was received. It applies to the PR candidate at `diagnostic-case-lab/index.html` and the separately owned LIVE offer at https://wilkeservices.com/software-diagnostic. Do not edit that live site's source from this lane.
 
+**Historical source snapshot.** The result table and original owner handoff below are retained from PR #3 at `2bebfc653441846011ea8a8307929d569fb86df8`, against the public bundle identified below. They are archived observations, not a current live-site qualification. The December 2 integration does not rerun the live inquiry verifier or establish deployment, recipient delivery, or payment acceptance for later WilkeServiceCo changes.
+
 ## Reproducible test, safe boundary
 
 From the repository root on an authorized workstation with an already-installed Chrome/Edge:
@@ -12,7 +14,7 @@ The script creates a unique receipt directory and temporary isolated browser pro
 
 ## Release acceptance conditions
 
-| Gate | What qualifies | Current bounded result |
+| Gate | What qualifies | Archived bounded result |
 | --- | --- | --- |
 | Entry / attribution | Source-tagged public-lab link lands on the correct live `#scope-request` and retains approved query tags | PASS for the landing URL |
 | Fit | Three required fields, one existing JavaScript/Node issue, no secret or customer-file upload | PASS for published UI; actual buyer permission not tested |
@@ -23,9 +25,9 @@ The script creates a unique receipt directory and temporary isolated browser pro
 | Receiving owner proof | Legitimate, opted-in customer sends a real inquiry and authorized receiving inbox records delivery ID/time | NOT TESTED; no fabricated inquiry allowed |
 | Paid acceptance | Customer agrees one-issue scope, authorized access, timing and founder-approved invoice/payment route | NOT TESTED; no merchant action here |
 
-The generated machine-readable `inquiry-conversion-acceptance.json` reports `PASS_WITH_ATTRIBUTION_GAP` when privacy/preparation checks pass but the referral handoff does not. No automatic release approval is implied. Last checked public bundle: `https://wilkeservices.com/assets/index-kH_UEv0w.js`, where the brief builder emits a generic source line and an unvarying scope-inquiry subject.
+The generated machine-readable `inquiry-conversion-acceptance.json` reports `PASS_WITH_ATTRIBUTION_GAP` when privacy/preparation checks pass but the referral handoff does not. No automatic release approval is implied. The archived assessment checked public bundle `https://wilkeservices.com/assets/index-kH_UEv0w.js`, where the brief builder emitted a generic source line and an unvarying scope-inquiry subject.
 
-## Correct owner handoff / minimal acceptance for a future site fix
+## Original owner handoff / minimum acceptance proposed in that snapshot
 
 Lane 02 owns the WilkeServiceCo source and must decide whether to correct the first-party email composer. If authorized, map only **allowlisted, non-personal** referral labels (for example `wilke_public_labs` and `diagnostic_case_lab`) to a clearly identified source line in both the on-page preview and its email-app draft. Do not blindly copy arbitrary URL parameters, tokens, PII or third-party click IDs into email, logs, analytics or receipts.
 

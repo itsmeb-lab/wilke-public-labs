@@ -1,7 +1,7 @@
 // Offline-only diagnostic report packaging. No customer messages, checkout, or network I/O.
 import { createHash } from 'node:crypto';
-import { mkdir, writeFile } from 'node:fs/promises';
-import { dirname, isAbsolute, join, relative, resolve } from 'node:path';
+import { mkdir, readFile, realpath, writeFile } from 'node:fs/promises';
+import { basename, dirname, isAbsolute, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 export const SCHEMA = 'wilke-one-issue-report-input-v1';
@@ -10,6 +10,7 @@ const TYPES = new Set(['node-api', 'webhook', 'lead-form']);
 const STAGES = new Set(['trigger', 'transport', 'application', 'persistence', 'ui', 'retry', 'recipient']);
 const STATES = new Set(['observed', 'reported', 'not_tested', 'unknown']);
 const SENSITIVE = [
+  /\b(?:sk-(?:proj-|[a-z0-9_-]{16,})\S*|gh[ousr]_[a-z0-9_-]{16,}|xapp-[a-z0-9-]{16,}|rk_(?:live|test)_\S+)/i,
   /\b(?:sk_(?:live|test)_|rk_live_|ghp_|github_pat_|xox[baprs]-|AKIA[0-9A-Z]{12})\S*/i,
   /-----BEGIN\s+(?:RSA |EC |OPENSSH )?PRIVATE KEY-----/i,
   /\b(?:password|authorization|api[_ -]?key|access[_ -]?token)\s*[:=]\s*\S+/i,
@@ -191,27 +192,62 @@ export function renderReportHtml(record, audit, css, preparedAt) {
 
 function sha256(value) { return createHash('sha256').update(value).digest('hex').toUpperCase(); }
 
+function isInside(root, path) {
+  const delta = relative(root, path);
+  return !isAbsolute(delta) && delta !== '..' && !delta.startsWith('..' + sep);
+}
+
+async function resolveExistingAncestors(path) {
+  try {
+    return await realpath(path);
+  } catch (error) {
+    const parent = dirname(path);
+    if (error.code !== 'ENOENT' || parent === path) throw error;
+    return join(await resolveExistingAncestors(parent), basename(path));
+  }
+}
+
+export async function resolvePrivateHandoffPath(path) {
+  const target = resolve(path);
+  const reason = 'Private report and QA paths must stay outside the public Git repository';
+  if (isInside(REPO_ROOT, target)) throw new Error(reason);
+  const [physicalRepo, physicalTarget] = await Promise.all([realpath(REPO_ROOT), resolveExistingAncestors(target)]);
+  if (isInside(physicalRepo, physicalTarget)) throw new Error(reason);
+  return physicalTarget;
+}
+
+export async function verifyHandoffPackage(reportPath) {
+  const report = await resolvePrivateHandoffPath(reportPath);
+  const directory = dirname(report);
+  const manifestPath = await resolvePrivateHandoffPath(join(directory, 'manifest.json'));
+  const [html, manifestText] = await Promise.all([readFile(report), readFile(manifestPath, 'utf8')]);
+  const manifest = JSON.parse(manifestText);
+  if (!manifest || manifest.schema !== 'wilke-one-issue-private-handoff-v1' ||
+      manifest.publicRelease !== false || manifest.externalSideEffects !== false ||
+      manifest.deliveredToCustomer !== false || manifest.customerAcceptanceRecorded !== false ||
+      manifest.paymentVerified !== false) {
+    throw new Error('Expected a private draft manifest with unconfirmed delivery, acceptance, and payment');
+  }
+  const reportSha256 = sha256(html);
+  if (reportSha256 !== manifest.reportHtmlSha256) throw new Error('Report HTML hash does not match the manifest');
+  let checklistSha256 = null;
+  if (Object.hasOwn(manifest, 'deliveryChecklistSha256')) {
+    const checklistPath = await resolvePrivateHandoffPath(join(directory, 'delivery-checklist.md'));
+    checklistSha256 = sha256(await readFile(checklistPath));
+    if (checklistSha256 !== manifest.deliveryChecklistSha256) throw new Error('Delivery checklist hash does not match the manifest');
+  }
+  return { reportSha256, checklistSha256 };
+}
+
 export async function writeHandoffPackage(raw, outDir, { css, preparedAt = new Date().toISOString() } = {}) {
   const report = validateReportInput(raw);
   if (typeof css !== 'string' || !css.includes('@media print')) throw new Error('Local printable report CSS required');
   if (Number.isNaN(Date.parse(preparedAt)) || !/Z$/.test(preparedAt)) throw new Error('preparedAt must be a UTC ISO timestamp');
-  const target = resolve(outDir);
-  const rel = relative(REPO_ROOT, target);
-  if (rel === '' || (!rel.startsWith('..') && !isAbsolute(rel)))
-    throw new Error('Private report output must be outside the public Git repository');
+  const target = await resolvePrivateHandoffPath(outDir);
   const audit = auditClaims(report);
   const html = renderReportHtml(report, audit, css, preparedAt);
   const evidenceHash = sha256(JSON.stringify(report));
   const reportHash = sha256(html);
-  const manifest = {
-    schema: 'wilke-one-issue-private-handoff-v1', generatedAt: preparedAt,
-    classification: report.classification, reference: report.reference, issueType: report.issueType,
-    normalizedInputSha256: evidenceHash, reportHtmlSha256: reportHash,
-    evidenceCount: report.evidence.length, audit,
-    privacy: 'heuristic redaction check passed; manual authorized review still required',
-    publicRelease: false, externalSideEffects: false, deliveredToCustomer: false,
-    customerAcceptanceRecorded: false, paymentVerified: false, independentSourceVerification: false
-  };
   const checklist = `# ${report.reference} — PRIVATE handoff checklist\n\n` +
     `- [ ] Verify real customer/system owner and scope acceptance in the agreed private channel.\n` +
     `- [ ] Verify each evidence reference against the original authorized system; this generator cannot.\n` +
@@ -223,9 +259,18 @@ export async function writeHandoffPackage(raw, outDir, { css, preparedAt = new D
     `- [ ] Reconcile payment from a real processor/marketplace event; do not infer from report.\n` +
     `- [ ] Retain/delete sanitized artifacts on the agreed schedule.\n\n` +
     `Prepared only at ${preparedAt}; this tool sent nothing and confirmed no payment.\n`;
+  const manifest = {
+    schema: 'wilke-one-issue-private-handoff-v1', generatedAt: preparedAt,
+    classification: report.classification, reference: report.reference, issueType: report.issueType,
+    normalizedInputSha256: evidenceHash, reportHtmlSha256: reportHash,
+    deliveryChecklistSha256: sha256(checklist), evidenceCount: report.evidence.length, audit,
+    privacy: 'heuristic redaction check passed; manual authorized review still required',
+    publicRelease: false, externalSideEffects: false, deliveredToCustomer: false,
+    customerAcceptanceRecorded: false, paymentVerified: false, independentSourceVerification: false
+  };
   await mkdir(target); // Fail closed instead of overwriting an existing handoff.
   await writeFile(join(target, 'report.html'), html, { flag: 'wx' });
-  await writeFile(join(target, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n', { flag: 'wx' });
   await writeFile(join(target, 'delivery-checklist.md'), checklist, { flag: 'wx' });
+  await writeFile(join(target, 'manifest.json'), JSON.stringify(manifest, null, 2) + '\n', { flag: 'wx' });
   return { target, manifest, outputFiles: ['report.html', 'manifest.json', 'delivery-checklist.md'] };
 }

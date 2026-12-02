@@ -1,0 +1,299 @@
+{
+  "checkedOn": "2026-12-01",
+  "sources": {
+    "wisconsin-humane-guide": {
+      "label": "Wisconsin Humane Society accepted animal-care items",
+      "url": "https://www.wihumane.org/ways-to-give/wish-list/",
+      "checkedOn": "2026-12-01"
+    },
+    "humane-charlotte-guide": {
+      "label": "Humane Society of Charlotte Pet Food Bank donation rules",
+      "url": "https://humanesocietyofcharlotte.org/pfb/",
+      "checkedOn": "2026-12-01"
+    },
+    "charlotte-animal-care-guide": {
+      "label": "Charlotte Animal Care & Control donation page — December 1 retrieval unavailable; prior review November 26",
+      "url": "https://www.charlottenc.gov/Animal-Care-and-Control/Donate",
+      "checkedOn": "2026-11-26"
+    },
+    "montgomery-humane-guide": {
+      "label": "Montgomery County Humane Society pet food pantry terms",
+      "url": "https://www.mchumane.org/community-support-pet-food-bank",
+      "checkedOn": "2026-12-01"
+    },
+    "toronto-humane-guide": {
+      "label": "Toronto Humane Society in-kind donation rules",
+      "url": "https://www.torontohumanesociety.com/what-monetary-and-retail-items-can-i-donate-to-toronto-humane-society/",
+      "checkedOn": "2026-12-01"
+    },
+    "wisconsin-humane-pantry": {
+      "label": "Wisconsin Humane Society Pet Food Pantry — donations and receiving assistance",
+      "url": "https://www.wihumane.org/service/pet-food-pantry/",
+      "checkedOn": "2026-12-01"
+    },
+    "humane-charlotte-assistance": {
+      "label": "Humane Society of Charlotte assistance eligibility and new-client pause notice",
+      "url": "https://humanesocietyofcharlotte.org/retention/pet-food-bank/",
+      "checkedOn": "2026-12-01"
+    }
+  },
+  "operators": [
+    {
+      "id": "wisconsin-humane",
+      "name": "Wisconsin Humane Society animal-care donations",
+      "area": "Wisconsin",
+      "country": "US",
+      "jurisdiction": "us-wi",
+      "visitSource": "wisconsin-humane-guide",
+      "sourceIds": [
+        "wisconsin-humane-guide",
+        "wisconsin-humane-pantry"
+      ],
+      "prep": [
+        {
+          "label": "Donation route",
+          "text": "Use the named campus and its current hours. The pantry accepts drop-offs at WHS shelters during operating hours.",
+          "source": "wisconsin-humane-pantry"
+        },
+        {
+          "label": "Receiving food is separate",
+          "text": "Pantry supplies depend on donations; the published program does not guarantee stock. Check the selected campus before a trip.",
+          "source": "wisconsin-humane-pantry"
+        }
+      ]
+    },
+    {
+      "id": "humane-charlotte",
+      "name": "Humane Society of Charlotte Pet Food Bank",
+      "area": "Charlotte, North Carolina",
+      "country": "US",
+      "jurisdiction": "us-nc",
+      "visitSource": "humane-charlotte-guide",
+      "sourceIds": [
+        "humane-charlotte-guide",
+        "humane-charlotte-assistance"
+      ],
+      "prep": [
+        {
+          "label": "Donating food",
+          "text": "Keep dry food in its original packaging. Confirm the current donation entrance; large donations require a scheduled drop-off.",
+          "source": "humane-charlotte-guide"
+        },
+        {
+          "label": "Seeking assistance",
+          "text": "The assistance page reviewed December 1 says new-client submissions are paused. It serves owned pets of Mecklenburg County residents and requires pickup appointments. Recheck the notice; donating does not establish eligibility or availability.",
+          "source": "humane-charlotte-assistance"
+        }
+      ]
+    },
+    {
+      "id": "charlotte-animal-care",
+      "name": "Charlotte Animal Care & Control — current donation rules unconfirmed",
+      "area": "Charlotte, North Carolina",
+      "country": "US",
+      "jurisdiction": "us-nc",
+      "visitSource": "charlotte-animal-care-guide",
+      "sourceIds": [
+        "charlotte-animal-care-guide"
+      ],
+      "prep": [
+        {
+          "label": "Current policy not verified",
+          "text": "The December 1 source retrieval was unavailable. Earlier rules are not presented as current. Check the City donation page directly before bringing food; do not substitute the separate Humane Society of Charlotte rules.",
+          "source": "charlotte-animal-care-guide"
+        }
+      ]
+    },
+    {
+      "id": "montgomery-humane",
+      "name": "Montgomery County Humane Society Pet Food Pantry",
+      "area": "Montgomery County, Maryland",
+      "country": "US",
+      "jurisdiction": "us-md",
+      "visitSource": "montgomery-humane-guide",
+      "sourceIds": [
+        "montgomery-humane-guide"
+      ],
+      "prep": [
+        {
+          "label": "Donation conditions",
+          "text": "Only unopened, unexpired, non-prescription dog or cat food; smaller dry-food bags are preferred. Check current drop-off instructions.",
+          "source": "montgomery-humane-guide"
+        },
+        {
+          "label": "Receiving food is separate",
+          "text": "The pantry warns that inventory can run out. Its distribution schedule differs from donation drop-off; check current hours and eligibility directly.",
+          "source": "montgomery-humane-guide"
+        }
+      ]
+    },
+    {
+      "id": "toronto-humane",
+      "name": "Toronto Humane Society food donations",
+      "area": "Toronto, Ontario",
+      "country": "CA",
+      "jurisdiction": "ca-on",
+      "visitSource": "toronto-humane-guide",
+      "sourceIds": [
+        "toronto-humane-guide"
+      ],
+      "prep": [
+        {
+          "label": "Donation route",
+          "text": "The guide lists 11 River Street during operating hours. Check current hours and needs before traveling. Donation acceptance does not establish eligibility for a community assistance program.",
+          "source": "toronto-humane-guide"
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "open-dry",
+      "label": "Donate an opened bag of dry food in its original packaging"
+    },
+    {
+      "id": "sealed-dry",
+      "label": "Donate a factory-sealed dry dog or cat food bag"
+    },
+    {
+      "id": "sealed-canned",
+      "label": "Donate unopened canned dog or cat food"
+    },
+    {
+      "id": "past-date",
+      "label": "Donate pet food past its expiration date"
+    },
+    {
+      "id": "repackaged",
+      "label": "Donate dry food transferred out of its original bag"
+    }
+  ],
+  "rules": [
+    {
+      "operator": "wisconsin-humane",
+      "task": "open-dry",
+      "fit": "excluded",
+      "text": "The animal-care wish list requires unopened dry cat and dog food bags.",
+      "source": "wisconsin-humane-guide"
+    },
+    {
+      "operator": "wisconsin-humane",
+      "task": "sealed-dry",
+      "fit": "listed",
+      "text": "The accepted list includes unopened dry cat and dog food.",
+      "source": "wisconsin-humane-guide"
+    },
+    {
+      "operator": "wisconsin-humane",
+      "task": "sealed-canned",
+      "fit": "listed",
+      "text": "Canned dog and cat food is listed among accepted animal-care items.",
+      "source": "wisconsin-humane-guide"
+    },
+    {
+      "operator": "wisconsin-humane",
+      "task": "past-date",
+      "fit": "excluded",
+      "text": "The organization explicitly excludes expired pet food.",
+      "source": "wisconsin-humane-guide"
+    },
+    {
+      "operator": "humane-charlotte",
+      "task": "open-dry",
+      "fit": "listed",
+      "text": "The food bank accepts opened dry pet food in its original packaging.",
+      "source": "humane-charlotte-guide"
+    },
+    {
+      "operator": "humane-charlotte",
+      "task": "sealed-dry",
+      "fit": "listed",
+      "text": "Dry dog and cat food in its original packaging is listed.",
+      "source": "humane-charlotte-guide"
+    },
+    {
+      "operator": "humane-charlotte",
+      "task": "sealed-canned",
+      "fit": "listed",
+      "text": "Wet dog and cat food is listed. Keep the original packaging and check current donation instructions.",
+      "source": "humane-charlotte-guide"
+    },
+    {
+      "operator": "humane-charlotte",
+      "task": "repackaged",
+      "fit": "excluded",
+      "text": "The food bank requires original packaging to verify the product.",
+      "source": "humane-charlotte-guide"
+    },
+    {
+      "operator": "montgomery-humane",
+      "task": "open-dry",
+      "fit": "excluded",
+      "text": "The pantry requires unopened donations.",
+      "source": "montgomery-humane-guide"
+    },
+    {
+      "operator": "montgomery-humane",
+      "task": "sealed-dry",
+      "fit": "listed",
+      "text": "Unopened, unexpired, non-prescription dry dog and cat food is listed.",
+      "source": "montgomery-humane-guide"
+    },
+    {
+      "operator": "montgomery-humane",
+      "task": "sealed-canned",
+      "fit": "listed",
+      "text": "The pantry lists unopened, unexpired, non-prescription canned food for both dogs and cats.",
+      "source": "montgomery-humane-guide"
+    },
+    {
+      "operator": "montgomery-humane",
+      "task": "past-date",
+      "fit": "excluded",
+      "text": "The pantry excludes expired food.",
+      "source": "montgomery-humane-guide"
+    },
+    {
+      "operator": "montgomery-humane",
+      "task": "repackaged",
+      "fit": "excluded",
+      "text": "The pantry requires unopened food.",
+      "source": "montgomery-humane-guide"
+    },
+    {
+      "operator": "toronto-humane",
+      "task": "open-dry",
+      "fit": "excluded",
+      "text": "Toronto Humane Society excludes opened pet food packages.",
+      "source": "toronto-humane-guide"
+    },
+    {
+      "operator": "toronto-humane",
+      "task": "sealed-dry",
+      "fit": "listed",
+      "text": "The in-kind donation page lists unopened dry dog and cat food.",
+      "source": "toronto-humane-guide"
+    },
+    {
+      "operator": "toronto-humane",
+      "task": "sealed-canned",
+      "fit": "listed",
+      "text": "The guide lists unopened canned dog and cat food.",
+      "source": "toronto-humane-guide"
+    },
+    {
+      "operator": "toronto-humane",
+      "task": "repackaged",
+      "fit": "excluded",
+      "text": "The organization excludes opened pet food containers and bags.",
+      "source": "toronto-humane-guide"
+    },
+    {
+      "operator": "wisconsin-humane",
+      "task": "repackaged",
+      "fit": "excluded",
+      "text": "Dry food transferred out of its original bag does not meet the unopened-bag requirement.",
+      "source": "wisconsin-humane-guide"
+    }
+  ]
+}

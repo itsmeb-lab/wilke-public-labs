@@ -44,6 +44,30 @@ test("one verified saved record is accepted without claiming email delivery", ()
   assert.equal(result.diagnosis.notificationDelivery, "unknown");
 });
 
+test("a confirmed save does not make the legacy Sent claim truthful", () => {
+  const result = diagnose("confirmed_save", "legacy");
+  assert.equal(result.diagnosis.acceptedSaved, true);
+  assert.equal(result.diagnosis.notificationDelivery, "unknown");
+  assert.equal(result.ui.message, "Sent");
+  assert.equal(result.ui.claimsDelivery, true);
+  assert.equal(result.diagnosis.recordedFailure, true);
+  assert.equal(result.trace.find(item => item.stage === "UI").state, "MISLEADING");
+  assert.equal(result.checks.find(check => check.name === "User-visible state is truthful").passed, false);
+  assert.equal(result.checks.find(check => check.name === "Notification not claimed delivered").passed, false);
+});
+
+test("all supported fixture and display combinations preserve unknown delivery", () => {
+  for (const fixture of Object.keys(FIXTURES)) {
+    for (const rule of ["legacy", "guarded"]) {
+      const result = diagnose(fixture, rule);
+      assert.equal(result.diagnosis.notificationDelivery, "unknown", fixture + "/" + rule);
+      assert.equal(result.trace.find(item => item.stage === "DELIVERY").state, "UNKNOWN", fixture + "/" + rule);
+      assert.equal(result.ui.claimsDelivery, rule === "legacy", fixture + "/" + rule);
+      assert.equal(result.checks.find(check => check.name === "Notification not claimed delivered").passed, rule === "guarded", fixture + "/" + rule);
+    }
+  }
+});
+
 test("receipt trace includes distinct transport, storage, UI and delivery evidence", () => {
   const result = diagnose("rejected_save", "legacy");
   assert.deepEqual(result.trace.map(item => item.stage), ["TRANSPORT", "APPLICATION", "PERSISTENCE", "UI", "DELIVERY"]);

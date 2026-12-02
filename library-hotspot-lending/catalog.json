@@ -1,0 +1,365 @@
+{
+  "checkedOn": "2026-12-01",
+  "sources": {
+    "greenfield-guide": {
+      "label": "Greenfield library hotspot borrowing agreement",
+      "url": "https://www.greenfieldlibrary.org/content/Wi-Fi%20Hotspot%20Policy%20and%20User%20Agreement%203.pdf",
+      "checkedOn": "2026-12-01"
+    },
+    "york-county-guide": {
+      "label": "York County Library hotspot policy",
+      "url": "https://www.yclibrary.org/hotspots",
+      "checkedOn": "2026-12-01"
+    },
+    "la-standalone-guide": {
+      "label": "LA Public Library Tech2go item-specific terms",
+      "url": "https://www.lapl.org/tech2go",
+      "checkedOn": "2026-12-01"
+    },
+    "la-computer-bundle-guide": {
+      "label": "LA Public Library Tech2go bundle terms",
+      "url": "https://www.lapl.org/tech2go",
+      "checkedOn": "2026-12-01"
+    },
+    "toronto-guide": {
+      "label": "Toronto Public Library borrowing periods and return exceptions",
+      "url": "https://tpl.ca/help/borrowing-materials/",
+      "checkedOn": "2026-12-01"
+    },
+    "toronto-program": {
+      "label": "Toronto Wi-Fi Hotspot program eligibility and lending-cycle notice",
+      "url": "https://tpl.ca/using-the-library/computer-services/wifi-hotspots/",
+      "checkedOn": "2026-12-01"
+    },
+    "la-standalone-agreement": {
+      "label": "LAPL linked mobile-device agreement: scope and item-specific exceptions",
+      "url": "https://www.lapl.org/sites/default/files/media/document/2026-07/tech2go-mobile-device-usage-agreement-revised.pdf",
+      "checkedOn": "2026-12-01"
+    },
+    "la-computer-bundle-agreement": {
+      "label": "LAPL linked mobile-device agreement: scope and item-specific exceptions",
+      "url": "https://www.lapl.org/sites/default/files/media/document/2026-07/tech2go-mobile-device-usage-agreement-revised.pdf",
+      "checkedOn": "2026-12-01"
+    }
+  },
+  "operators": [
+    {
+      "id": "greenfield",
+      "name": "Greenfield Public Library Hotspot",
+      "area": "Greenfield, Wisconsin",
+      "country": "US",
+      "jurisdiction": "us-wi",
+      "visitSource": "greenfield-guide",
+      "sourceIds": [
+        "greenfield-guide"
+      ],
+      "prep": [
+        {
+          "label": "Eligible card",
+          "text": "Bring an updated Milwaukee County Federated Library System card; the agreement requires fines below $10.01. Devices are first come, first served.",
+          "source": "greenfield-guide"
+        },
+        {
+          "label": "Household limit",
+          "text": "One kit per household, followed by a seven-day wait after returning it. Confirm a unit is available before travelling.",
+          "source": "greenfield-guide"
+        },
+        {
+          "label": "Service area",
+          "text": "The policy limits internet use to the United States. Signal and current inventory are not verified by this guide.",
+          "source": "greenfield-guide"
+        }
+      ]
+    },
+    {
+      "id": "york-county",
+      "name": "York County Library Mobile Hotspots",
+      "area": "York County, South Carolina",
+      "country": "US",
+      "jurisdiction": "us-sc",
+      "visitSource": "york-county-guide",
+      "sourceIds": [
+        "york-county-guide"
+      ],
+      "prep": [
+        {
+          "label": "What to bring",
+          "text": "Borrowers need a YCL card in good standing, no more than $10 in fines, and a signed hotspot agreement.",
+          "source": "york-county-guide"
+        },
+        {
+          "label": "Coverage and use",
+          "text": "The library warns of weaker T-Mobile coverage in western York County. Filtering applies; streaming and gaming are not recommended.",
+          "source": "york-county-guide"
+        },
+        {
+          "label": "Inventory and due date",
+          "text": "Availability is not guaranteed. The published policy disables overdue devices within 24 hours of the due date.",
+          "source": "york-county-guide"
+        }
+      ]
+    },
+    {
+      "id": "la-standalone",
+      "name": "Los Angeles Public Library Tech2go hotspot",
+      "area": "Los Angeles, California",
+      "country": "US",
+      "jurisdiction": "us-ca",
+      "visitSource": "la-standalone-guide",
+      "sourceIds": [
+        "la-standalone-guide",
+        "la-standalone-agreement"
+      ],
+      "prep": [
+        {
+          "label": "Choose the correct item",
+          "text": "Use the Mobile Hotspots listing, not the Chromebook bundle. Check the linked catalogue for availability.",
+          "source": "la-standalone-guide"
+        },
+        {
+          "label": "Eligibility needs confirmation",
+          "text": "The overview describes adult borrowers. The linked agreement permits teens for some devices; confirm whether that exception covers standalone hotspots.",
+          "source": "la-standalone-agreement",
+          "extraSource": "la-standalone-guide"
+        },
+        {
+          "label": "Check the actual loan terms",
+          "text": "The item page advertises six weeks. The linked agreement gives different general take-home terms; ask which terms govern this hotspot.",
+          "source": "la-standalone-guide",
+          "extraSource": "la-standalone-agreement"
+        }
+      ]
+    },
+    {
+      "id": "la-computer-bundle",
+      "name": "Los Angeles Public Library Tech2go computer bundle",
+      "area": "Los Angeles, California",
+      "country": "US",
+      "jurisdiction": "us-ca",
+      "visitSource": "la-computer-bundle-guide",
+      "sourceIds": [
+        "la-computer-bundle-guide",
+        "la-computer-bundle-agreement"
+      ],
+      "prep": [
+        {
+          "label": "Choose the correct item",
+          "text": "This is a Chromebook plus hotspot, collected at its designated location. Check its separate catalogue listing.",
+          "source": "la-computer-bundle-guide"
+        },
+        {
+          "label": "Agreement and identification",
+          "text": "The agreement requires the card, signed terms and matching government photo ID; its teen exception excludes computer bundles.",
+          "source": "la-computer-bundle-agreement"
+        }
+      ]
+    },
+    {
+      "id": "toronto",
+      "name": "Toronto Public Library Wi-Fi Hotspots",
+      "area": "Toronto, Ontario",
+      "country": "CA",
+      "jurisdiction": "ca-on",
+      "visitSource": "toronto-program",
+      "sourceIds": [
+        "toronto-program",
+        "toronto-guide"
+      ],
+      "prep": [
+        {
+          "label": "Availability notice reviewed December 1",
+          "text": "TPL reports all hotspots checked out and the next lending cycle in Winter 2027. Check its program page before planning a visit.",
+          "source": "toronto-program"
+        },
+        {
+          "label": "Who the program serves",
+          "text": "For Toronto residents without home internet who hold a TPL card; all ages may participate, with one device per household. Confirm card eligibility with the branch.",
+          "source": "toronto-program"
+        },
+        {
+          "label": "Return branch",
+          "text": "Return the hotspot to the branch that lent it.",
+          "source": "toronto-guide"
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "minor-with-guardian",
+      "label": "Borrow at ages 14–17 with a guardian"
+    },
+    {
+      "id": "hold-hotspot",
+      "label": "Place a hold on a hotspot"
+    },
+    {
+      "id": "keep-six-weeks",
+      "label": "Keep a hotspot for at least six weeks"
+    },
+    {
+      "id": "same-item-renewal",
+      "label": "Renew the current hotspot loan"
+    },
+    {
+      "id": "other-branch",
+      "label": "Return the kit at a different branch"
+    }
+  ],
+  "rules": [
+    {
+      "operator": "greenfield",
+      "task": "minor-with-guardian",
+      "fit": "listed",
+      "text": "The borrower can be 14 or older. A parent or legal guardian must co-sign for a borrower under 18.",
+      "source": "greenfield-guide"
+    },
+    {
+      "operator": "greenfield",
+      "task": "hold-hotspot",
+      "fit": "excluded",
+      "text": "The agreement excludes holds.",
+      "source": "greenfield-guide"
+    },
+    {
+      "operator": "greenfield",
+      "task": "keep-six-weeks",
+      "fit": "excluded",
+      "text": "The loan is seven days.",
+      "source": "greenfield-guide"
+    },
+    {
+      "operator": "greenfield",
+      "task": "same-item-renewal",
+      "fit": "excluded",
+      "text": "The library does not offer renewals or a grace period.",
+      "source": "greenfield-guide"
+    },
+    {
+      "operator": "greenfield",
+      "task": "other-branch",
+      "fit": "excluded",
+      "text": "Return every kit part to the Greenfield circulation desk during opening hours, not another library or a book drop.",
+      "source": "greenfield-guide"
+    },
+    {
+      "operator": "york-county",
+      "task": "minor-with-guardian",
+      "fit": "excluded",
+      "text": "The borrower must be at least 18.",
+      "source": "york-county-guide"
+    },
+    {
+      "operator": "york-county",
+      "task": "hold-hotspot",
+      "fit": "listed",
+      "text": "The library accepts holds and expires an uncollected hold after seven days.",
+      "source": "york-county-guide"
+    },
+    {
+      "operator": "york-county",
+      "task": "keep-six-weeks",
+      "fit": "excluded",
+      "text": "The loan lasts two weeks, with one device per address.",
+      "source": "york-county-guide"
+    },
+    {
+      "operator": "york-county",
+      "task": "other-branch",
+      "fit": "excluded",
+      "text": "Return the full package to the service desk in the branch that lent it. Book drops are excluded.",
+      "source": "york-county-guide"
+    },
+    {
+      "operator": "la-standalone",
+      "task": "minor-with-guardian",
+      "fit": "ask",
+      "text": "Teen eligibility is unclear across the overview and linked agreement. Confirm this specific hotspot with library staff.",
+      "source": "la-standalone-guide"
+    },
+    {
+      "operator": "la-standalone",
+      "task": "keep-six-weeks",
+      "fit": "ask",
+      "text": "The item page lists six weeks; the linked agreement has different general take-home terms. Confirm this hotspot’s due date.",
+      "source": "la-standalone-guide"
+    },
+    {
+      "operator": "la-standalone",
+      "task": "other-branch",
+      "fit": "ask",
+      "text": "The agreement directs mobile devices back to their lending branch. Confirm hotspot-specific return instructions before using another branch.",
+      "source": "la-standalone-agreement"
+    },
+    {
+      "operator": "la-computer-bundle",
+      "task": "minor-with-guardian",
+      "fit": "excluded",
+      "text": "The agreement excludes computer bundles from its teen-borrowing exception.",
+      "source": "la-computer-bundle-agreement"
+    },
+    {
+      "operator": "la-computer-bundle",
+      "task": "hold-hotspot",
+      "fit": "ask",
+      "text": "Bundle reservations are described as first come, first served. Ask staff about the request method and current stock.",
+      "source": "la-computer-bundle-agreement"
+    },
+    {
+      "operator": "la-computer-bundle",
+      "task": "keep-six-weeks",
+      "fit": "listed",
+      "text": "The bundle’s published loan limit is six months. Confirm the assigned due date at checkout.",
+      "source": "la-computer-bundle-guide"
+    },
+    {
+      "operator": "la-computer-bundle",
+      "task": "same-item-renewal",
+      "fit": "excluded",
+      "text": "The bundle-specific agreement does not allow renewal.",
+      "source": "la-computer-bundle-agreement"
+    },
+    {
+      "operator": "la-computer-bundle",
+      "task": "other-branch",
+      "fit": "excluded",
+      "text": "Return the device and accessories to the circulation desk at the lending branch.",
+      "source": "la-computer-bundle-agreement"
+    },
+    {
+      "operator": "toronto",
+      "task": "minor-with-guardian",
+      "fit": "listed",
+      "text": "The program permits all ages who meet its eligibility rules. Units were all checked out at the review date.",
+      "source": "toronto-program"
+    },
+    {
+      "operator": "toronto",
+      "task": "hold-hotspot",
+      "fit": "excluded",
+      "text": "After all units are distributed, there is no waiting list or hold process. Check the next lending-cycle notice.",
+      "source": "toronto-program"
+    },
+    {
+      "operator": "toronto",
+      "task": "keep-six-weeks",
+      "fit": "listed",
+      "text": "The program allows up to six months. Its page reviewed December 1 reports all units checked out; the next cycle is Winter 2027. Confirm the assigned due date.",
+      "source": "toronto-program"
+    },
+    {
+      "operator": "toronto",
+      "task": "same-item-renewal",
+      "fit": "excluded",
+      "text": "The hotspot borrowing table allows no renewals.",
+      "source": "toronto-guide"
+    },
+    {
+      "operator": "toronto",
+      "task": "other-branch",
+      "fit": "excluded",
+      "text": "Hotspots must go back to the original lending branch.",
+      "source": "toronto-guide"
+    }
+  ]
+}

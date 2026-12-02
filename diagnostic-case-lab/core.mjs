@@ -37,12 +37,13 @@ export function diagnose(fixtureKey = "rejected_save", displayRule = "legacy") {
     typeof persistence.reference === "string" &&
     persistence.reference.length > 0;
   const claimsSuccess = displayRule === "legacy" ? transport.httpOk : saved;
+  const claimsDelivery = displayRule === "legacy";
   const statusMessage = displayRule === "legacy"
     ? "Sent"
     : saved
       ? "Saved: " + persistence.reference + ". Notification not verified."
       : "Not saved. Keep the form contents and retry only after checking the error.";
-  const falseSuccess = claimsSuccess && !saved;
+  const falseSuccess = (claimsSuccess && !saved) || claimsDelivery;
   const trace = [
     { stage: "TRANSPORT", observation: "HTTP 200 returned", state: "OBSERVED" },
     { stage: "APPLICATION", observation: application.success ? "success=true" : "success=false", state: application.success ? "CLAIMED" : "FAILED" },
@@ -53,8 +54,8 @@ export function diagnose(fixtureKey = "rejected_save", displayRule = "legacy") {
   const checks = [
     { name: "Transport response collected", passed: transport.httpOk, note: "HTTP 200 alone is not acceptance." },
     { name: "Saved record and reference agree", passed: saved, note: saved ? "One fixture row matches SYN-0001." : "No validated saved record exists." },
-    { name: "User-visible state is truthful", passed: !falseSuccess, note: falseSuccess ? "The UI says Sent without evidence of a saved record." : "No unsupported save-success claim." },
-    { name: "Notification not claimed delivered", passed: !statusMessage.includes("Delivered"), note: "Delivery is out of scope for this isolated fixture." }
+    { name: "User-visible state is truthful", passed: !falseSuccess, note: falseSuccess ? saved ? "A saved record does not verify the UI's Sent claim." : "The UI says Sent without evidence of a saved record." : "No unsupported save or delivery claim." },
+    { name: "Notification not claimed delivered", passed: !claimsDelivery, note: claimsDelivery ? "The UI says Sent without delivery evidence." : "Delivery is out of scope for this isolated fixture." }
   ];
 
   return {
@@ -68,12 +69,12 @@ export function diagnose(fixtureKey = "rejected_save", displayRule = "legacy") {
     transport,
     application,
     persistence,
-    ui: { message: statusMessage, claimsSuccess },
+    ui: { message: statusMessage, claimsSuccess, claimsDelivery },
     diagnosis: {
       recordedFailure: falseSuccess,
       acceptedSaved: saved,
       notificationDelivery: "unknown",
-      recommendedChange: "Gate the success message on an application result and a verified saved reference, not HTTP status alone."
+      recommendedChange: "Gate saved status on an application result and a verified saved reference. Report delivery separately; a saved record does not prove it."
     },
     checks,
     trace

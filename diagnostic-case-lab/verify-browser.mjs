@@ -176,7 +176,7 @@ async function checkScenarios() {
   for (const [selector, expected] of [
     ['[data-case="rejected_save"][data-rule="legacy"]', 'FALSE SUCCESS'],
     ['[data-case="rejected_save"][data-rule="guarded"]', 'NOT SAVED'],
-    ['[data-case="confirmed_save"][data-rule="guarded"]', 'SAVED · NOT DELIVERED']
+    ['[data-case="confirmed_save"][data-rule="guarded"]', 'SAVED · DELIVERY UNVERIFIED']
   ]) {
     const result = await evaluate(`(() => { document.querySelector('${selector}').click(); return {
       text: document.querySelector('#resultStatus').textContent,
@@ -237,7 +237,7 @@ async function checkKeyboardAccessibility() {
   await pressKey(' ', 'Space', 32);
   const third = await evaluate("({pressed: document.querySelectorAll('[data-case]')[2].getAttribute('aria-pressed'), result: document.querySelector('#resultStatus').textContent})");
   assert.equal(third.pressed, 'true', 'Space must activate verified record');
-  assert.equal(third.result, 'SAVED · NOT DELIVERED');
+  assert.equal(third.result, 'SAVED · DELIVERY UNVERIFIED');
 
   await pressKey('Tab', 'Tab', 9);
   assert.equal(await evaluate("document.activeElement.id"), 'downloadBtn', 'receipt download must be keyboard reachable');
