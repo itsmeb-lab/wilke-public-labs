@@ -12,6 +12,9 @@ import { catalog } from "../published-policy-lab/data.mjs";
 import { SERVICES } from "../published-policy-lab/engine.mjs";
 
 const root=fileURLToPath(new URL("../",import.meta.url));
+const comparisonDataset=JSON.parse(await readFile(join(root,"comparison-data/community-comparisons.json"),"utf8"));
+const expectedComparisonRecords=comparisonDataset.records.length;
+assert.equal(comparisonDataset.snapshot.record_count,expectedComparisonRecords,"Comparison snapshot count must match its records.");
 const allowed=new Set(["index.html","style.css","app.mjs","data.mjs","engine.mjs","view-link.mjs","wood-chip-load.css","wood-chip-load.mjs"]);
 const served=new Map([
  ["published-policy-lab",allowed],
@@ -374,7 +377,7 @@ try{
    const state=await execute("return {width:innerWidth,scroll:document.documentElement.scrollWidth,downloads:[...document.querySelectorAll('a[download]')].map(a=>a.getAttribute('href')),summary:document.querySelector('[aria-labelledby=coverage]').innerText};");
    assert.equal(state.width,width);assert.ok(state.scroll<=width+1);
    assert.deepEqual(state.downloads,["./community-comparisons.csv","./community-comparisons.json"]);
-   assert.ok(state.summary.includes("562 task and program records"));
+   assert.ok(state.summary.includes(expectedComparisonRecords+" task and program records"));
    return state;
   });
   await rpc("POST",sid("/url"),{url:origin+"/milwaukee-cleanout-floor-handoff/"});
